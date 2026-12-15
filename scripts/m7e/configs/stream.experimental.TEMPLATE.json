@@ -1,0 +1,11 @@
+{
+ "schema": "rq2-stream-config-v1", "status": "PROPOSED", "designation": "experimental",
+ "epoch": "2026-01-01T00:00:00+00:00", "horizon_days": 90, "arrival_rate_per_day": 1.0,
+ "family_weights": {"look_at_object": 268, "pick_and_place": 750, "clean_and_place": 610, "cool_and_place": 493,
+                    "heat_and_place": 419, "pick_two_and_place": 773},
+ "curator_pass_interval_days": 7, "replicates": 3, "base_seed": 20261128,
+ "task_pool": {"kind": "file", "path": "tasks/streams-S.json"},
+ "episode": {"mode": "agent-scripted", "selection_policy": "none"},
+ "approvals": ["<stream-config approval id>"],
+ "_notes": ["TEMPLATE. episode.mode agent-scripted + selection_policy none is the M7B schema spelling of a LIVE stream: the model selects skills; production.live_streams records every episode as mode agent-live, selection model. arrival_rate_per_day is lambda (decision D7b, from rq2ctl budget/scenarios)."]
+}

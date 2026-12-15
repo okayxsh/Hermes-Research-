@@ -1,0 +1,37 @@
+{
+ "schema": "rq2-m5p-open-decisions-v1",
+ "created": "2026-11-15",
+ "note": "Nothing here is approved. Adds to manifests/M5A_OPEN_DECISIONS.json (unchanged). Status: REQUIRES APPROVAL (researcher/supervisor choice), PROPOSED (engineering default, overridable), UNVERIFIED (university fact). 'blocks' names the first stage that cannot start without it.",
+ "required_before_M6_G0": [
+  {"id": "D2/A8a", "topic": "Model configuration", "proposal": "gemma4:12b, FULL 64-hex Ollama digest recorded in the pilot config; num_ctx 65536 (Hermes 0.22.5 refuses < 64,000 at AIAgent init; measured offline)", "status": "REQUIRES APPROVAL", "blocks": "G0 (config validation fails while approved_digest is UNAPPROVED or num_ctx < 64000)"},
+  {"id": "D1", "topic": "Hermes code identity", "proposal": "run all gates from the verified commit zip .cache/hermes-bf0203a7.zip (sha256 1577fbf3...), the exact code tested on the laptop; dependencies (openai 2.24.0 etc. per Hermes uv.lock) installed in an RQ2-only environment", "status": "REQUIRES APPROVAL", "blocks": "G0"},
+  {"id": "A8c", "topic": "Thinking-mode control", "proposal": "decide: accept the native default (nothing sent) or add an approved request_overrides entry; RQ1 used think:false via the native Ollama API", "status": "REQUIRES APPROVAL", "blocks": "G2"},
+  {"id": "A8b", "topic": "Served context window", "proposal": "start Ollama with OLLAMA_CONTEXT_LENGTH=65536 (Hermes sends no num_ctx on this path; measured); G2 verifies /api/ps context_length >= 64000 or requires `ollama ps` evidence", "status": "PROPOSED", "blocks": "G2"},
+  {"id": "A13", "topic": "skill_manage offered to the model", "proposal": "pilot keeps the native toolset and records skill_manage calls and skill-tree changes; experiment-level choice deferred", "status": "REQUIRES APPROVAL", "blocks": "M7 (not the pilot)"}
+ ],
+ "engineering_defaults_PROPOSED": [
+  {"id": "E1", "topic": "Transport", "value": "model.streaming: false (native key; non-streaming calls verified offline on an http base_url)"},
+  {"id": "E2", "topic": "Retry budget", "value": "agent.api_max_retries 3 (native default), agent.auto_recovery_cycles 0 (no post-exhaustion recovery ladder); native per-request timeout 1800 s recorded"},
+  {"id": "E3", "topic": "Metadata fetch", "value": "agent.models_dev.fetch_models_dev stubbed (no internet); context from config"},
+  {"id": "E4", "topic": "Network", "value": "process-wide allow-list: only the model endpoint host:port; every attempt recorded in the gate report"},
+  {"id": "E5", "topic": "G2 environment", "value": "step probes use the FakeALFWorldAdapter fixture (format probe only); real ALFWorld first used at G3"},
+  {"id": "E6", "topic": "Budgets", "value": "G2 max_iterations 1 (Hermes adds one summary call); G3 action_limit 4 / max_iterations 10; G4 action_limit 50 / max_iterations 60 (M5A); G7 kill after 3 main model calls"},
+  {"id": "E7", "topic": "Attempts", "value": "Hermes task id and environment episode id are attempt-unique (…::a<n>); a killed attempt is never reused or counted"},
+  {"id": "E8", "topic": "Workspace layout", "value": "directory name rq2-workspace; RQ1 read-only snapshot at ../experiment/rq1-protocol-migration/src (11 imported modules hash-checked)"},
+  {"id": "E9", "topic": "Run binding", "value": "a pilot run id is bound to one mode and one config hash; any mandatory FAIL/ERROR stops the run; a new run id is needed after review"}
+ ],
+ "scientific_amendments_REQUIRES_APPROVAL": [
+  {"id": "A1", "topic": "Held-out pool has 4 scenes", "proposal": "template-level (39) bootstrap stratified by scene; per-scene + leave-one-scene-out reporting; narrowed claim wording", "blocks": "SAP freeze"},
+  {"id": "A2", "topic": "Pick-two n=2 in H", "proposal": "primary H contrast over 5 families; pick-two errors judged from V value only; optional reweighting", "blocks": "SAP freeze"},
+  {"id": "A3", "topic": "Valuation precision and compute", "proposal": "33 units at the 0.90 cut (905 episodes/seed family-restricted); choose family-pooled primary, hierarchical partial pooling, or per-unit labels with MDE", "blocks": "valuation start"},
+  {"id": "A4", "topic": "Applicability restriction", "proposal": "estimand named within-family value; pooled cross-family check with pre-registered rule; optional sub-goal applicability for pick-and-place units", "blocks": "valuation start"},
+  {"id": "A5", "topic": "Equivalence claims", "proposal": "TOST only with pre-set margin, assay sensitivity, k>0, precision check (n~92: 90% half-width 0.054-0.094 for discordance 0.1-0.3)", "blocks": "SAP freeze"},
+  {"id": "A6", "topic": "Rarity operationalisation and lambda", "proposal": "skill/unit-level low frequency from observed loads; family rule empty for lambda >= 0.5/day; choose lambda after G5/G6", "blocks": "stream start"},
+  {"id": "A7", "topic": "G2 adequacy", "proposal": "screening only; P(pass | true 0.90) = 0.677; rely on G4 estimate with CI; optional G2 PARTIAL -> G3 with approval for G4", "blocks": "none (thresholds unchanged)"},
+  {"id": "A9", "topic": "valid_unseen governance", "proposal": "written RQ2 authorisation before any H access; pilot refuses valid_unseen", "blocks": "M7 held-out evaluation"},
+  {"id": "A10", "topic": "Seeds", "proposal": "seed count from G6 agreement (ALFWorld 0.4.2 exposes no environment seed)", "blocks": "power plan"},
+  {"id": "A11", "topic": "Positive control", "proposal": "EMPTY-library condition on H (+94 episodes/seed)", "blocks": "SAP freeze"},
+  {"id": "A12", "topic": "Compression / auxiliary calls", "proposal": "decide keep-native vs disable only if G4 records auxiliary calls", "blocks": "M7"}
+ ],
+ "sources": ["protocol/M5P_DESIGN_REVIEW.md", "results/m5p/design-review-numbers.json", "results/m5p/probe-http-path/probe.json", "audits/M5P_PILOT_READINESS.md"]
+}

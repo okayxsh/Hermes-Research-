@@ -1,0 +1,120 @@
+{
+ "m0_inputs": {
+  "checked": 61,
+  "problems": [],
+  "ok": true
+ },
+ "archives": {
+  "items": [
+   {
+    "name": "complete",
+    "expected": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+    "actual": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+    "ok": true
+   },
+   {
+    "name": "evaluation360",
+    "expected": "d52ed82e01a073f8c3382711d03f65916cb41ca89bc0b773e6845817bd37e4fd",
+    "actual": "d52ed82e01a073f8c3382711d03f65916cb41ca89bc0b773e6845817bd37e4fd",
+    "ok": true
+   },
+   {
+    "name": "acquisition180",
+    "expected": "442c18a40c18fc05e4c083595a2ea0ccf08f58061d2364768c379752e7e17f27",
+    "actual": "442c18a40c18fc05e4c083595a2ea0ccf08f58061d2364768c379752e7e17f27",
+    "ok": true
+   },
+   {
+    "name": "evaluation360_copy_paste",
+    "expected": "d52ed82e01a073f8c3382711d03f65916cb41ca89bc0b773e6845817bd37e4fd",
+    "actual": "d52ed82e01a073f8c3382711d03f65916cb41ca89bc0b773e6845817bd37e4fd",
+    "ok": true
+   }
+  ],
+  "ok": true
+ },
+ "rq1_git": {
+  "identical_to_m0_record": false,
+  "current_lines": [
+   "worktree HEAD: ref: refs/heads/feat/rq1-engineering-500-nov09-readiness",
+   "0",
+   "clone HEAD:",
+   "bca2e2c0612f53655d41f09a1b186884eb3061e0",
+   "refs/heads/feat/rq1-engineering-500 707d3f6585586dc230191027518d48509bf3e434",
+   "refs/heads/feat/rq1-engineering-500-continuation b3cea399ff4a491cc49844aa3ed1288a5b388b53",
+   "refs/heads/feat/rq1-engineering-500-nov09-readiness 275ae94a515304613c88943dccdc3e767f81ae75",
+   "refs/heads/feat/rq1-engineering-500-owner-reviewed e27188554f354d096700287a1b3c3f62cb5d11e6",
+   "refs/heads/feat/rq1-university-4gpu e916581f69771b53b86f7db5c6396436a245f596",
+   "refs/heads/main 38e9d3f9c41a44196b5ffc53c35f3a35dfaed955",
+   "refs/heads/rq1-protocol-migration d1f17d8fd78752e6f4e631e2d4449c99e9586fb2",
+   "refs/heads/runpod-preparation bca2e2c0612f53655d41f09a1b186884eb3061e0",
+   "refs/remotes/origin/HEAD 38e9d3f9c41a44196b5ffc53c35f3a35dfaed955",
+   "refs/remotes/origin/feat/rq1-engineering-500 707d3f6585586dc230191027518d48509bf3e434",
+   "refs/remotes/origin/feat/rq1-engineering-500-continuation b3cea399ff4a491cc49844aa3ed1288a5b388b53",
+   "refs/remotes/origin/feat/rq1-engineering-500-nov09-readiness 275ae94a515304613c88943dccdc3e767f81ae75",
+   "refs/remotes/origin/feat/rq1-engineering-500-owner-reviewed e27188554f354d096700287a1b3c3f62cb5d11e6",
+   "refs/remotes/origin/feat/rq1-self-authorized-engineering e916581f69771b53b86f7db5c6396436a245f596",
+   "refs/remotes/origin/feat/rq1-university-4gpu 44ef0db0ecbe9383e480051da28c9d9071ee482a",
+   "refs/remotes/origin/feat/rq1-university-integrated-20261102 6af25622464142beef25d2c248655946389e4f8b",
+   "refs/remotes/origin/main 38e9d3f9c41a44196b5ffc53c35f3a35dfaed955",
+   "refs/remotes/origin/rq1-protocol-migration c052e2cbdaa63419db4122cf08b1ccc64b38b3b4",
+   "refs/remotes/origin/runpod-preparation 1d11ed5fd2e06558df056c05dc80e45e357b7213",
+   "refs/remotes/pod-bundle/runpod-preparation 1d11ed5fd2e06558df056c05dc80e45e357b7213"
+  ],
+  "m0_lines": [
+   "worktree HEAD: ref: refs/heads/feat/rq1-engineering-500-nov09-readiness",
+   "275ae94a515304613c88943dccdc3e767f81ae75",
+   "0",
+   "clone HEAD:",
+   "runpod-preparation",
+   "bca2e2c0612f53655d41f09a1b186884eb3061e0",
+   "M AGENTS.md",
+   "M src/rq1/hermes/adapter.py",
+   "M src/rq1/hermes/plugin_runtime.py",
+   "M src/rq1/hermes/verification.py",
+   "M tests/test_hermes_integration.py",
+   "?? src/hermes_alfworld_rq1.egg-info/",
+   "refs/heads/feat/rq1-engineering-500 707d3f6585586dc230191027518d48509bf3e434",
+   "refs/heads/feat/rq1-engineering-500-continuation b3cea399ff4a491cc49844aa3ed1288a5b388b53",
+   "refs/heads/feat/rq1-engineering-500-nov09-readiness 275ae94a515304613c88943dccdc3e767f81ae75",
+   "refs/heads/feat/rq1-engineering-500-owner-reviewed e27188554f354d096700287a1b3c3f62cb5d11e6",
+   "refs/heads/feat/rq1-university-4gpu e916581f69771b53b86f7db5c6396436a245f596",
+   "refs/heads/main 38e9d3f9c41a44196b5ffc53c35f3a35dfaed955",
+   "refs/heads/rq1-protocol-migration d1f17d8fd78752e6f4e631e2d4449c99e9586fb2",
+   "refs/heads/runpod-preparation bca2e2c0612f53655d41f09a1b186884eb3061e0",
+   "refs/remotes/origin/HEAD 38e9d3f9c41a44196b5ffc53c35f3a35dfaed955",
+   "refs/remotes/origin/feat/rq1-engineering-500 707d3f6585586dc230191027518d48509bf3e434",
+   "refs/remotes/origin/feat/rq1-engineering-500-continuation b3cea399ff4a491cc49844aa3ed1288a5b388b53",
+   "refs/remotes/origin/feat/rq1-engineering-500-nov09-readiness 275ae94a515304613c88943dccdc3e767f81ae75",
+   "refs/remotes/origin/feat/rq1-engineering-500-owner-reviewed e27188554f354d096700287a1b3c3f62cb5d11e6",
+   "refs/remotes/origin/feat/rq1-self-authorized-engineering e916581f69771b53b86f7db5c6396436a245f596",
+   "refs/remotes/origin/feat/rq1-university-4gpu 44ef0db0ecbe9383e480051da28c9d9071ee482a",
+   "refs/remotes/origin/feat/rq1-university-integrated-20261102 6af25622464142beef25d2c248655946389e4f8b",
+   "refs/remotes/origin/main 38e9d3f9c41a44196b5ffc53c35f3a35dfaed955",
+   "refs/remotes/origin/rq1-protocol-migration c052e2cbdaa63419db4122cf08b1ccc64b38b3b4",
+   "refs/remotes/origin/runpod-preparation 1d11ed5fd2e06558df056c05dc80e45e357b7213",
+   "refs/remotes/pod-bundle/runpod-preparation 1d11ed5fd2e06558df056c05dc80e45e357b7213"
+  ],
+  "only_in_current": [],
+  "only_in_m0": [
+   "275ae94a515304613c88943dccdc3e767f81ae75",
+   "runpod-preparation",
+   "M AGENTS.md",
+   "M src/rq1/hermes/adapter.py",
+   "M src/rq1/hermes/plugin_runtime.py",
+   "M src/rq1/hermes/verification.py",
+   "M tests/test_hermes_integration.py",
+   "?? src/hermes_alfworld_rq1.egg-info/"
+  ]
+ },
+ "outside_workspace": {
+  "m0_baseline_files": 4915,
+  "current_files": 4915,
+  "added": [],
+  "removed": [],
+  "modified_since": [],
+  "ok": true
+ },
+ "real_user_hermes_dir_exists": false,
+ "verdict": "CHECK"
+}

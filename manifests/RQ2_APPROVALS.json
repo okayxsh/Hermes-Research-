@@ -1,0 +1,12 @@
+{
+ "schema": "rq2-approvals-v1",
+ "note": "Register of RQ2 approvals actually given by the researcher or a coauthor (e.g. Hani). EMPTY = nothing approved. Only a human approver adds entries; tools must never add or edit them. The university pilot refuses G0 and every live-inference gate until all four areas below have an entry referenced from the pilot config.",
+ "required_areas_before_m6": {
+  "model-identity-and-context": "exact model tag + full 64-hex Ollama digest (measured on the university server, then approved) + served context >= 64,000 (65,536 proposed)",
+  "hermes-source-and-packaging": "Hermes 0.22.5 commit bf0203a7 executed from .cache/hermes-bf0203a7.zip (sha256 1577fbf3...) with the M5R package identity",
+  "thinking-mode": "native-default-record (accept and record whatever the model does) or an approved-override with the exact request field",
+  "rq1-safe-isolation": "dedicated RQ2 GPU (reservation reference), dedicated RQ2 Ollama process/port, separate model store copy, RQ1 endpoints listed as prohibited"
+ },
+ "entry_format": {"id": "APPROVAL-YYYYMMDD-n", "area": "<one of the four areas>", "decision": "<what exactly was approved>", "approver": "<name>", "role": "<researcher | coauthor>", "date": "<YYYY-MM-DD>", "evidence": "<email/meeting note reference>"},
+ "approvals": []
+}

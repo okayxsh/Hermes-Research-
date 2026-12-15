@@ -1,0 +1,25 @@
+{
+ "schema": "rq2-m7a-package-v1",
+ "generated_utc": "2026-11-27T05:44:29Z",
+ "note": "Identity of the M7A library-state engine. Hashes are of working-tree bytes (verify after any transfer: core.autocrlf can change line endings). Configuration values are PROPOSED. Regenerate only by script.",
+ "files": {
+  "src/corpus/state_manifest.py": "38ca1e8e180d3bc2eb52069c06ed3537a4837c850e1ae8d64d2207c457f02c6d",
+  "src/corpus/library_state.py": "e63d98e57bef1695ab2a3a872a759690f2361344579fef09e050cb9a6c80e737",
+  "src/corpus/condition_builder.py": "dc67a7acf72794b0edb7cf627b9656de83c77674f4c50aa96559054f190d66dd",
+  "src/corpus/blanked.py": "ab8e9f08d83598f3ee04f373d229e4bf360f38af4d05aa3890849d867154effa",
+  "src/workload/virtual_clock.py": "49100e1c4ddbdb9791a0850f74c0c17d7baf5f7dd3a784c1cbd7bdb9182420bd",
+  "scripts/m7a/run_tests.py": "3a58e8719e2c97303114fabf46bb08344018ad8815490068d9aa1581fda6175f",
+  "scripts/m7a/build_package_manifest.py": "1be0db0ed5625922e997f72d8c2a29088ef1bead3ca3d4a3b0d14e3b59e0ae6e",
+  "scripts/m7a/configs/library-state.PROPOSED.json": "b2ade3e29ebb09b70ab6da4f2ab678780927ef06ba7c8a8f8d99f21f8a4bead6",
+  "tests/m7a/test_m7a_pure.py": "920a18b42f1e9c5cddcf8c46cc4f3da799de73cde534599bdeb02ae66f6e5a21",
+  "tests/m7a/test_m7a_native.py": "12bbc36ae0a3ba003123aa9fb9c20a3cfe311a0ca3644c92b27c03c8849b061e",
+  "hermes:.cache/hermes-bf0203a7.zip": "1577fbf33dead6912895e2bdb1b85ea72b11179647be77160de55f98d4678016",
+  "corpus:manifests/M2_SKILL_IMPORT_MANIFEST.json": "c43d10baa27be286e0b61ba58115949e2a0f2ce53bb3e619e1e4a42f8a7f742c"
+ },
+ "identity_sha256": "492043e092668fa86b1fbde184aeb9b690358fd8dba400e0ce6c2990b16e5e69",
+ "pilot_package_unchanged": {
+  "manifest": "manifests/M5S_PILOT_PACKAGE.json",
+  "identity_sha256": "929b7aff143e1f009930afae1f109c6d20c391c710371b404a346a1b7b788c74"
+ },
+ "baseline_commit": "7a61c092f20a3a00beb9cd5a64ed1403e1717f50"
+}

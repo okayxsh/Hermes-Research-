@@ -1,0 +1,28 @@
+{
+ "schema": "rq2-m7b-package-v1",
+ "generated_utc": "2026-11-28T12:08:42Z",
+ "note": "Identity of the M7B longitudinal stream engine. SYNTHETIC \u2014 ENGINEERING VALIDATION ONLY \u2014 NOT SCIENTIFIC EVIDENCE. Hashes are of working-tree bytes (check with scripts/m7b/check_line_endings.py after any transfer). Configuration values are PROPOSED. Regenerate only by script.",
+ "files": {
+  "src/streams/__init__.py": "e7322db45a30ee5e1a4739342ed096e1a54dea41517a9e74f383db9bc91e610a",
+  "src/streams/schedule.py": "6715a28428d0f115379ee0e49a62502c5e2c684b69f3c169745665594b2d2a34",
+  "src/streams/stream_guard.py": "280e5a0be0b4c1043b504a3247fa91c9952e6a3db1ec9ce4d0867235444dda99",
+  "src/streams/checkpoints.py": "3e7c2523ab61e9f4909c2d11f49738fdc3251f512adc1b274f8a167f571bc737",
+  "src/streams/episodes.py": "4102d41e0775d47846c2ec8e24c03bb28a8717f593db4f7613c043e6e2ad5fd4",
+  "src/streams/stream_runner.py": "6feae649f3be786204fc600227a80ad6d587bc13e6bb1345b24deb4fab9e1c44",
+  "scripts/m7b/run_tests.py": "8dac6ffaaa34f4be09cc055b12727acd351dca0a96fd3d800161df1978de531b",
+  "scripts/m7b/run_stream.py": "113e0549f62d28d1eee8ce407f6375d6a519c82b396aa2e069f43173975085c2",
+  "scripts/m7b/check_line_endings.py": "caa7bb05c8b5724d67c8dde4135b67bda7ff40e058b0cdd876ddc3ea6bdad8a3",
+  "scripts/m7b/build_package_manifest.py": "67ead976c188134ccd3d755b8de6e0221ad1bfed34899bf897f65dfe178ba8a6",
+  "scripts/m7b/configs/stream.PROPOSED.json": "2b2997d2aa9a9d843d7907075df387e51b3c00f72a2d4887173ed23b64f5d467",
+  "tests/m7b/test_m7b_pure.py": "43bb722e0b859762a1c0e99db0c0b1acf8795402703a41af060d435c7ae64079",
+  "tests/m7b/test_m7b_native.py": "f8d06fed3aee4cfaec8f3694a603aa655ac96d49817af46411df044d0a5c9410",
+  "m7a:manifests/M7A_PACKAGE.json": "417b5205bb8edd38183e0778f734de78a734d6e1759204a348c129db82629d2f",
+  "hermes:.cache/hermes-bf0203a7.zip": "1577fbf33dead6912895e2bdb1b85ea72b11179647be77160de55f98d4678016",
+  "reference:src/policies/native_reference.py": "48b708997484611e31415e6813e9a4270e1524e4c8320f0f887da038662d111c",
+  "m4b:src/m4b/episode_driver.py": "fedf840458ea4fdbe785556390e65c6ef126020de461582feac1d815b6d956d9"
+ },
+ "identity_sha256": "d8dd290bda103bd290472eadad838613ac2a564fb2068ffb30bde5f9f9fbafd0",
+ "baseline_commit": "79a0b4f37c4b2ee0d66cde8e16c721601983899e",
+ "pilot_package_identity_sha256": "929b7aff143e1f009930afae1f109c6d20c391c710371b404a346a1b7b788c74",
+ "m7a_package_identity_sha256": "492043e092668fa86b1fbde184aeb9b690358fd8dba400e0ce6c2990b16e5e69"
+}

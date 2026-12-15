@@ -1,0 +1,23 @@
+{
+ "schema": "rq2-experiment-config-v1",
+ "status": "PROPOSED",
+ "designation": "experimental",
+ "experiment_id": "rq2-confirmatory-1",
+ "protocol_freeze": "required",
+ "program": {"name": "minimum", "replicates": 3, "random_draws": 1},
+ "configs": {"state": "scripts/m7a/configs/library-state.PROPOSED.json",
+             "stream": "<runtime/approved-configs/stream.json (from scripts/m7e/configs/stream.experimental.TEMPLATE.json)>",
+             "valuation": "<runtime/approved-configs/valuation.json (from valuation.experimental.TEMPLATE.json)>",
+             "heldout": "<runtime/approved-configs/heldout.json (from heldout.experimental.TEMPLATE.json)>",
+             "analysis": "<runtime/approved-configs/analysis.json (scripts/m7d/configs/analysis.PROPOSED.json, designation experimental, status APPROVED)>",
+             "workers": "<workers.json>"},
+ "tasks": {"valuation": {"kind": "file", "file": "tasks/valuation-V.json"},
+           "heldout": {"kind": "file", "file": "<runtime/approved-configs/heldout-H.json (rq2ctl tasks heldout, stage E, before the protocol freeze)>"}},
+ "schedule": {"valuation_concurrent_with_streams": false},
+ "approvals": [],
+ "_notes": [
+  "TEMPLATE. Every <...> must be replaced; status APPROVED only after the researcher records an experiment-config approval naming this file's hash (rq2ctl config prints it).",
+  "R=3 replicates and D=1 random draw are PROPOSED defaults (decision sheet D13); changing them is a design decision, never a deadline shortcut.",
+  "protocol_freeze: required is mandatory for an experimental configuration: the M7E controller then refuses every confirmatory stage until a protocol-freeze approval naming this experiment_id and the current freeze hash is recorded (rq2ctl freeze-manifest shows the verdict). The M7D controller cannot load this file."
+ ]
+}

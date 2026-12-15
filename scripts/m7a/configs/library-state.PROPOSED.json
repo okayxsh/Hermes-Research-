@@ -1,0 +1,16 @@
+{
+ "schema": "rq2-library-state-config-v1",
+ "status": "PROPOSED",
+ "designation": "synthetic-validation",
+ "protected": [],
+ "archive_virtual_day": 0,
+ "random_base_seed": 20261127,
+ "approvals": [],
+ "_notes": [
+  "PROPOSED values only; nothing here is approved. Experimental designation is refused unless status is APPROVED and approval ids are recorded (corpus.library_state.StateConfig).",
+  "protected: [] follows the current protocol (no pinned research skills; no bundled skills installed). Any protected slug is pinned natively and excluded from EMPTY, FAMILY_REMOVED and RANDOM_K.",
+  "archive_virtual_day: virtual day at which EMPTY / FAMILY_REMOVED / RANDOM_K archives are stamped (bookkeeping archived_at only; not model-visible).",
+  "random_base_seed: base for the derived per-draw seeds of RANDOM_K (sha256 of base seed, matched NATIVE state id, draw). The number of draws D and the final seed are DECISIONS (D13-REPL).",
+  "Workload horizon, arrival rate, replicates, model seed, budgets, digest, thinking mode, GPU and the statistical hierarchy are NOT library-state parameters and are not set here."
+ ]
+}

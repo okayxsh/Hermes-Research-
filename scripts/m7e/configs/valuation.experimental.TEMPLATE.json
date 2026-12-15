@@ -1,0 +1,11 @@
+{
+ "schema": "rq2-eval-config-v1", "status": "PROPOSED", "designation": "experimental", "kind": "valuation",
+ "task_source": {"kind": "pool", "pool": "V", "file": "tasks/valuation-V.json"},
+ "seeds": [0], "budgets": {"action_limit": 50, "max_iterations": 60}, "retry": {"infrastructure_max_retries": 2},
+ "order_seed": 20261128,
+ "model": {"kind": "ollama", "name": "<approved model tag>", "approved_digest": "<64-hex>", "num_ctx": 65536},
+ "environment": {"kind": "alfworld-0.4.2", "split": "valid_seen"},
+ "conditions": {"include_archived_set": false},
+ "approvals": ["<evaluation-config approval id>"],
+ "_notes": ["TEMPLATE. model must be byte-identical to the held-out config's model block (the controller refuses otherwise). Budgets, seeds and K retries are decisions D10/D13/D12-missing."]
+}

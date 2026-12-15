@@ -1,0 +1,19 @@
+{
+ "schema": "rq2-workers-config-v1",
+ "status": "PROPOSED",
+ "workers": [
+  {"worker_id": "g0", "gpu_uuid": "<GPU-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx (approved)>",
+   "endpoint": "<http://127.0.0.1:<RQ2 port, never 11434>/v1 — this worker's OWN Ollama server>",
+   "models_dir": "<absolute path of this worker's OWN copy of the approved model>",
+   "runtime_root": "runtime/workers/g0",
+   "isolation_evidence": "<results/pilot/isolation-evidence-g0.json (filled pilot evidence for THIS server/GPU)>"}
+ ],
+ "rq1": {"gpu_uuids": ["<RQ1 GPU UUID(s), confirmed with the researcher>"],
+         "endpoints": ["<RQ1 Ollama base URL(s), confirmed>"],
+         "models_dirs": ["<RQ1 model store(s), confirmed>"]},
+ "_notes": [
+  "1 to 4 workers. Add a worker only for a GPU that is actually reserved for RQ2 and approved; never assume four GPUs are free.",
+  "Each worker needs: its own Ollama server (CUDA_VISIBLE_DEVICES = exactly its GPU UUID, OLLAMA_MODELS = its own model store, OLLAMA_NUM_PARALLEL=1, OLLAMA_CONTEXT_LENGTH >= 65536, a distinct port), its own isolation evidence file, and an entry in a recorded gpu-allocation approval whose decision names worker_id, gpu_uuid and endpoint verbatim. Its GPU UUID and endpoint must also appear verbatim in the rq1-safe-isolation approval decision.",
+  "Validate with: python -E -B scripts/m7d/rq2ctl.py workers --config <this file> [--measure]"
+ ]
+}

@@ -1,0 +1,1391 @@
+{
+ "generated_at_utc": "2026-11-14T13:46:51Z",
+ "archives": {
+  "complete": {
+   "path": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "size": 42778702,
+   "sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "sidecar_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "manifest_path": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz.manifest.json",
+   "manifest_sha256": "8849d7ad2d6b75099941988ee25cace8f2dc07b75f9bf72fb7ed27661efd6ad3",
+   "manifest_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "manifest_member_count": 3736,
+   "sidecar_match": true,
+   "manifest_match": true,
+   "sha256_after": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "unchanged": true
+  },
+  "evaluation360": {
+   "path": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-evaluation-360-final-20260914.tar.gz",
+   "size": 13077634,
+   "sha256": "d52ed82e01a073f8c3382711d03f65916cb41ca89bc0b773e6845817bd37e4fd",
+   "sidecar_sha256": "d52ed82e01a073f8c3382711d03f65916cb41ca89bc0b773e6845817bd37e4fd",
+   "manifest_path": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-evaluation-360-final-20260914.tar.gz.manifest.json",
+   "manifest_sha256": "d9c379b3507855a06780f16d47ab2cd8396bc1bf4d670a0bb674d24f91acd2f8",
+   "manifest_archive_sha256": "d52ed82e01a073f8c3382711d03f65916cb41ca89bc0b773e6845817bd37e4fd",
+   "manifest_member_count": 5117,
+   "sidecar_match": true,
+   "manifest_match": true,
+   "sha256_after": "d52ed82e01a073f8c3382711d03f65916cb41ca89bc0b773e6845817bd37e4fd",
+   "unchanged": true
+  },
+  "acquisition180": {
+   "path": "experiment/runs download results/rq1-archive/rq1-acquisition-180-final-20260914.tar.gz",
+   "size": 7058982,
+   "sha256": "442c18a40c18fc05e4c083595a2ea0ccf08f58061d2364768c379752e7e17f27",
+   "sidecar_sha256": "442c18a40c18fc05e4c083595a2ea0ccf08f58061d2364768c379752e7e17f27",
+   "sidecar_match": true,
+   "manifest_match": null,
+   "sha256_after": "442c18a40c18fc05e4c083595a2ea0ccf08f58061d2364768c379752e7e17f27",
+   "unchanged": true
+  },
+  "evaluation360_copy_paste": {
+   "path": "copy paste/rq1-evaluation-360-final-20260914.tar.gz",
+   "size": 13077634,
+   "sha256": "d52ed82e01a073f8c3382711d03f65916cb41ca89bc0b773e6845817bd37e4fd",
+   "sidecar_sha256": null,
+   "manifest_path": "copy paste/rq1-evaluation-360-final-20260914.tar.gz.manifest.json",
+   "manifest_sha256": "d9c379b3507855a06780f16d47ab2cd8396bc1bf4d670a0bb674d24f91acd2f8",
+   "manifest_archive_sha256": "d52ed82e01a073f8c3382711d03f65916cb41ca89bc0b773e6845817bd37e4fd",
+   "manifest_member_count": 5117,
+   "sidecar_match": null,
+   "manifest_match": true,
+   "sha256_after": "d52ed82e01a073f8c3382711d03f65916cb41ca89bc0b773e6845817bd37e4fd",
+   "unchanged": true
+  }
+ },
+ "copied": [
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/final-skill-pool-50.json",
+   "category": "skill_pool",
+   "role": "AUTHORITATIVE raw 50-skill pool (pool_hash 7fb4b72d...)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/final-skill-pool-50.json",
+   "expected_member_sha256": "58990cf8ed8e30899c738aca6f29c4c206005db9e50348e2336f1a8ea5ea292a",
+   "expected_member_size": 111253,
+   "extracted_sha256": "58990cf8ed8e30899c738aca6f29c4c206005db9e50348e2336f1a8ea5ea292a",
+   "written_file_sha256": "58990cf8ed8e30899c738aca6f29c4c206005db9e50348e2336f1a8ea5ea292a",
+   "size": 111253,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b-ext-181-240/skill_pool.json",
+   "category": "skill_pool",
+   "role": "extension run snapshot (50 skills); declared authority of final pool",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b-ext-181-240/skill_pool.json",
+   "expected_member_sha256": "0f4fef683b68708a3d17158944fed8c1be00ee3956881ee202940560503e62a6",
+   "expected_member_size": 76153,
+   "extracted_sha256": "0f4fef683b68708a3d17158944fed8c1be00ee3956881ee202940560503e62a6",
+   "written_file_sha256": "0f4fef683b68708a3d17158944fed8c1be00ee3956881ee202940560503e62a6",
+   "size": 76153,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b/skill_pool.json",
+   "category": "skill_pool",
+   "role": "parent run snapshot after units 1-180 (34 skills)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b/skill_pool.json",
+   "expected_member_sha256": "f71dad1c46c20466e110648b2e83675d47336253f50a64eda1b7d6a35b0b0f7e",
+   "expected_member_size": 50658,
+   "extracted_sha256": "f71dad1c46c20466e110648b2e83675d47336253f50a64eda1b7d6a35b0b0f7e",
+   "written_file_sha256": "f71dad1c46c20466e110648b2e83675d47336253f50a64eda1b7d6a35b0b0f7e",
+   "size": 50658,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/evaluation-libraries/libraries-0030f89e76c6bc4c.json",
+   "category": "library_config",
+   "role": "AUTHORITATIVE executed RQ1 libraries (Decision 012, Rule A: 0/6/12/18)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/evaluation-libraries/libraries-0030f89e76c6bc4c.json",
+   "expected_member_sha256": "e01d3a569ee8373d8cc235c4343f2b52f92c9bf41751b5d3e435ced70648e1f5",
+   "expected_member_size": 22875,
+   "extracted_sha256": "e01d3a569ee8373d8cc235c4343f2b52f92c9bf41751b5d3e435ced70648e1f5",
+   "written_file_sha256": "e01d3a569ee8373d8cc235c4343f2b52f92c9bf41751b5d3e435ced70648e1f5",
+   "size": 22875,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/configs/libraries.yaml",
+   "category": "library_config",
+   "role": "SUPERSEDED pre-amendment library config (Clean-24/Accum-60/Accum-96); conflict evidence only",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/configs/libraries.yaml",
+   "expected_member_sha256": "3a1d121b1009d2ab4c87173aa29dda383b70c7c9223286312287e9c483dd00cb",
+   "expected_member_size": 431,
+   "extracted_sha256": "3a1d121b1009d2ab4c87173aa29dda383b70c7c9223286312287e9c483dd00cb",
+   "written_file_sha256": "3a1d121b1009d2ab4c87173aa29dda383b70c7c9223286312287e9c483dd00cb",
+   "size": 431,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/core-validation-fast.csv",
+   "category": "skill_review",
+   "role": "AUTHORITATIVE completed Core review (Rule A)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/core-validation-fast.csv",
+   "expected_member_sha256": "03d9b74d0a05010eb5893c3341483a846fb07e34709de384d4c3a0be5d776948",
+   "expected_member_size": 34746,
+   "extracted_sha256": "03d9b74d0a05010eb5893c3341483a846fb07e34709de384d4c3a0be5d776948",
+   "written_file_sha256": "03d9b74d0a05010eb5893c3341483a846fb07e34709de384d4c3a0be5d776948",
+   "size": 34746,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/core-validation-fast.md",
+   "category": "skill_review",
+   "role": "Core review package / rubric",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/core-validation-fast.md",
+   "expected_member_sha256": "b43e250e9ccf61b0fd44a99cf958aad6407bb2350759339bb1f7ca36cdaf54e9",
+   "expected_member_size": 17124,
+   "extracted_sha256": "b43e250e9ccf61b0fd44a99cf958aad6407bb2350759339bb1f7ca36cdaf54e9",
+   "written_file_sha256": "b43e250e9ccf61b0fd44a99cf958aad6407bb2350759339bb1f7ca36cdaf54e9",
+   "size": 17124,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/core-validation-fast.template-c038293983eae11a.csv",
+   "category": "skill_review",
+   "role": "blank template retained by RQ1 (identical bytes to on-disk blank copy)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/core-validation-fast.template-c038293983eae11a.csv",
+   "expected_member_sha256": "c038293983eae11aa2906dee35666e3bb1afc9952c7993ecacbccef679b5f063",
+   "expected_member_size": 33300,
+   "extracted_sha256": "c038293983eae11aa2906dee35666e3bb1afc9952c7993ecacbccef679b5f063",
+   "written_file_sha256": "c038293983eae11aa2906dee35666e3bb1afc9952c7993ecacbccef679b5f063",
+   "size": 33300,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/skill-validation-review.csv",
+   "category": "skill_review",
+   "role": "machine pre-screen of all 50 skills",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/skill-validation-review.csv",
+   "expected_member_sha256": "fe983bbad9bf0b10f497f373fecc884e6286808ff8d6c494cce57e2cccdc5d4b",
+   "expected_member_size": 53620,
+   "extracted_sha256": "fe983bbad9bf0b10f497f373fecc884e6286808ff8d6c494cce57e2cccdc5d4b",
+   "written_file_sha256": "fe983bbad9bf0b10f497f373fecc884e6286808ff8d6c494cce57e2cccdc5d4b",
+   "size": 53620,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/skill-validation-review.json",
+   "category": "skill_review",
+   "role": "machine pre-screen of all 50 skills (JSON)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/skill-validation-review.json",
+   "expected_member_sha256": "68ce8da1c211335ae3ca14db2fd11b99f0edf9024379551c312b836ab0d96d58",
+   "expected_member_size": 94384,
+   "extracted_sha256": "68ce8da1c211335ae3ca14db2fd11b99f0edf9024379551c312b836ab0d96d58",
+   "written_file_sha256": "68ce8da1c211335ae3ca14db2fd11b99f0edf9024379551c312b836ab0d96d58",
+   "size": 94384,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/skill-validation-instructions.md",
+   "category": "skill_review",
+   "role": "review instructions",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/skill-validation-instructions.md",
+   "expected_member_sha256": "e343898783cb67ebe6e98a96ec4d4c4e34f655f2e07fbf4184acaf486169cab3",
+   "expected_member_size": 5631,
+   "extracted_sha256": "e343898783cb67ebe6e98a96ec4d4c4e34f655f2e07fbf4184acaf486169cab3",
+   "written_file_sha256": "e343898783cb67ebe6e98a96ec4d4c4e34f655f2e07fbf4184acaf486169cab3",
+   "size": 5631,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/task_manifests/frozen/acquisition-b64c383e0f335b90.json",
+   "category": "task_manifest",
+   "role": "frozen acquisition tasks 1-180 (train)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/task_manifests/frozen/acquisition-b64c383e0f335b90.json",
+   "expected_member_sha256": "d002ec6f73bc35a146ffbf1991416c048e2ef7a6cb668051e94348f5dd229219",
+   "expected_member_size": 1124904,
+   "extracted_sha256": "d002ec6f73bc35a146ffbf1991416c048e2ef7a6cb668051e94348f5dd229219",
+   "written_file_sha256": "d002ec6f73bc35a146ffbf1991416c048e2ef7a6cb668051e94348f5dd229219",
+   "size": 1124904,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/task_manifests/frozen_extension/acquisition-extension-4b9e3c8cda4dd809.json",
+   "category": "task_manifest",
+   "role": "frozen acquisition extension tasks 181-240 (train)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/task_manifests/frozen_extension/acquisition-extension-4b9e3c8cda4dd809.json",
+   "expected_member_sha256": "860c66eedd7cd3c99761682b9d21df1d68cc5cd6c9c1fb8ccce194c1b0ded3a0",
+   "expected_member_size": 1103716,
+   "extracted_sha256": "860c66eedd7cd3c99761682b9d21df1d68cc5cd6c9c1fb8ccce194c1b0ded3a0",
+   "written_file_sha256": "860c66eedd7cd3c99761682b9d21df1d68cc5cd6c9c1fb8ccce194c1b0ded3a0",
+   "size": 1103716,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/task_manifests/frozen_evaluation/evaluation-amended-b83a2ecacba19992.json",
+   "category": "task_manifest",
+   "role": "frozen RQ1 evaluation task set (30 valid_unseen)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/task_manifests/frozen_evaluation/evaluation-amended-b83a2ecacba19992.json",
+   "expected_member_sha256": "340f52ce660f703d9b98e1cf2a58ac195e2fe7c1c380f08b98d0419929bdb429",
+   "expected_member_size": 57758,
+   "extracted_sha256": "340f52ce660f703d9b98e1cf2a58ac195e2fe7c1c380f08b98d0419929bdb429",
+   "written_file_sha256": "340f52ce660f703d9b98e1cf2a58ac195e2fe7c1c380f08b98d0419929bdb429",
+   "size": 57758,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/task_manifests/frozen_evaluation/controlled-failures-69e1d7e924db8991.json",
+   "category": "task_manifest",
+   "role": "frozen RQ1 checkpoints/detour failures for the 30 valid_unseen tasks",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/task_manifests/frozen_evaluation/controlled-failures-69e1d7e924db8991.json",
+   "expected_member_sha256": "69e1d7e924db899131727e002e058c9206987d507c8d3751a8405aad3fabf622",
+   "expected_member_size": 392471,
+   "extracted_sha256": "69e1d7e924db899131727e002e058c9206987d507c8d3751a8405aad3fabf622",
+   "written_file_sha256": "69e1d7e924db899131727e002e058c9206987d507c8d3751a8405aad3fabf622",
+   "size": 392471,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/evaluation-matrix/c052e2cbdaa6/matrix.json",
+   "category": "task_manifest",
+   "role": "RQ1 360-unit evaluation matrix",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/evaluation-matrix/c052e2cbdaa6/matrix.json",
+   "expected_member_sha256": "a5d41d13dcef53aede716588083c81b24cff9c3b3c4a140a83d9bec86ada1828",
+   "expected_member_size": 389168,
+   "extracted_sha256": "a5d41d13dcef53aede716588083c81b24cff9c3b3c4a140a83d9bec86ada1828",
+   "written_file_sha256": "a5d41d13dcef53aede716588083c81b24cff9c3b3c4a140a83d9bec86ada1828",
+   "size": 389168,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/combined-closeout-manifest.json",
+   "category": "provenance",
+   "role": "240-episode acquisition closeout manifest",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/combined-closeout-manifest.json",
+   "expected_member_sha256": "5c16c2221bbad249bb8d3bbf834a4ff1f84dc75b1d682f1aa5a0056349aae5a8",
+   "expected_member_size": 26539,
+   "extracted_sha256": "5c16c2221bbad249bb8d3bbf834a4ff1f84dc75b1d682f1aa5a0056349aae5a8",
+   "written_file_sha256": "5c16c2221bbad249bb8d3bbf834a4ff1f84dc75b1d682f1aa5a0056349aae5a8",
+   "size": 26539,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/acquisition-yield-240.json",
+   "category": "provenance",
+   "role": "240-episode yield (incl. duplicate rejection count)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/acquisition-yield-240.json",
+   "expected_member_sha256": "2c6b92a52bdc682ae8130463dc74196d0b8819d09ad71a657bd9faffda5ebaea",
+   "expected_member_size": 15048,
+   "extracted_sha256": "2c6b92a52bdc682ae8130463dc74196d0b8819d09ad71a657bd9faffda5ebaea",
+   "written_file_sha256": "2c6b92a52bdc682ae8130463dc74196d0b8819d09ad71a657bd9faffda5ebaea",
+   "size": 15048,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/acquisition-yield-240.md",
+   "category": "provenance",
+   "role": "240-episode yield (human-readable)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/acquisition-yield-240.md",
+   "expected_member_sha256": "4fafddd58877a86b87913151091b097eb2930dd4e4587a3ecae4c4a24511ab80",
+   "expected_member_size": 2107,
+   "extracted_sha256": "4fafddd58877a86b87913151091b097eb2930dd4e4587a3ecae4c4a24511ab80",
+   "written_file_sha256": "4fafddd58877a86b87913151091b097eb2930dd4e4587a3ecae4c4a24511ab80",
+   "size": 2107,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/acquisition-hard-cap-verification.json",
+   "category": "provenance",
+   "role": "240 hard-cap verification",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/acquisition-hard-cap-verification.json",
+   "expected_member_sha256": "1c2c24ea2c028a5c0b5fa6e3ce99ebd97154058cb8f5a56f157168d022dac789",
+   "expected_member_size": 8051,
+   "extracted_sha256": "1c2c24ea2c028a5c0b5fa6e3ce99ebd97154058cb8f5a56f157168d022dac789",
+   "written_file_sha256": "1c2c24ea2c028a5c0b5fa6e3ce99ebd97154058cb8f5a56f157168d022dac789",
+   "size": 8051,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/pre-evaluation-library-feasibility.md",
+   "category": "provenance",
+   "role": "library feasibility analysis before Decision 012",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-240-final/pre-evaluation-library-feasibility.md",
+   "expected_member_sha256": "0d4fdf83bac7789ec0ee3ff43d318b40beab8faff81fd5ccbbe046920523a759",
+   "expected_member_size": 8523,
+   "extracted_sha256": "0d4fdf83bac7789ec0ee3ff43d318b40beab8faff81fd5ccbbe046920523a759",
+   "written_file_sha256": "0d4fdf83bac7789ec0ee3ff43d318b40beab8faff81fd5ccbbe046920523a759",
+   "size": 8523,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-gemma4-12b/closeout-manifest.json",
+   "category": "provenance",
+   "role": "180-episode closeout manifest",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-gemma4-12b/closeout-manifest.json",
+   "expected_member_sha256": "98c54bb3d33816da4771d7185a23a7cf2b739e550d87f59998214bf454d629de",
+   "expected_member_size": 10329,
+   "extracted_sha256": "98c54bb3d33816da4771d7185a23a7cf2b739e550d87f59998214bf454d629de",
+   "written_file_sha256": "98c54bb3d33816da4771d7185a23a7cf2b739e550d87f59998214bf454d629de",
+   "size": 10329,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-gemma4-12b/yield-report.json",
+   "category": "provenance",
+   "role": "180-episode yield",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-gemma4-12b/yield-report.json",
+   "expected_member_sha256": "959209237ea03a2cbe1fd079a46a7bcfc2268bb8f820e8113c0fb94e6b11f700",
+   "expected_member_size": 5676,
+   "extracted_sha256": "959209237ea03a2cbe1fd079a46a7bcfc2268bb8f820e8113c0fb94e6b11f700",
+   "written_file_sha256": "959209237ea03a2cbe1fd079a46a7bcfc2268bb8f820e8113c0fb94e6b11f700",
+   "size": 5676,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-gemma4-12b/yield-report.md",
+   "category": "provenance",
+   "role": "180-episode yield (human-readable)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-gemma4-12b/yield-report.md",
+   "expected_member_sha256": "6a9379af70b4ae1943ea3acd33bc275041217f55575d096df44ebbed5e3cc5a8",
+   "expected_member_size": 887,
+   "extracted_sha256": "6a9379af70b4ae1943ea3acd33bc275041217f55575d096df44ebbed5e3cc5a8",
+   "written_file_sha256": "6a9379af70b4ae1943ea3acd33bc275041217f55575d096df44ebbed5e3cc5a8",
+   "size": 887,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b/run_manifest.json",
+   "category": "provenance",
+   "role": "parent acquisition run manifest",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b/run_manifest.json",
+   "expected_member_sha256": "c3c1a28cb0a6e802fbed31b99b82e3cce2e46436c020b3740db11074ef5fc572",
+   "expected_member_size": 843,
+   "extracted_sha256": "c3c1a28cb0a6e802fbed31b99b82e3cce2e46436c020b3740db11074ef5fc572",
+   "written_file_sha256": "c3c1a28cb0a6e802fbed31b99b82e3cce2e46436c020b3740db11074ef5fc572",
+   "size": 843,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b/manifests/acquisition.json",
+   "category": "provenance",
+   "role": "parent acquisition manifest",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b/manifests/acquisition.json",
+   "expected_member_sha256": "c0d170afe84f04c87e13352eb112f5b6cf6e7277f1cea91daa1997ad7a3e576c",
+   "expected_member_size": 172257,
+   "extracted_sha256": "c0d170afe84f04c87e13352eb112f5b6cf6e7277f1cea91daa1997ad7a3e576c",
+   "written_file_sha256": "c0d170afe84f04c87e13352eb112f5b6cf6e7277f1cea91daa1997ad7a3e576c",
+   "size": 172257,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b-ext-181-240/run_manifest.json",
+   "category": "provenance",
+   "role": "extension acquisition run manifest",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b-ext-181-240/run_manifest.json",
+   "expected_member_sha256": "6a8286c656c441846e85d2d2ea3d56a9b41461517716afaa167dbed1eb8d9543",
+   "expected_member_size": 855,
+   "extracted_sha256": "6a8286c656c441846e85d2d2ea3d56a9b41461517716afaa167dbed1eb8d9543",
+   "written_file_sha256": "6a8286c656c441846e85d2d2ea3d56a9b41461517716afaa167dbed1eb8d9543",
+   "size": 855,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b-ext-181-240/manifests/acquisition.json",
+   "category": "provenance",
+   "role": "extension acquisition manifest",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b-ext-181-240/manifests/acquisition.json",
+   "expected_member_sha256": "d311330cb8b1d6405b3bc1292f2f3157c287e29fcc75fd3d4e42ad67d1f69a16",
+   "expected_member_size": 72933,
+   "extracted_sha256": "d311330cb8b1d6405b3bc1292f2f3157c287e29fcc75fd3d4e42ad67d1f69a16",
+   "written_file_sha256": "d311330cb8b1d6405b3bc1292f2f3157c287e29fcc75fd3d4e42ad67d1f69a16",
+   "size": 72933,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/evaluation-closeout/rq1-evaluation-360-final/reproducibility/frozen-identities.json",
+   "category": "provenance",
+   "role": "frozen model/retriever/software identities used in RQ1",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/evaluation-closeout/rq1-evaluation-360-final/reproducibility/frozen-identities.json",
+   "expected_member_sha256": "580f7a71e067fdbd396bc303ff1e3bbdd16ef4cc674b705c8c36d9d5623c7ccb",
+   "expected_member_size": 3633,
+   "extracted_sha256": "580f7a71e067fdbd396bc303ff1e3bbdd16ef4cc674b705c8c36d9d5623c7ccb",
+   "written_file_sha256": "580f7a71e067fdbd396bc303ff1e3bbdd16ef4cc674b705c8c36d9d5623c7ccb",
+   "size": 3633,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/evaluation-closeout/rq1-evaluation-360-final/reproducibility/git.json",
+   "category": "provenance",
+   "role": "RQ1 evaluation git identity",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/evaluation-closeout/rq1-evaluation-360-final/reproducibility/git.json",
+   "expected_member_sha256": "20fc98cb9126e1042be4b7ad5f54e4cdb722ab241e4b9456e3fc2b74625abe06",
+   "expected_member_size": 1638,
+   "extracted_sha256": "20fc98cb9126e1042be4b7ad5f54e4cdb722ab241e4b9456e3fc2b74625abe06",
+   "written_file_sha256": "20fc98cb9126e1042be4b7ad5f54e4cdb722ab241e4b9456e3fc2b74625abe06",
+   "size": 1638,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/evaluation-closeout/rq1-evaluation-360-final/reproducibility/environment.txt",
+   "category": "provenance",
+   "role": "RQ1 evaluation environment",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/evaluation-closeout/rq1-evaluation-360-final/reproducibility/environment.txt",
+   "expected_member_sha256": "dc5f55e5ea0fa697854650159e650ededda246b7eb6abd4d53412b64f3883081",
+   "expected_member_size": 2509,
+   "extracted_sha256": "dc5f55e5ea0fa697854650159e650ededda246b7eb6abd4d53412b64f3883081",
+   "written_file_sha256": "dc5f55e5ea0fa697854650159e650ededda246b7eb6abd4d53412b64f3883081",
+   "size": 2509,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/freezes/acquisition-environment-freeze.json",
+   "category": "provenance",
+   "role": "frozen protocol/environment record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/freezes/acquisition-environment-freeze.json",
+   "expected_member_sha256": "6e724d3560aaedd8b3467b235571b4c23efbc2e654c5b6e91d04fd5ce577515d",
+   "expected_member_size": 6448,
+   "extracted_sha256": "6e724d3560aaedd8b3467b235571b4c23efbc2e654c5b6e91d04fd5ce577515d",
+   "written_file_sha256": "6e724d3560aaedd8b3467b235571b4c23efbc2e654c5b6e91d04fd5ce577515d",
+   "size": 6448,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/freezes/acquisition-extension-environment-freeze.json",
+   "category": "provenance",
+   "role": "frozen protocol/environment record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/freezes/acquisition-extension-environment-freeze.json",
+   "expected_member_sha256": "58f741a5a3764212cceafecb3e80581c3a15bfa14c3d5732f4d198dfdcc9f8fc",
+   "expected_member_size": 6920,
+   "extracted_sha256": "58f741a5a3764212cceafecb3e80581c3a15bfa14c3d5732f4d198dfdcc9f8fc",
+   "written_file_sha256": "58f741a5a3764212cceafecb3e80581c3a15bfa14c3d5732f4d198dfdcc9f8fc",
+   "size": 6920,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/freezes/acquisition-extension-protocol-freeze.json",
+   "category": "provenance",
+   "role": "frozen protocol/environment record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/freezes/acquisition-extension-protocol-freeze.json",
+   "expected_member_sha256": "8ce136cd32ac1953681e8c9f44902ec12e79358707e6a38f2b72852c69419bc0",
+   "expected_member_size": 13313,
+   "extracted_sha256": "8ce136cd32ac1953681e8c9f44902ec12e79358707e6a38f2b72852c69419bc0",
+   "written_file_sha256": "8ce136cd32ac1953681e8c9f44902ec12e79358707e6a38f2b72852c69419bc0",
+   "size": 13313,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/freezes/acquisition-protocol-freeze.json",
+   "category": "provenance",
+   "role": "frozen protocol/environment record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/freezes/acquisition-protocol-freeze.json",
+   "expected_member_sha256": "014daf61415154b8d0a683888679120d6c25ca33fa7f01a05d1ce96c0b1a3699",
+   "expected_member_size": 6605,
+   "extracted_sha256": "014daf61415154b8d0a683888679120d6c25ca33fa7f01a05d1ce96c0b1a3699",
+   "written_file_sha256": "014daf61415154b8d0a683888679120d6c25ca33fa7f01a05d1ce96c0b1a3699",
+   "size": 6605,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/freezes/evaluation-amendment-freeze.json",
+   "category": "provenance",
+   "role": "frozen protocol/environment record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/freezes/evaluation-amendment-freeze.json",
+   "expected_member_sha256": "053958762b8cb994bc6c6e150191e13707d1eab4be13a6f1427d356ae8fe0089",
+   "expected_member_size": 13063,
+   "extracted_sha256": "053958762b8cb994bc6c6e150191e13707d1eab4be13a6f1427d356ae8fe0089",
+   "written_file_sha256": "053958762b8cb994bc6c6e150191e13707d1eab4be13a6f1427d356ae8fe0089",
+   "size": 13063,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/freezes/evaluation-environment-freeze.json",
+   "category": "provenance",
+   "role": "frozen protocol/environment record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/freezes/evaluation-environment-freeze.json",
+   "expected_member_sha256": "ebfb6894f8f154d3d7c920c26985281d2ccd0a939b8c47cde6cc288f74bae4dc",
+   "expected_member_size": 7091,
+   "extracted_sha256": "ebfb6894f8f154d3d7c920c26985281d2ccd0a939b8c47cde6cc288f74bae4dc",
+   "written_file_sha256": "ebfb6894f8f154d3d7c920c26985281d2ccd0a939b8c47cde6cc288f74bae4dc",
+   "size": 7091,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/freezes/evaluation-protocol-freeze.json",
+   "category": "provenance",
+   "role": "frozen protocol/environment record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/freezes/evaluation-protocol-freeze.json",
+   "expected_member_sha256": "40fcf7976da9d07334a7e8f1d405746564eff85d4519d77501b1f8e7860e6970",
+   "expected_member_size": 15133,
+   "extracted_sha256": "40fcf7976da9d07334a7e8f1d405746564eff85d4519d77501b1f8e7860e6970",
+   "written_file_sha256": "40fcf7976da9d07334a7e8f1d405746564eff85d4519d77501b1f8e7860e6970",
+   "size": 15133,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/approvals/acquisition-extension/670627a9cd88/acquisition-extension-environment.approval.json",
+   "category": "provenance",
+   "role": "approval record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/approvals/acquisition-extension/670627a9cd88/acquisition-extension-environment.approval.json",
+   "expected_member_sha256": "644f06d095fe3b6e5244e2033dcd56c8ab8bad74d84ad9850f013e94800030ba",
+   "expected_member_size": 8343,
+   "extracted_sha256": "644f06d095fe3b6e5244e2033dcd56c8ab8bad74d84ad9850f013e94800030ba",
+   "written_file_sha256": "644f06d095fe3b6e5244e2033dcd56c8ab8bad74d84ad9850f013e94800030ba",
+   "size": 8343,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/approvals/acquisition-extension/670627a9cd88/acquisition-extension-protocol.approval.json",
+   "category": "provenance",
+   "role": "approval record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/approvals/acquisition-extension/670627a9cd88/acquisition-extension-protocol.approval.json",
+   "expected_member_sha256": "432ad29bb32c804cdb67d8704f6fe7eb6a19eeb4c8cc07c1a109da8a97f3ce1d",
+   "expected_member_size": 15307,
+   "extracted_sha256": "432ad29bb32c804cdb67d8704f6fe7eb6a19eeb4c8cc07c1a109da8a97f3ce1d",
+   "written_file_sha256": "432ad29bb32c804cdb67d8704f6fe7eb6a19eeb4c8cc07c1a109da8a97f3ce1d",
+   "size": 15307,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/approvals/acquisition-extension/670627a9cd88/extension-task-freeze.approval.json",
+   "category": "provenance",
+   "role": "approval record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/approvals/acquisition-extension/670627a9cd88/extension-task-freeze.approval.json",
+   "expected_member_sha256": "d1f096056aa37e686f282df4d8a8a586bbeeecb3f3f061e56e28855f8b54b0fa",
+   "expected_member_size": 17896,
+   "extracted_sha256": "d1f096056aa37e686f282df4d8a8a586bbeeecb3f3f061e56e28855f8b54b0fa",
+   "written_file_sha256": "d1f096056aa37e686f282df4d8a8a586bbeeecb3f3f061e56e28855f8b54b0fa",
+   "size": 17896,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/approvals/acquisition/8bd452e76120/acquisition-environment.approval.json",
+   "category": "provenance",
+   "role": "approval record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/approvals/acquisition/8bd452e76120/acquisition-environment.approval.json",
+   "expected_member_sha256": "60f76986c636202b84b5dbf4ba0fef41d2e53f8f631a7baad2bb36fde472ace9",
+   "expected_member_size": 7501,
+   "extracted_sha256": "60f76986c636202b84b5dbf4ba0fef41d2e53f8f631a7baad2bb36fde472ace9",
+   "written_file_sha256": "60f76986c636202b84b5dbf4ba0fef41d2e53f8f631a7baad2bb36fde472ace9",
+   "size": 7501,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/approvals/acquisition/8bd452e76120/acquisition-protocol.approval.json",
+   "category": "provenance",
+   "role": "approval record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/approvals/acquisition/8bd452e76120/acquisition-protocol.approval.json",
+   "expected_member_sha256": "5c624fb04c2e51fbf7129d0c913c64cc12e978d338eb770ea8f349259449e2c2",
+   "expected_member_size": 7811,
+   "extracted_sha256": "5c624fb04c2e51fbf7129d0c913c64cc12e978d338eb770ea8f349259449e2c2",
+   "written_file_sha256": "5c624fb04c2e51fbf7129d0c913c64cc12e978d338eb770ea8f349259449e2c2",
+   "size": 7811,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/approvals/acquisition/8bd452e76120/task-freeze.approval.json",
+   "category": "provenance",
+   "role": "approval record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/approvals/acquisition/8bd452e76120/task-freeze.approval.json",
+   "expected_member_sha256": "9e768035b7f0a7c0732734b507a5e9418d70b09df9a405735c9c50a789b310ad",
+   "expected_member_size": 1955,
+   "extracted_sha256": "9e768035b7f0a7c0732734b507a5e9418d70b09df9a405735c9c50a789b310ad",
+   "written_file_sha256": "9e768035b7f0a7c0732734b507a5e9418d70b09df9a405735c9c50a789b310ad",
+   "size": 1955,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/approvals/evaluation-amended/c052e2cbdaa6/evaluation-amendment.approval.json",
+   "category": "provenance",
+   "role": "approval record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/approvals/evaluation-amended/c052e2cbdaa6/evaluation-amendment.approval.json",
+   "expected_member_sha256": "d5c7f08add0c5e92beccd8969779be48ff344297f58e0c8ec066b346e7df8b3d",
+   "expected_member_size": 14470,
+   "extracted_sha256": "d5c7f08add0c5e92beccd8969779be48ff344297f58e0c8ec066b346e7df8b3d",
+   "written_file_sha256": "d5c7f08add0c5e92beccd8969779be48ff344297f58e0c8ec066b346e7df8b3d",
+   "size": 14470,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/approvals/evaluation-amended/c052e2cbdaa6/evaluation-environment.approval.json",
+   "category": "provenance",
+   "role": "approval record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/approvals/evaluation-amended/c052e2cbdaa6/evaluation-environment.approval.json",
+   "expected_member_sha256": "cade6e5a6c3dbad927dfbdf51eea4de6833f85e3aa85ec60db71e8faaea27c64",
+   "expected_member_size": 8370,
+   "extracted_sha256": "cade6e5a6c3dbad927dfbdf51eea4de6833f85e3aa85ec60db71e8faaea27c64",
+   "written_file_sha256": "cade6e5a6c3dbad927dfbdf51eea4de6833f85e3aa85ec60db71e8faaea27c64",
+   "size": 8370,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/approvals/evaluation-amended/c052e2cbdaa6/evaluation-protocol.approval.json",
+   "category": "provenance",
+   "role": "approval record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/approvals/evaluation-amended/c052e2cbdaa6/evaluation-protocol.approval.json",
+   "expected_member_sha256": "f3f24f8ce5320b8d35004079d6914fdcb63ad7c5683446fbfdd74916d756fef7",
+   "expected_member_size": 16685,
+   "extracted_sha256": "f3f24f8ce5320b8d35004079d6914fdcb63ad7c5683446fbfdd74916d756fef7",
+   "written_file_sha256": "f3f24f8ce5320b8d35004079d6914fdcb63ad7c5683446fbfdd74916d756fef7",
+   "size": 16685,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/artifacts/approvals/evaluation-amended/c052e2cbdaa6/evaluation-task-freeze.approval.json",
+   "category": "provenance",
+   "role": "approval record",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/artifacts/approvals/evaluation-amended/c052e2cbdaa6/evaluation-task-freeze.approval.json",
+   "expected_member_sha256": "eb55ea44a43cf54857b0185f6710b40d36827f30f93a18a92acb6f544df906bb",
+   "expected_member_size": 16382,
+   "extracted_sha256": "eb55ea44a43cf54857b0185f6710b40d36827f30f93a18a92acb6f544df906bb",
+   "written_file_sha256": "eb55ea44a43cf54857b0185f6710b40d36827f30f93a18a92acb6f544df906bb",
+   "size": 16382,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/001-model-selection.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/001-model-selection.md",
+   "expected_member_sha256": "7f58959f41d8f715fe4522142c0defef658612886ea2343d8cfd81a96099e723",
+   "expected_member_size": 405,
+   "extracted_sha256": "7f58959f41d8f715fe4522142c0defef658612886ea2343d8cfd81a96099e723",
+   "written_file_sha256": "7f58959f41d8f715fe4522142c0defef658612886ea2343d8cfd81a96099e723",
+   "size": 405,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/002-action-space.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/002-action-space.md",
+   "expected_member_sha256": "ad1d79376b7d6937509efe91e440467e6cf84d3c2e4a415bc57b46324c662733",
+   "expected_member_size": 155,
+   "extracted_sha256": "ad1d79376b7d6937509efe91e440467e6cf84d3c2e4a415bc57b46324c662733",
+   "written_file_sha256": "ad1d79376b7d6937509efe91e440467e6cf84d3c2e4a415bc57b46324c662733",
+   "size": 155,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/003-skill-creation-policy.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/003-skill-creation-policy.md",
+   "expected_member_sha256": "13c87211ca430fa39c168612845fbb3eec989e7f1154edcfd620c198b6e25a7a",
+   "expected_member_size": 213,
+   "extracted_sha256": "13c87211ca430fa39c168612845fbb3eec989e7f1154edcfd620c198b6e25a7a",
+   "written_file_sha256": "13c87211ca430fa39c168612845fbb3eec989e7f1154edcfd620c198b6e25a7a",
+   "size": 213,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/004-snapshot-policy.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/004-snapshot-policy.md",
+   "expected_member_sha256": "21d903070e1d395c81e5348c26037fb1dcba2d0ded4e47c2fffff81d484bd394",
+   "expected_member_size": 123,
+   "extracted_sha256": "21d903070e1d395c81e5348c26037fb1dcba2d0ded4e47c2fffff81d484bd394",
+   "written_file_sha256": "21d903070e1d395c81e5348c26037fb1dcba2d0ded4e47c2fffff81d484bd394",
+   "size": 123,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/005-relevance-labelling.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/005-relevance-labelling.md",
+   "expected_member_sha256": "7c59dd657ef92ee68fe0a2de9e64654e2a8e9f75db374b15f8aa9dc79f941336",
+   "expected_member_size": 181,
+   "extracted_sha256": "7c59dd657ef92ee68fe0a2de9e64654e2a8e9f75db374b15f8aa9dc79f941336",
+   "written_file_sha256": "7c59dd657ef92ee68fe0a2de9e64654e2a8e9f75db374b15f8aa9dc79f941336",
+   "size": 181,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/006-final-run-count.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/006-final-run-count.md",
+   "expected_member_sha256": "d35ee5c975643f2612cee41cb09a1b6729571dd6258ff687c056e3bd8deefeff",
+   "expected_member_size": 115,
+   "extracted_sha256": "d35ee5c975643f2612cee41cb09a1b6729571dd6258ff687c056e3bd8deefeff",
+   "written_file_sha256": "d35ee5c975643f2612cee41cb09a1b6729571dd6258ff687c056e3bd8deefeff",
+   "size": 115,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/007-acquisition-execution-policy.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/007-acquisition-execution-policy.md",
+   "expected_member_sha256": "d1057730390607a83e9fc81b7d4a24a11bd0b879b824e03608f8f0a43d362b01",
+   "expected_member_size": 3601,
+   "extracted_sha256": "d1057730390607a83e9fc81b7d4a24a11bd0b879b824e03608f8f0a43d362b01",
+   "written_file_sha256": "d1057730390607a83e9fc81b7d4a24a11bd0b879b824e03608f8f0a43d362b01",
+   "size": 3601,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/008-action-selection-episode-history.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/008-action-selection-episode-history.md",
+   "expected_member_sha256": "8de7fc03be8f043bdd594964a4127a5db7d9746eb823ed76fee7b14e4c376546",
+   "expected_member_size": 2866,
+   "extracted_sha256": "8de7fc03be8f043bdd594964a4127a5db7d9746eb823ed76fee7b14e4c376546",
+   "written_file_sha256": "8de7fc03be8f043bdd594964a4127a5db7d9746eb823ed76fee7b14e4c376546",
+   "size": 2866,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/009-observation-interface-corrections.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/009-observation-interface-corrections.md",
+   "expected_member_sha256": "cb6638b08c52e83828393f5695934f8553e34f22e362dff131ebefbced5e021c",
+   "expected_member_size": 4645,
+   "extracted_sha256": "cb6638b08c52e83828393f5695934f8553e34f22e362dff131ebefbced5e021c",
+   "written_file_sha256": "cb6638b08c52e83828393f5695934f8553e34f22e362dff131ebefbced5e021c",
+   "size": 4645,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/010-gemma-backbone-and-model-output-failures.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/010-gemma-backbone-and-model-output-failures.md",
+   "expected_member_sha256": "ce03482deb32b143e3a80efaf42435b09a003b8d22deb713b00b2b1b182eac1b",
+   "expected_member_size": 4798,
+   "extracted_sha256": "ce03482deb32b143e3a80efaf42435b09a003b8d22deb713b00b2b1b182eac1b",
+   "written_file_sha256": "ce03482deb32b143e3a80efaf42435b09a003b8d22deb713b00b2b1b182eac1b",
+   "size": 4798,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/011-acquisition-extension-181-240.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/011-acquisition-extension-181-240.md",
+   "expected_member_sha256": "f61f175c207a63350e97e3bf8e5df973483785f93bfe2593ba824050199d1612",
+   "expected_member_size": 5822,
+   "extracted_sha256": "f61f175c207a63350e97e3bf8e5df973483785f93bfe2593ba824050199d1612",
+   "written_file_sha256": "f61f175c207a63350e97e3bf8e5df973483785f93bfe2593ba824050199d1612",
+   "size": 5822,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-complete-experiment-final/repo/docs/decisions/012-pre-evaluation-library-amendment.md",
+   "category": "provenance",
+   "role": "RQ1 decision record as archived",
+   "evidence_class": "historical_rq1_evidence",
+   "source_archive": "experiment/runs download results/rq1-final/03_Experiment_Archives/rq1-complete-experiment-final-20260914.tar.gz",
+   "source_archive_sha256": "2caf1532043dbbf12b5384b0895d595fedcd2326d245af3bb47beb219a5c5d09",
+   "archive_member": "rq1-complete-experiment-final/repo/docs/decisions/012-pre-evaluation-library-amendment.md",
+   "expected_member_sha256": "3adce12be0d8f69143c1fe15195dfdd6f540558d1fab243f65871e5fa3b6410a",
+   "expected_member_size": 7336,
+   "extracted_sha256": "3adce12be0d8f69143c1fe15195dfdd6f540558d1fab243f65871e5fa3b6410a",
+   "written_file_sha256": "3adce12be0d8f69143c1fe15195dfdd6f540558d1fab243f65871e5fa3b6410a",
+   "size": 7336,
+   "verified": true
+  },
+  {
+   "workspace_path": "inputs/rq1-repo-275ae94/university-gpu/prospective/feasibility-200-candidate.json",
+   "category": "task_manifest",
+   "role": "6 valid_seen tasks consumed by RQ1 feasibility-200 and engineering-500 runs (leakage exclusion list)",
+   "evidence_class": "historical_rq1_evidence",
+   "source_repository": "experiment/rq1-protocol-migration",
+   "source_commit": "275ae94a515304613c88943dccdc3e767f81ae75",
+   "source_path": "university-gpu/prospective/feasibility-200-candidate.json",
+   "git_blob_sha1_head": "291123a15860f3c7164c52ac234fb9f7c31ff1e8",
+   "git_blob_sha1_worktree": "291123a15860f3c7164c52ac234fb9f7c31ff1e8",
+   "extracted_sha256": "c60ead3eddcae90ffcac26fe0de55c12395fe8ee55bf782937ea6f5373590385",
+   "written_file_sha256": "c60ead3eddcae90ffcac26fe0de55c12395fe8ee55bf782937ea6f5373590385",
+   "size": 47229,
+   "verified": true
+  }
+ ],
+ "cross_checks": [
+  {
+   "check": "acquisition180 vs complete",
+   "a": "rq1-acquisition-180-final-20260914/results/final/rq1-acquisition-gemma4-12b/skill_pool.json",
+   "a_sha256": "f71dad1c46c20466e110648b2e83675d47336253f50a64eda1b7d6a35b0b0f7e",
+   "b": "rq1-complete-experiment-final/repo/results/final/rq1-acquisition-gemma4-12b/skill_pool.json",
+   "b_sha256": "f71dad1c46c20466e110648b2e83675d47336253f50a64eda1b7d6a35b0b0f7e",
+   "equal": true
+  },
+  {
+   "check": "acquisition180 vs complete",
+   "a": "rq1-acquisition-180-final-20260914/artifacts/task_manifests/frozen/acquisition-b64c383e0f335b90.json",
+   "a_sha256": "d002ec6f73bc35a146ffbf1991416c048e2ef7a6cb668051e94348f5dd229219",
+   "b": "rq1-complete-experiment-final/repo/artifacts/task_manifests/frozen/acquisition-b64c383e0f335b90.json",
+   "b_sha256": "d002ec6f73bc35a146ffbf1991416c048e2ef7a6cb668051e94348f5dd229219",
+   "equal": true
+  },
+  {
+   "check": "acquisition180 vs complete",
+   "a": "rq1-acquisition-180-final-20260914/closeout/closeout-manifest.json",
+   "a_sha256": "98c54bb3d33816da4771d7185a23a7cf2b739e550d87f59998214bf454d629de",
+   "b": "rq1-complete-experiment-final/repo/artifacts/acquisition-closeout/rq1-acquisition-gemma4-12b/closeout-manifest.json",
+   "b_sha256": "98c54bb3d33816da4771d7185a23a7cf2b739e550d87f59998214bf454d629de",
+   "equal": true
+  },
+  {
+   "check": "evaluation360 manifest vs complete manifest",
+   "a": "rq1-evaluation-360-final/repo/artifacts/evaluation-libraries/libraries-0030f89e76c6bc4c.json",
+   "a_sha256": "e01d3a569ee8373d8cc235c4343f2b52f92c9bf41751b5d3e435ced70648e1f5",
+   "b": "rq1-complete-experiment-final/repo/artifacts/evaluation-libraries/libraries-0030f89e76c6bc4c.json",
+   "b_sha256": "e01d3a569ee8373d8cc235c4343f2b52f92c9bf41751b5d3e435ced70648e1f5",
+   "equal": true
+  },
+  {
+   "check": "evaluation360 manifest vs complete manifest",
+   "a": "rq1-evaluation-360-final/repo/artifacts/evaluation-matrix/c052e2cbdaa6/matrix.json",
+   "a_sha256": "a5d41d13dcef53aede716588083c81b24cff9c3b3c4a140a83d9bec86ada1828",
+   "b": "rq1-complete-experiment-final/repo/artifacts/evaluation-matrix/c052e2cbdaa6/matrix.json",
+   "b_sha256": "a5d41d13dcef53aede716588083c81b24cff9c3b3c4a140a83d9bec86ada1828",
+   "equal": true
+  },
+  {
+   "check": "evaluation360 manifest vs complete manifest",
+   "a": "rq1-evaluation-360-final/repo/artifacts/task_manifests/frozen_evaluation/evaluation-amended-b83a2ecacba19992.json",
+   "a_sha256": "340f52ce660f703d9b98e1cf2a58ac195e2fe7c1c380f08b98d0419929bdb429",
+   "b": "rq1-complete-experiment-final/repo/artifacts/task_manifests/frozen_evaluation/evaluation-amended-b83a2ecacba19992.json",
+   "b_sha256": "340f52ce660f703d9b98e1cf2a58ac195e2fe7c1c380f08b98d0419929bdb429",
+   "equal": true
+  },
+  {
+   "check": "evaluation360 manifest vs complete manifest",
+   "a": "rq1-evaluation-360-final/repo/artifacts/task_manifests/frozen_evaluation/controlled-failures-69e1d7e924db8991.json",
+   "a_sha256": "69e1d7e924db899131727e002e058c9206987d507c8d3751a8405aad3fabf622",
+   "b": "rq1-complete-experiment-final/repo/artifacts/task_manifests/frozen_evaluation/controlled-failures-69e1d7e924db8991.json",
+   "b_sha256": "69e1d7e924db899131727e002e058c9206987d507c8d3751a8405aad3fabf622",
+   "equal": true
+  },
+  {
+   "check": "on-disk copy vs archive member",
+   "a": "copy paste/libraries-0030f89e76c6bc4c.json",
+   "a_sha256": "e01d3a569ee8373d8cc235c4343f2b52f92c9bf41751b5d3e435ced70648e1f5",
+   "b": "rq1-complete-experiment-final/repo/artifacts/evaluation-libraries/libraries-0030f89e76c6bc4c.json",
+   "b_sha256": "e01d3a569ee8373d8cc235c4343f2b52f92c9bf41751b5d3e435ced70648e1f5",
+   "equal": true
+  },
+  {
+   "check": "on-disk copy vs archive member",
+   "a": "experiment/university-friday-preparation-20261029/historical-inputs/evaluation-libraries.json",
+   "a_sha256": "e01d3a569ee8373d8cc235c4343f2b52f92c9bf41751b5d3e435ced70648e1f5",
+   "b": "rq1-complete-experiment-final/repo/artifacts/evaluation-libraries/libraries-0030f89e76c6bc4c.json",
+   "b_sha256": "e01d3a569ee8373d8cc235c4343f2b52f92c9bf41751b5d3e435ced70648e1f5",
+   "equal": true
+  },
+  {
+   "check": "on-disk copy vs archive member",
+   "a": "experiment/rq1-core-review/core-validation-fast.csv",
+   "a_sha256": "c038293983eae11aa2906dee35666e3bb1afc9952c7993ecacbccef679b5f063",
+   "b": "rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/core-validation-fast.template-c038293983eae11a.csv",
+   "b_sha256": "c038293983eae11aa2906dee35666e3bb1afc9952c7993ecacbccef679b5f063",
+   "equal": true
+  },
+  {
+   "check": "on-disk copy vs archive member",
+   "a": "experiment/rq1-core-review/core-validation-fast.md",
+   "a_sha256": "b43e250e9ccf61b0fd44a99cf958aad6407bb2350759339bb1f7ca36cdaf54e9",
+   "b": "rq1-complete-experiment-final/repo/artifacts/skill-validation/rq1-acquisition-240/core-validation-fast.md",
+   "b_sha256": "b43e250e9ccf61b0fd44a99cf958aad6407bb2350759339bb1f7ca36cdaf54e9",
+   "equal": true
+  }
+ ],
+ "skill_checks": {
+  "entry_count": 50,
+  "unique_ids": 50,
+  "unique_text_sha256": 50,
+  "unique_titles": 37,
+  "pool_index_sequence_1_50": true,
+  "per_skill_failures": [],
+  "family_counts": {
+   "clean_and_place": 9,
+   "cool_and_place": 3,
+   "heat_and_place": 15,
+   "look_at_object": 4,
+   "pick_and_place": 11,
+   "pick_two_and_place": 8
+  },
+  "final_pool_hash": "7fb4b72df6f197bd097e79ae346e5ad6498efc24ed6aa6b30c63408daf1196ba",
+  "extension_pool_hash": "7fb4b72df6f197bd097e79ae346e5ad6498efc24ed6aa6b30c63408daf1196ba",
+  "final_pool_hash_equals_extension_pool_hash": true,
+  "final_vs_extension_skill_records_identical": true,
+  "parent_34_is_prefix_of_final": true,
+  "authority_extension_snapshot_sha_matches": true,
+  "source_logs_present": 50,
+  "source_logs_containing_exact_response": 50,
+  "title_responses_in_logs": 51,
+  "title_responses_matching_pool": 51,
+  "unmatched_title_responses": [],
+  "yield240_excerpt": {
+   "generated_at": "2026-09-14T04:48:17Z",
+   "imbalance_statement": "The acquisition process itself produced an imbalanced skill distribution. Raw final counts: 11 / 8 / 4 / 9 / 15 / 3 by the six families (pick_and_place, pick_two_and_place, look_at_object, clean_and_place, heat_and_place, cool_and_place).",
+   "report_kind": "rq1-acquisition-skill-yield-240",
+   "schema_version": 1
+  },
+  "library_raw_keys": {
+   "top_level_keys": [
+    "amendment_freeze_fingerprint",
+    "core_review_sha256",
+    "core_selection",
+    "generated_at",
+    "kind",
+    "libraries",
+    "library_hashes",
+    "nesting_verified",
+    "raw_pool_hash",
+    "raw_pool_snapshot_sha256",
+    "repository_commit",
+    "review_file",
+    "rule",
+    "schema_version"
+   ]
+  },
+  "core_review_rows": 50,
+  "core_review_columns": [
+   "task_family",
+   "family_chronological_rank",
+   "pool_index",
+   "logical_acquisition_index",
+   "origin",
+   "skill_id",
+   "source_run_id",
+   "source_task_id",
+   "source_episode_events_log",
+   "skill_text",
+   "skill_text_sha256",
+   "core_review_instruction",
+   "reviewer_quality_pass",
+   "reviewer_quality_reason",
+   "reviewer_notes",
+   "reviewed_at"
+  ]
+ },
+ "source_log_checks": [
+  {
+   "skill_id": "skill_8411526f642c6c52",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_3c2835ed26b1e8b8",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_3bf15475e1029b72",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_aa9b2c7ca4488944",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_2d358154dba03aa2",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_a8c538f5941cada3",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_2b4ba61600eabb4e",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_17bc453e52ee8807",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_139d852af53e8adf",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_5f379d7b05e2fc18",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_bb45e1fbdeb777f4",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_00eb9fc68d3ac305",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_99449a8aba0e44ad",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_21ab8008bbc69873",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_8449f7baffb1a3d1",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_65c8f6bf0d404c7d",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_0f89f42d7120e48c",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_007525793be23a9c",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_ff1c32ffab66d98e",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_f44ba21d695bd933",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_12df3f02aaf0115b",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_345b6333e6930d16",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_1327626b0450fd0e",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_33d622a9a3f5e33b",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_be1851dad7bb39f6",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_2b0a630437092abb",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_3207c5640c76b591",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_f5c5d024c41ce537",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_c69895aa3438b02d",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_7afc873e75f243a5",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_8ed7fa43c578bd85",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_c556e1ee6538251d",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_a510af577d5d61ca",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_17c0bede973042b3",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_330a258f036f23bb",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_cb70d91c9cae85fb",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_6fec2d14bd21119e",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_0e7e509930b54f8c",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_0ad73c5f8b27e5e7",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_c065a6347d8273ff",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_d9d595bcdad67e24",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_ba1c4c5d4cff6e09",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_d8f7e9febf4bfd0e",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_682be79f791ac715",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_57b35c50396f77cb",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_a48631f0175ab8d7",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_6628a71e01f86ba8",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_1307e923adc776ed",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_28249c418701dadc",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  },
+  {
+   "skill_id": "skill_33a30577a01e5341",
+   "log_member_in_manifest": true,
+   "response_found_in_log": true
+  }
+ ],
+ "excluded_on_purpose": [
+  "rq1-complete-experiment-final/repo/artifacts/evaluation-reports/rq1-evaluation-gemma4-12b/relevance/KEY-DO-NOT-SHARE-WITH-RATERS.json",
+  "rq1-complete-experiment-final/repo/artifacts/evaluation-closeout/rq1-evaluation-360-final/human-relevance/key-DO-NOT-SHARE-WITH-RATERS/KEY-DO-NOT-SHARE-WITH-RATERS.json"
+ ],
+ "rq1_repo_head": "275ae94a515304613c88943dccdc3e767f81ae75"
+}

@@ -1,0 +1,23 @@
+{
+ "schema": "rq2-analysis-config-v1",
+ "status": "PROPOSED",
+ "designation": "synthetic-validation",
+ "alpha": 0.05,
+ "weighting": "task",
+ "replicate_completeness": "all",
+ "hierarchy": {"option": "A"},
+ "sign_flip": {"n_mc": 100000, "seed": 20261215, "exact_max_clusters": 16},
+ "bootstrap": {"B": 10000, "seed": 20261215},
+ "missing": {"differential_threshold": 0.02},
+ "sensitivities": {"exclude_families": ["pick_two_and_place"], "equal_family_exclude": ["pick_two_and_place"],
+                   "exclude_floorplans": []},
+ "equivalence": {"enabled": false},
+ "approvals": [],
+ "_notes": [
+  "SYNTHETIC — ENGINEERING VALIDATION ONLY until approved. Every value is PROPOSED (SAP M5S §1-§8): primary = task-weighted paired risk difference, CR1 over templates with t(G-1); floorplans fixed strata (stratified CR1 t(G-H) as sensitivity); seeds averaged within task; RANDOM draws averaged within replicate; replicates averaged per task (final-state estimand); policy-level between-stream summary reported separately.",
+  "hierarchy Option A (gate FULL-EMPTY on H, then Holm over Q2a, Q2b, Q1) or B (adds FULL-BLANKED on H in fixed sequence) is the researcher's DECISION D12; it stays descriptive until a recorded approval (area hypothesis-hierarchy) names this configuration hash.",
+  "exclude_floorplans: for a floorplan-exclusion sensitivity (e.g. the floorplan holding every cool/heat task), list its label; a confounding warning is always attached.",
+  "equivalence/noninferiority: disabled. Enabling needs a numeric margin, a written justification and a recorded approval (area equivalence-margin) naming this configuration hash; nonsignificance is never equivalence.",
+  "designation experimental requires status APPROVED and a recorded approval (area analysis-config) naming this configuration hash."
+ ]
+}

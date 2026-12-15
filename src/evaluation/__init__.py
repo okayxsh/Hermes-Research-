@@ -1,0 +1,1 @@
+"""RQ2 M7C valuation and held-out evaluation. SYNTHETIC — ENGINEERING VALIDATION ONLY — NOT SCIENTIFIC EVIDENCE."""

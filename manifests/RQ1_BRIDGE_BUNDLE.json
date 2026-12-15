@@ -1,0 +1,92 @@
+{
+ "schema": "rq2-rq1-bridge-bundle-v1",
+ "generated_utc": "2026-11-28T12:28:07Z",
+ "bundle_root": "bundles/rq1-bridge/src",
+ "files": {
+  "rq1/__init__.py": "01404731a9493e9e775fa3a26bd5120820198db67648d95ae64ef6ba95fba73c",
+  "rq1/bridge/__init__.py": "6150e11a7de23e16708613d566d0f4a9c3e5d02f73f4f940b4d77311c987798f",
+  "rq1/bridge/adapters/__init__.py": "bec3e7f6ea65d91f4b85b22daf0a50e0433a11c44654161c5c5035e21ebb3dc0",
+  "rq1/bridge/adapters/alfworld_v042.py": "72e4989235709d51bf1d9fd0b12a51e4e93226d3b546726db062f341f4ace152",
+  "rq1/bridge/adapters/base.py": "3e077e62c63a87c8af83870953217aad9cd99cbb2e51b0804c8096d93eb16525",
+  "rq1/bridge/adapters/capabilities.py": "ac630f9a4e32e2c48cb093f0c9a4d58cf1ff293b4f1da38c81b425536ad3ca29",
+  "rq1/bridge/adapters/task_index.py": "de90d2c307a332e7babd4a53a4fdd9ce469533547f6c54099d8802d0265433e1",
+  "rq1/bridge/adapters/unseen_access.py": "62ba49fc547164fa0c678083593ecd733f0c239e2c2f90bb5d2b98aaa04a5d3b",
+  "rq1/bridge/environment.py": "c08a4e6104e762976e09d5565dfaa3b494a0b6b65abe5835e1d5a11f6ee437ba",
+  "rq1/bridge/episode_manager.py": "40923afe86e697ffb76b599720d2d1915e2e6b49f6883c85aa22b988e476a11a",
+  "rq1/bridge/models.py": "32976fe88c888a51d7a9a86942a1c1424fd41f3303d4a3432e42597b905418b3",
+  "rq1/hermes/__init__.py": "190ee7019682071c31965ca8bc84f72ce35447d2aa942762d7ac8470459c2a69",
+  "rq1/hermes/adapter.py": "3653a2ffb9f0e8ba21aa705ade1789b7292796aba5ccd257385f021ed36ab026",
+  "rq1/hermes/capabilities.py": "2da4fd45af3b149dcf1761fe0a34380ae06e501c4252ab0d3e0f04baad2eb038",
+  "rq1/hermes/models.py": "7b95a85b43845fe9abe673ac66c6ae34a2949199d2a7a9efc8f7feeaedccb3ab",
+  "rq1/hermes/plugin_runtime.py": "a7d862d31c7816334f3bc5e3682971b942354f1d3f3f0472b5cca6c3fffa40c6",
+  "rq1/hermes/reconcile.py": "cf457b0f2e403a6f63267947d99536e263ba9840eec3013cbbb105ad5c217a9c",
+  "rq1/recovery/__init__.py": "b31849c0aac106fa6393216e3e8ecd68de4eefb8b128950107b4246ca6f10aa6",
+  "rq1/recovery/models.py": "d26df0a7e15f60d83758cb2dfb8de2f5a26e1d0fbf976cb4a196aac226982109",
+  "rq1/recovery/state_digest.py": "7f8dc9550897440f811963092b04047e15df22528ec492e45142e6c73dccebb6",
+  "rq1/utils/__init__.py": "4a7db26bcfeb195efec4d60a81bf18f146e0dc09c97bc8cd61565978e1285f17",
+  "rq1/utils/time.py": "6e237fcb13f33aa27d44a4b631b084e5a58b4fe65a3ca912fa93de3df4853183"
+ },
+ "line_endings": {
+  "rq1/__init__.py": "CRLF",
+  "rq1/bridge/__init__.py": "CRLF",
+  "rq1/bridge/adapters/__init__.py": "CRLF",
+  "rq1/bridge/adapters/alfworld_v042.py": "CRLF",
+  "rq1/bridge/adapters/base.py": "CRLF",
+  "rq1/bridge/adapters/capabilities.py": "CRLF",
+  "rq1/bridge/adapters/task_index.py": "CRLF",
+  "rq1/bridge/adapters/unseen_access.py": "CRLF",
+  "rq1/bridge/environment.py": "CRLF",
+  "rq1/bridge/episode_manager.py": "CRLF",
+  "rq1/bridge/models.py": "CRLF",
+  "rq1/hermes/__init__.py": "CRLF",
+  "rq1/hermes/adapter.py": "CRLF",
+  "rq1/hermes/capabilities.py": "CRLF",
+  "rq1/hermes/models.py": "CRLF",
+  "rq1/hermes/plugin_runtime.py": "CRLF",
+  "rq1/hermes/reconcile.py": "CRLF",
+  "rq1/recovery/__init__.py": "CRLF",
+  "rq1/recovery/models.py": "CRLF",
+  "rq1/recovery/state_digest.py": "CRLF",
+  "rq1/utils/__init__.py": "CRLF",
+  "rq1/utils/time.py": "CRLF"
+ },
+ "file_count": 22,
+ "closure": {
+  "method": "separate python -I -B process, only RQ1 src on sys.path, imports the entry modules",
+  "entry_modules": [
+   "rq1.bridge.episode_manager",
+   "rq1.bridge.environment",
+   "rq1.bridge.models",
+   "rq1.hermes.plugin_runtime",
+   "rq1.bridge.adapters.task_index",
+   "rq1.bridge.adapters.alfworld_v042",
+   "rq1.bridge.adapters.capabilities",
+   "rq1.bridge.adapters.unseen_access",
+   "rq1.bridge.adapters.base",
+   "rq1.recovery.state_digest",
+   "rq1.recovery.models"
+  ]
+ },
+ "source": {
+  "repository_relative": "../experiment/rq1-protocol-migration/src",
+  "worktree_head_ref": "ref: refs/heads/feat/rq1-engineering-500-nov09-readiness",
+  "note": "byte-exact copies of the laptop RQ1 working copy (CRLF preserved); RQ1 was only read"
+ },
+ "m5s_pilot_identity_cross_check": {
+  "pinned_files": 11,
+  "all_equal": true,
+  "previously_unhashed_but_executed": [
+   "rq1/__init__.py",
+   "rq1/bridge/__init__.py",
+   "rq1/bridge/adapters/__init__.py",
+   "rq1/hermes/__init__.py",
+   "rq1/hermes/adapter.py",
+   "rq1/hermes/capabilities.py",
+   "rq1/hermes/models.py",
+   "rq1/hermes/reconcile.py",
+   "rq1/recovery/__init__.py",
+   "rq1/utils/__init__.py",
+   "rq1/utils/time.py"
+  ]
+ }
+}

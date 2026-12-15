@@ -1,0 +1,17 @@
+{
+ "schema": "rq2-deploy-config-v1",
+ "model": {"name": "<approved Ollama model tag>", "approved_digest": "<full 64-hex digest named in the model approval>",
+           "num_ctx": 65536, "max_tokens": 2048, "seed": null, "request_overrides": {}},
+ "alfworld": {"data_dir": "<absolute ALFWorld 0.4.2 data directory (read-only)>",
+              "expected_data_identity": "41e622681998cab7aa417b710bf2d711d63f7b5d6201702bc62bc3cda5e740e4",
+              "expected_heldout_index_identity": "<64-hex; PROPOSED default = RQ1's recorded valid_unseen index identity 1fed84c7154bb095232fc1bb7ff98872e8c35866c34a129a59782d9a980f517e, to be named in the A9 approval>"},
+ "approvals": {"model-identity-and-context": "<approval id>", "hermes-source-and-packaging": "<approval id>",
+               "thinking-mode": "<approval id>", "rq1-safe-isolation": "<approval id>"},
+ "pilot": {"run_dir": "results/pilot/<M6 university pilot run_id>", "config": "<path of the university pilot config used for M6>"},
+ "_notes": [
+  "M7E deploy configuration shared by every worker; per-worker endpoints/GPUs live in workers.json (scripts/m7d/configs/workers.TEMPLATE.json).",
+  "Splits are bound per stage by production.stage_backend (V valid_seen, streams train, H valid_unseen only through the gated held-out adapter); there is no allowed_splits key any more.",
+  "pilot: the finished M6 run. The held-out stage re-verifies it (university mode, not stopped, G0-G8 PASS, every report hash, same model digest). The pilot itself never needs this file's pilot block, the freeze or A9.",
+  "request_overrides: only an APPROVED thinking-mode control; leave empty otherwise."
+ ]
+}

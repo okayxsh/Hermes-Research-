@@ -1,0 +1,59 @@
+"""Run ONE M3 test module in a fresh isolated Hermes home (Hermes 0.22.5 from the commit zip).
+
+Usage (Idle priority, affinity 0x3, one process at a time):
+  python -E run_m3.py <test-module-name> <run-dir> [key=value ...]
+key=value pairs are exported as RQ2_M3_<KEY> environment variables (e.g. batch=3).
+"""
+import hashlib, io, json, os, platform, sys, time, unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+WS = Path(__file__).resolve().parents[2]
+COMMIT = "bf0203a794a07aac3ff764972ab9087baa4e4f4e"
+SRC = str(WS / ".cache" / "hermes-bf0203a7.zip" / f"hermes-agent-{COMMIT}")
+DEPS = str(WS / ".deps" / "py314-h0225")
+
+modname, run_dir = sys.argv[1], Path(sys.argv[2]).resolve()
+run_dir.relative_to(WS)
+if run_dir.exists():
+    sys.exit(f"REFUSING: {run_dir} exists")
+home, user = run_dir / "home", run_dir / "user"
+home.mkdir(parents=True)
+user.mkdir()
+os.environ.update({"HERMES_HOME": str(home), "HOME": str(user), "USERPROFILE": str(user),
+                   "RQ2_M3_OUT": str(run_dir), "RQ2_WS": str(WS)})
+for kv in sys.argv[3:]:
+    k, v = kv.split("=", 1)
+    os.environ[f"RQ2_M3_{k.upper()}"] = v
+for k in list(os.environ):
+    if k.endswith("_API_KEY") or k.endswith("_TOKEN"):
+        del os.environ[k]
+sys.dont_write_bytecode = True
+sys.path[:0] = [SRC, DEPS, str(WS / "src"), str(WS / "tests" / "m3")]
+
+t0 = time.time()
+T = __import__(modname)
+stream = io.StringIO()
+result = unittest.TextTestRunner(stream=stream, verbosity=2).run(unittest.defaultTestLoader.loadTestsFromModule(T))
+(run_dir / "unittest.log").write_text(stream.getvalue(), encoding="utf-8")
+with open(run_dir / "results.jsonl", "w", encoding="utf-8") as f:
+    for r in getattr(T, "RESULTS", []):
+        f.write(json.dumps(r, ensure_ascii=False, default=str) + "\n")
+verdicts = {}
+for r in getattr(T, "RESULTS", []):
+    verdicts[r["verdict"]] = verdicts.get(r["verdict"], 0) + 1
+mod_file = Path(T.__file__)
+summary = {"module": modname, "module_sha256": hashlib.sha256(mod_file.read_bytes()).hexdigest(),
+           "runner_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+           "args": sys.argv[3:], "hermes_commit": COMMIT,
+           "loaded_skill_usage_from": sys.modules["tools.skill_usage"].__file__ if "tools.skill_usage" in sys.modules else None,
+           "python": sys.version.split()[0], "platform": platform.platform(),
+           "unittest": {"run": result.testsRun, "failures": len(result.failures), "errors": len(result.errors),
+                        "skipped": len(result.skipped), "was_successful": result.wasSuccessful()},
+           "check_verdicts": verdicts, "seconds": round(time.time() - t0, 2),
+           "finished_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+(run_dir / "summary.json").write_text(json.dumps(summary, indent=1), encoding="utf-8")
+print(json.dumps({k: summary[k] for k in ("module", "unittest", "check_verdicts", "seconds")}))
+for kind, items in (("FAIL", result.failures), ("ERROR", result.errors)):
+    for test, tb in items:
+        print(f"--- {kind}: {test.id()}\n{tb.strip().splitlines()[-1][:300]}")

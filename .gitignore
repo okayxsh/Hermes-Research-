@@ -1,0 +1,34 @@
+# Large/regenerable M1 environment artifacts (identities recorded in manifests/M1_ENVIRONMENT_LOCK.json)
+/vendor/
+/.tools/
+/.venvs/
+/.cache/
+__pycache__/
+*.pyc
+
+# Private dependency cache (ruamel.yaml etc.; identities in manifests/M1_ENVIRONMENT_LOCK.json)
+/.deps/
+# Disposable runtime homes (rebuilt by the runners)
+/runtime/
+
+# Secrets and private configuration
+.env
+.env.*
+*.pem
+*.key
+# Model weights and ALFWorld game data (never in Git)
+*.gguf
+*.safetensors
+/data/
+
+# --- Publishing hygiene (prompt 3): never track credentials, local backups or model/result bulk ---
+committing token*.txt
+*token*.txt
+*key*.txt
+*.bundle
+/inventory/
+/*.zip
+/runtime/
+*.gguf
+*.safetensors
+rq2-preflight-*.json

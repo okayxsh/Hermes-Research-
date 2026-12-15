@@ -1,0 +1,76 @@
+{
+ "schema": "rq2-pilot-config-v1",
+ "_notes": [
+  "TEMPLATE for the university GPU pilot (M6), M5R edition. Copy to university-pilot.json and replace EVERY <...> value; any remaining placeholder makes the runner refuse to start (no defaults, no fallback).",
+  "endpoint.base_url: the DEDICATED RQ2 Ollama server, explicit port, path /v1. Port 11434 (Ollama's default) is always refused. It must equal isolation.approved_rq2_endpoint and must not be the same server as any isolation.prohibited_endpoints entry (localhost aliases and this machine's own addresses count as the same server).",
+  "isolation.prohibited_endpoints: RQ1's real Ollama endpoint(s), as confirmed with the researcher. Do not guess; the list may not be empty.",
+  "isolation.evidence_file: a filled copy of scripts/pilot/configs/isolation-evidence.TEMPLATE.json inside rq2-workspace (GPU reservation, separate model store, separate process). It is checked against the RUNNING server (/proc + nvidia-smi) before every live gate.",
+  "approvals: ids of entries in manifests/RQ2_APPROVALS.json (added by the researcher/coauthor only).",
+  "approved_digest: the FULL 64-hex digest measured on the RQ2 server (/api/tags) and approved under D2. num_ctx 65536 is PROPOSED (Hermes 0.22.5 requires >= 64,000); the server must actually serve it (G2 measures).",
+  "Never set RQ1_VALID_UNSEEN_ACCESS for any RQ2 process (A9)."
+ ],
+ "mode": "university-pilot",
+ "run_id": "pilot-1",
+ "hermes_zip": ".cache/hermes-bf0203a7.zip",
+ "deps_path": null,
+ "rq1_repo": "../experiment/rq1-protocol-migration",
+ "endpoint": {
+  "kind": "ollama",
+  "base_url": "<RQ2_OLLAMA_BASE_URL, e.g. http://127.0.0.1:<RQ2_PORT>/v1>",
+  "model": "gemma4:12b",
+  "approved_digest": "<APPROVED_64_HEX_DIGEST>",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "num_ctx": 65536,
+  "seed": 1,
+  "extra_request_overrides": {},
+  "api_max_retries": 3,
+  "auto_recovery_cycles": 0
+ },
+ "isolation": {
+  "approved_rq2_endpoint": "<SAME URL AS endpoint.base_url>",
+  "prohibited_endpoints": ["<RQ1_OLLAMA_BASE_URL(S), confirmed with the researcher>"],
+  "evidence_file": "<results/pilot/isolation-evidence.json>"
+ },
+ "thinking": {"policy": "<native-default-record | approved-override>"},
+ "approvals": {
+  "model-identity-and-context": "<APPROVAL_ID>",
+  "hermes-source-and-packaging": "<APPROVAL_ID>",
+  "thinking-mode": "<APPROVAL_ID>",
+  "rq1-safe-isolation": "<APPROVAL_ID>"
+ },
+ "preflight": {"sentinel_target_tokens": 48000},
+ "alfworld": {
+  "kind": "real",
+  "data_dir": "<ALFWORLD_DATA_ROOT>",
+  "expected_data_identity": "41e622681998cab7aa417b710bf2d711d63f7b5d6201702bc62bc3cda5e740e4"
+ },
+ "pilot_tasks": [
+  "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704",
+  "valid_seen:pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334",
+  "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776",
+  "valid_seen:pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997",
+  "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350",
+  "valid_seen:pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875"
+ ],
+ "budgets": {
+  "g2_max_iterations": 1,
+  "g3_action_limit": 4,
+  "g3_max_iterations": 10,
+  "g4_action_limit": 50,
+  "g4_max_iterations": 60,
+  "g6_seed_tasks": 2,
+  "g6_seeds": [101, 202],
+  "g7_kill_after_main_calls": 3
+ },
+ "thresholds": {
+  "g2_pass": 18,
+  "g2_partial": 15,
+  "g4_min_clean_episodes": 5,
+  "g4_min_valid_tool_call_rate": 0.9
+ },
+ "rq1_protection": {
+  "protected_paths": ["../experiment/rq1-protocol-migration/src", "<OTHER RQ1 CODE OR ARCHIVE PATHS>"],
+  "live_paths": ["<RQ1 LIVE OUTPUT DIRS>"]
+ }
+}

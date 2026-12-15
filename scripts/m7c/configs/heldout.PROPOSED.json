@@ -1,0 +1,35 @@
+{
+ "schema": "rq2-eval-config-v1",
+ "status": "PROPOSED",
+ "designation": "synthetic-validation",
+ "task_source": {
+  "kind": "synthetic",
+  "per_family": 1
+ },
+ "seeds": [
+  0
+ ],
+ "budgets": {
+  "action_limit": 50,
+  "max_iterations": 60
+ },
+ "retry": {
+  "infrastructure_max_retries": 2
+ },
+ "order_seed": 20261128,
+ "model": {
+  "kind": "offline-mock",
+  "label": "pilot.mock_endpoint (NOT a model)"
+ },
+ "environment": {
+  "kind": "fake-alfworld-fixture"
+ },
+ "approvals": [],
+ "_notes": [
+  "SYNTHETIC — ENGINEERING VALIDATION ONLY — NOT SCIENTIFIC EVIDENCE. Every value is PROPOSED: budgets (M5A 50 actions / 60 iterations), infrastructure retries K=2 (SAP D12-missing), seeds (D13-REPL/A10) and order seed are DECISIONS.",
+  "Experimental use requires designation experimental + status APPROVED + approval ids, a real task pool, the ollama model adapter and ALFWorld 0.4.2, and passes evaluation.provenance.require_experimental_lineage (every config hash named in a recorded approval). M7C cannot execute that path.",
+  "Real held-out (valid_unseen) tasks additionally need a recorded protocol-freeze approval and the A9 authorisation naming the plan; M7C never loads them."
+ ],
+ "kind": "heldout",
+ "conditions": {}
+}

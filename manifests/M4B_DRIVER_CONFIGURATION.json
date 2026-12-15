@@ -1,0 +1,59 @@
+{
+  "schema": "rq2-m4b-driver-configuration-v1",
+  "created": "2026-11-14",
+  "status": "ENGINEERING configuration for the M4B scripted-model driver. NOT an experimental protocol: task-stream distribution, episode-to-day mapping, task splits, thresholds/cadence, model choice and real tool-calling performance remain UNFROZEN / UNVERIFIED (protocol/DECISIONS.md).",
+  "hermes": {"version": "0.22.5 (provisional)", "commit": "bf0203a794a07aac3ff764972ab9087baa4e4f4e",
+             "source": ".cache/hermes-bf0203a7.zip (zipimport)", "deps": {"ruamel.yaml": "0.18.16", "snowballstemmer": "3.1.1"},
+             "python": "3.14.4 (native Windows)"},
+  "runtime_paths": {"HERMES_HOME": "rq2-workspace/runtime/m4b/home (FIXED path, recreated per process; model-visible paths identical across conditions and runs)",
+                    "masked_parking": "rq2-workspace/runtime/m4b/parking (outside the skills tree)", "agent_cwd": "rq2-workspace/runtime/m4b/cwd"},
+  "hermes_config": {"curator.enabled": false, "curator.consolidate": false, "skills.creation_nudge_interval": 0,
+                    "agent.environment_probe": false, "tools.tool_search.enabled": "off", "plugins.enabled": ["rq2-alfworld"]},
+  "agent_kwargs": {"enabled_toolsets": ["skills", "alfworld_experiment"], "skip_context_files": true, "skip_memory": true,
+                   "skip_background_review": true, "platform": "cli", "quiet_mode": true, "max_iterations": 12,
+                   "base_url": "acp://rq2-scripted-fake (non-streaming chat-completions path)", "model": "rq2-scripted-fake"},
+  "alfworld_integration": {
+    "plugin": "Hermes user plugin <HERMES_HOME>/plugins/rq2-alfworld (loaded by Hermes's own plugin manager) -> src/m4b/alfworld_plugin.py",
+    "tools_exposed_to_model": ["alfworld_step", "alfworld_status"], "toolset": "alfworld_experiment",
+    "tool_schemas": "RQ1 rq1.hermes.plugin_runtime.TOOL_SCHEMAS (exact, imported read-only)",
+    "driver_only_operations": ["start (controlled initial state)", "status (verified outcome)", "abort (agent ended before terminal)"],
+    "hooks": ["pre_tool_call", "post_tool_call", "on_skill_lifecycle"],
+    "environment": "RQ1 rq1.bridge.episode_manager.EpisodeManager + rq1.bridge.environment.FakeALFWorldAdapter, imported READ-ONLY (sys.dont_write_bytecode); in-process (RQ1's localhost HTTP hop skipped)",
+    "real_alfworld": "NOT available (ALFWorld/TextWorld not installed in any local Python; no game data); NOT tested",
+    "episode_binding": "tool calls may address only the active episode of the current Hermes task id (else error_type=episode_binding)",
+    "deterministic_env_episode_id": "uuid5(9b1c6a3e-2f4d-4c1a-8e7b-0d2c5f4a6b10, hermes_task_id) via runtime rebinding of rq1.bridge.episode_manager.uuid4 during start (RQ1 file unchanged)"
+  },
+  "episode_driver": {
+    "module": "src/m4b/episode_driver.py",
+    "task_id_format": "rq2-m4b::<episode_id>::<condition>",
+    "termination_reasons": ["env_success", "action_limit", "env_failure", "agent_ended_incomplete"],
+    "outcome_source": "environment status after the conversation (never the model's final text)",
+    "virtual_clock": "fresh M3 VirtualClock per episode set to the spec's virtual time; bind_native_clock held for the whole session",
+    "budgets": {"env_action_limit": "per spec (fixtures: 10; failure fixture: 3)", "hermes_max_iterations": 12}
+  },
+  "conditions_engineering_only": {
+    "module": "src/m4b/conditions.py", "base": "50 M2 skills natively re-adopted under the bound clock at the epoch",
+    "full": "all 50 live", "masked": "selected skill parked outside the skills tree", "archived": "selected skill archived by native tools.skill_usage.archive_skill",
+    "reset": "renames + exact frozen .usage.json bytes before every episode; fingerprint verified"
+  },
+  "logging_and_checkpoint": {
+    "per_episode": ["<id>.result.json (verified outcome; hashed)", "<id>.transcript.json (model requests, tool calls/results; hashed)",
+                    "<id>.transcript.md (human-readable)", "<id>.events.jsonl (virtual-time events; hashed)",
+                    "<id>.nonhashed-realtime.json (wall seconds + Hermes history-message real timestamps; excluded from hashes)"],
+    "atomicity": "tmp write + fsync + os.replace", "checkpoint": "checkpoint.json: started -> complete(result_sha256); resume_plan() treats started-without-verified-result as INCOMPLETE",
+    "env_raw_logs": "RQ1 RawEventLog under <out>/env-logs (real-clock bookkeeping; not hashed)"
+  },
+  "file_sha256": {
+    "src/m4b/__init__.py": "9b16326d1d436d8c0297a9da0d5ea5fb5af4c8eb227c6400654dbb81ea448039",
+    "src/m4b/alfworld_plugin.py": "33a82a5b4aee746ed17a086efc0df6022d4e1d796fc8681ca9aee6f7f4b01402",
+    "src/m4b/conditions.py": "b8ca00d3443bdce8c92864edebf2236760cc61df9f80b3a57eb5b0a2c9b4cb64",
+    "src/m4b/env_bridge.py": "04a1c761cf3f45af0b20ab048e2caadec1c45e031745ac46e2d7632a4415d478",
+    "src/m4b/episode_driver.py": "fedf840458ea4fdbe785556390e65c6ef126020de461582feac1d815b6d956d9",
+    "src/m4b/eventlog.py": "71efd68a3fb8c1df62e5ca4a8a20da2b80215695d200bbadf9fe135f3c702ac3",
+    "src/m4b/hermes_session.py": "6ba6151b956aa8ff47f601d9753884f54b9dd268d0756c50b8f7aa2a86865713",
+    "tests/m4b/m4b_setup.py": "05407b68baa85940c6881ebfa54dfd3e8dd0423300bcf79bd498e04fd885c7fa",
+    "tests/m4b/test_m4b_episodes.py": "a98756d00d2afc3e002aeec1039c4484f8f47afe6ae859ae74af82815fd649c5",
+    "tests/m4b/test_m4b_smoke.py": "8affd117cef68e0583d46101b568576216d8f973f7b9d3d89688e92c7dea401c",
+    "scripts/m4b/run_m4b.py": "1038753c3cf05d413e473d1e80030e7b813667d0d5a85f427b594b2643a28209"
+  }
+}

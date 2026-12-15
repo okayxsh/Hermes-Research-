@@ -1,0 +1,44 @@
+{
+  "schema": "rq2-m3-clock-and-policy-lock-v1",
+  "created": "2026-11-14",
+  "status": "M3 infrastructure validation lock. NOT a confirmatory protocol freeze: thresholds, virtual-time mapping and task stream remain open (protocol/DECISIONS.md D3, D7, D8).",
+  "hermes": {"version": "0.22.5", "commit": "bf0203a794a07aac3ff764972ab9087baa4e4f4e",
+             "source": ".cache/hermes-bf0203a7.zip (zip sha256 1577fbf33dead6912895e2bdb1b85ea72b11179647be77160de55f98d4678016; verified 20,799/20,799 files in M1)",
+             "deps": {"ruamel.yaml": "0.18.16 (.deps/py314-h0225)"}, "python": "3.14.4 (native Windows)"},
+  "native_configuration_tested": {"stale_after_days": 14, "archive_after_days": 30, "source": "0.22.5 defaults (no config.yaml)",
+                                  "consolidation": "off (default; never invoked)", "background_skill_review": "not triggered (no agent turns)",
+                                  "automatic_curator": "not invoked; apply_automatic_transitions called directly with explicit now"},
+  "virtual_clock": {
+    "module": "src/workload/virtual_clock.py", "sha256": "49100e1c4ddbdb9791a0850f74c0c17d7baf5f7dd3a784c1cbd7bdb9182420bd",
+    "epoch": "2026-01-01T00:00:00+00:00",
+    "decision_time_injection": "agent.curator.apply_automatic_transitions(now=clock.now()) — native parameter; never None",
+    "bookkeeping_binding": "scoped runtime rebinding of the module attribute tools.skill_usage._now_iso to the virtual clock (bind_native_clock); vendor source unchanged; original restored and verified on exit; nesting refused",
+    "synthetic_inputs": ["epoch (fixed)", "event times from seeded schedules", "for the rebase route only: created_at := epoch on zero-activity adopted records"],
+    "recommended_start_state": "native re-adoption of the 50 M2 skills under the bound clock (Stage 6 L2): .usage.json sha256 e8e52e821efc7cc7316985c9ef2b89315e6f1e1caf16346af02370dc700da7ae (results/m3/stage6-run-1/virtual-start-usage.json)",
+    "uncontrolled_real_clock_sources": ["archive collision folder-name suffix (not a decision input)", "skill_ledger audit entries (not a decision input)", "curator run state / claim lock (not invoked)"]
+  },
+  "reference_policy": {"module": "src/policies/native_reference.py", "sha256": "48b708997484611e31415e6813e9a4270e1524e4c8320f0f887da038662d111c",
+                       "imports": ["__future__", "dataclasses", "datetime", "typing"], "imports_hermes": false,
+                       "rules": "R1-R8 in the module docstring (inclusive thresholds; recency anchor; zero-use grace; pinned/cron skip; restore keeps clock)"},
+  "schedules": {"module": "src/workload/schedules.py", "sha256": "587188d2733adf835085bc9b5b7684414b189724ad618a4d5f22e1b117cceb5a",
+                "seeds": "0-24", "skills_per_schedule": 8, "kinds": "seed mod 8 -> all_idle, all_busy, boundary, random x5"},
+  "tests": {
+    "tests/m3/m3_common.py": "4ee37c32bcd9ab6c13b19821630821a05876ad52e6109efcc009076f82d010bc",
+    "tests/m3/test_stage1_first_seen.py": "7cf7e5cd693da950e0a225cc0b58507ffaa3af94eabb2277ccc9be99e425ab7a",
+    "tests/m3/test_stage3_boundaries.py": "e7daf58af9247b3fe9e5abbdfcbe43700e5f35d63db1ac0bce7aaa0cb0d971ec",
+    "tests/m3/test_parity.py": "5865ecdc099a147f92f3c4ee26cbb6ef17ddef72996cf5be586114e98563c792",
+    "tests/m3/test_stage6_m2_library.py": "bb1d810b05c53477c33d75e9b22edde9e8757719523dcb9b1130e52ed84bf01e",
+    "scripts/m3/run_m3.py": "93f55a165247166c95fb6d5cf9d463f65c7f57677621cef0b43f1cef208e8dc8",
+    "scripts/m3/parity_report.py": "b0acffe9fb9637e2a829550cb49c52a8ed9eb57a6f89e48b9416a95e62e00792"
+  },
+  "results": {
+    "stage1": {"run": "results/m3/stage1-run-1", "checks": "7/7 PASS"},
+    "stage3": {"run": "results/m3/stage3-run-1", "checks": "9/9 PASS"},
+    "stage6": {"run": "results/m3/stage6-run-1", "checks": "4/4 PASS"},
+    "parity": {"runs": "results/m3/parity/batch-00..04", "cases": 1120, "mismatches": 0, "realclock_leaks": 0,
+               "coverage_file": "results/m3/parity/parity-coverage.json",
+               "coverage_sha256": "2c81e05f2462c22dc940f1a689de7e87e5c258c594cc730a99c3ff98edc3e35a",
+               "reproducibility": "results/m3/parity-rerun/batch-00 traces byte-identical to batch-00 (sha256 3b2dfffaf0195a2ab62de69d9c9d8920caef5a9e0c796dc6c2c7761f52ff9393)"}
+  },
+  "execution_policy": "one process at a time; Idle priority; affinity 0x3 (2 of 16 logical CPUs); paced writes; no extraction or bulk installs"
+}

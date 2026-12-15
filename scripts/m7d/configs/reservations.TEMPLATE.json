@@ -1,0 +1,8 @@
+{
+ "schema": "rq2-reservations-v1",
+ "reservations": [
+  {"gpu_uuid": "<GPU UUID>", "start_utc": "<YYYY-MM-DDTHH:MM:SS+00:00>", "end_utc": "<YYYY-MM-DDTHH:MM:SS+00:00>",
+   "efficiency": 0.85, "reference": "<scheduler job id / written agreement>"}
+ ],
+ "_notes": ["Only WRITTEN reservations count (budget §5.2); a GPU that merely looks idle is not capacity. efficiency < 1 accounts for gaps, ALFWorld CPU time and restarts (PROPOSED 0.85)."]
+}

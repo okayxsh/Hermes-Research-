@@ -1,0 +1,69 @@
+{
+ "schema": "rq2-m5s-pilot-package-v1",
+ "generated_utc": "2026-11-15T13:17:16Z",
+ "note": "Executable identity of the RQ2 pilot after M5S (positive GPU placement). Every gate refuses to run if the executed code differs. Outputs, configs (bound by hash per run), docs and results are excluded. Regenerate only by script. M5R results remain attributable to the M5R package below.",
+ "identity_sha256": "929b7aff143e1f009930afae1f109c6d20c391c710371b404a346a1b7b788c74",
+ "files": {
+  "scripts/pilot/run_gate.py": "7dad0a6363728e5b1d043649b35908e6d559dc647a519f4bf8228ee0586eaea2",
+  "src/agentproof/fake_model.py": "d9e3c598e4185841f58c009914dfa4e4f44a4a4d0c1a08b0176af25473d74d05",
+  "src/m4b/alfworld_plugin.py": "33a82a5b4aee746ed17a086efc0df6022d4e1d796fc8681ca9aee6f7f4b01402",
+  "src/m4b/conditions.py": "b8ca00d3443bdce8c92864edebf2236760cc61df9f80b3a57eb5b0a2c9b4cb64",
+  "src/m4b/env_bridge.py": "04a1c761cf3f45af0b20ab048e2caadec1c45e031745ac46e2d7632a4415d478",
+  "src/m4b/eventlog.py": "71efd68a3fb8c1df62e5ca4a8a20da2b80215695d200bbadf9fe135f3c702ac3",
+  "src/pilot/code_identity.py": "bcea443cc2aa9d2a3e83e35cea2ae530d83f06526f0434f8a59c0b0a47f1297c",
+  "src/pilot/context_preflight.py": "8c34f917bac8ce0d16fe7a478791ebcf1dfe83a1f81a60dbead629f0fc2f5b1a",
+  "src/pilot/driver.py": "a7f71c6aae59f2d49db3b1832d01d654d6c751917a5023abeb8135d578cd87ec",
+  "src/pilot/env_backends.py": "e1dd8127168597e4bc31e72681f993cbc9eb98cdfa9682998f89660cf8d8c047",
+  "src/pilot/gates.py": "4216d0457de39088cea1d81a0b5ca47e989d8d2973b7568aa882252fdd93aca0",
+  "src/pilot/gpu_placement.py": "4f719b105ef5a328a57a06c81c9a995878966a031a082892f0097f6b933e5444",
+  "src/pilot/identity.py": "8b77a629dec415619ec19fe163d98f7e545c7c9b08138c9c21a8862a33d78d35",
+  "src/pilot/isolation.py": "30ddb031209dc775f539575ded6b370e6ca7eb6e795e629fe906a20afabffcb3",
+  "src/pilot/library_guard.py": "4af04a1b6706304ea9cca61370248caa35e99501492cfb7806bbc9bb4780d262",
+  "src/pilot/library_guard_plugin.py": "3a4cd055009070c97ea5643cf8a69a676ef9bdf88a48885a958c2f05dd0bc3e0",
+  "src/pilot/mock_endpoint.py": "a2e765b6fc5c327dfa88f7aea7fcbbe417818b629d107e4a161dd1a09f241591",
+  "src/pilot/model_adapter.py": "41e90a73786c65282f7ec9f8dd5e356bea6914bde3785b8aa8facf9a5678af6b",
+  "src/pilot/outcomes.py": "c02c8c14a7ba860c7fac48d549fdfdcbe32b78c0600889d229de120936c361f3",
+  "src/pilot/probes.py": "159edf48e75e36d79a7e711b026b80d731372adde8c0570a28470aac4610e3ff",
+  "src/pilot/session.py": "8c4ab231feaafb90beae07e49f9147a5d759373d9923a181c3564973673b7816",
+  "src/pilot/toolcall_gate.py": "977ebb708b843db9cc677e3111fddab80dcf8742215ab4499c624e96a80271a1",
+  "src/workload/virtual_clock.py": "49100e1c4ddbdb9791a0850f74c0c17d7baf5f7dd3a784c1cbd7bdb9182420bd",
+  "hermes:.cache/hermes-bf0203a7.zip": "1577fbf33dead6912895e2bdb1b85ea72b11179647be77160de55f98d4678016",
+  "rq1:src/rq1/bridge/episode_manager.py": "40923afe86e697ffb76b599720d2d1915e2e6b49f6883c85aa22b988e476a11a",
+  "rq1:src/rq1/bridge/environment.py": "c08a4e6104e762976e09d5565dfaa3b494a0b6b65abe5835e1d5a11f6ee437ba",
+  "rq1:src/rq1/bridge/models.py": "32976fe88c888a51d7a9a86942a1c1424fd41f3303d4a3432e42597b905418b3",
+  "rq1:src/rq1/bridge/adapters/alfworld_v042.py": "72e4989235709d51bf1d9fd0b12a51e4e93226d3b546726db062f341f4ace152",
+  "rq1:src/rq1/bridge/adapters/base.py": "3e077e62c63a87c8af83870953217aad9cd99cbb2e51b0804c8096d93eb16525",
+  "rq1:src/rq1/bridge/adapters/capabilities.py": "ac630f9a4e32e2c48cb093f0c9a4d58cf1ff293b4f1da38c81b425536ad3ca29",
+  "rq1:src/rq1/bridge/adapters/task_index.py": "de90d2c307a332e7babd4a53a4fdd9ce469533547f6c54099d8802d0265433e1",
+  "rq1:src/rq1/bridge/adapters/unseen_access.py": "62ba49fc547164fa0c678083593ecd733f0c239e2c2f90bb5d2b98aaa04a5d3b",
+  "rq1:src/rq1/hermes/plugin_runtime.py": "a7d862d31c7816334f3bc5e3682971b942354f1d3f3f0472b5cca6c3fffa40c6",
+  "rq1:src/rq1/recovery/models.py": "d26df0a7e15f60d83758cb2dfb8de2f5a26e1d0fbf976cb4a196aac226982109",
+  "rq1:src/rq1/recovery/state_digest.py": "7f8dc9550897440f811963092b04047e15df22528ec492e45142e6c73dccebb6"
+ },
+ "changes_from_m5r": {
+  "changed": [
+   "scripts/pilot/run_gate.py",
+   "src/pilot/code_identity.py"
+  ],
+  "added": [
+   "src/pilot/gpu_placement.py"
+  ],
+  "removed": []
+ },
+ "previous_package": {
+  "manifest": "manifests/M5R_PILOT_PACKAGE.json",
+  "identity_sha256": "cc34aef6dae29adf25307d5938f996d6ef4e496b484f80ff8ee8a8e4e56b65ad",
+  "archived_m5r_code": {
+   "scripts/pilot/run_gate.py": {
+    "archive": "archive/m5r-pilot-package/scripts/pilot/run_gate.py",
+    "archive_sha256": "b89e250442c2614d91980616ec991cf353201c881fc2f52d2d334736fa4bb8b0",
+    "m5r_sha256": "b89e250442c2614d91980616ec991cf353201c881fc2f52d2d334736fa4bb8b0"
+   },
+   "src/pilot/code_identity.py": {
+    "archive": "archive/m5r-pilot-package/src/pilot/code_identity.py",
+    "archive_sha256": "9a899109c68be569af0951ec2415b4044f87c1528c25fb6f273eb845158ece46",
+    "m5r_sha256": "9a899109c68be569af0951ec2415b4044f87c1528c25fb6f273eb845158ece46"
+   }
+  }
+ }
+}

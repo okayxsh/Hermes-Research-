@@ -1,0 +1,37 @@
+{
+ "schema": "rq2-experiment-config-v1",
+ "status": "PROPOSED",
+ "designation": "synthetic-validation",
+ "experiment_id": "rq2-m7e-rehearsal",
+ "program": {
+  "name": "minimum",
+  "replicates": 2,
+  "random_draws": 1
+ },
+ "configs": {
+  "state": "scripts/m7a/configs/library-state.PROPOSED.json",
+  "stream": "scripts/m7e/configs/rehearsal/stream.json",
+  "valuation": "scripts/m7e/configs/rehearsal/valuation.json",
+  "heldout": "scripts/m7e/configs/rehearsal/heldout.json",
+  "analysis": "scripts/m7e/configs/rehearsal/analysis.json",
+  "workers": null
+ },
+ "tasks": {
+  "valuation": {
+   "kind": "synthetic",
+   "per_family": 1
+  },
+  "heldout": {
+   "kind": "synthetic",
+   "per_family": 1,
+   "limit": 2
+  }
+ },
+ "schedule": {
+  "valuation_concurrent_with_streams": false
+ },
+ "approvals": [],
+ "_notes": [
+  "SYNTHETIC \u2014 ENGINEERING VALIDATION ONLY \u2014 NOT SCIENTIFIC EVIDENCE. M7E end-to-end rehearsal (small laptop workload)."
+ ]
+}

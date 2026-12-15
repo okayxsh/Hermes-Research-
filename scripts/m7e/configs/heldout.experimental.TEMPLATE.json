@@ -1,0 +1,11 @@
+{
+ "schema": "rq2-eval-config-v1", "status": "PROPOSED", "designation": "experimental", "kind": "heldout",
+ "task_source": {"kind": "pool", "pool": "H", "file": "<heldout-H.json>"},
+ "seeds": [0], "budgets": {"action_limit": 50, "max_iterations": 60}, "retry": {"infrastructure_max_retries": 2},
+ "order_seed": 20261128,
+ "model": {"kind": "ollama", "name": "<approved model tag>", "approved_digest": "<64-hex>", "num_ctx": 65536},
+ "environment": {"kind": "alfworld-0.4.2", "split": "valid_unseen"},
+ "conditions": {},
+ "approvals": ["<evaluation-config approval id>"],
+ "_notes": ["TEMPLATE. Real H execution additionally needs the M6 pilot, the protocol-freeze approval and the A9 authorisation (production.heldout)."]
+}

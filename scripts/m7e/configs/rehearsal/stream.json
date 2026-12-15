@@ -1,0 +1,11 @@
+{
+ "schema": "rq2-stream-config-v1", "status": "PROPOSED", "designation": "synthetic-validation",
+ "epoch": "2026-01-01T00:00:00+00:00", "horizon_days": 14, "arrival_rate_per_day": 0.5,
+ "family_weights": {"look_at_object": 268, "pick_and_place": 750, "clean_and_place": 610, "cool_and_place": 493,
+                    "heat_and_place": 419, "pick_two_and_place": 773},
+ "curator_pass_interval_days": 7, "replicates": 2, "base_seed": 20261129,
+ "task_pool": {"kind": "synthetic", "per_family": 50},
+ "episode": {"mode": "agent-scripted", "selection_policy": "none"},
+ "approvals": [],
+ "_notes": ["SYNTHETIC — ENGINEERING VALIDATION ONLY — NOT SCIENTIFIC EVIDENCE. M7E rehearsal: live-stream mode through the production StageBackend with injected transport."]
+}

@@ -1,0 +1,68 @@
+{
+ "schema": "rq2-m5p-pilot-package-v1",
+ "created_utc": "2026-11-15T06:05:59Z",
+ "note": "Regenerate only by script. Nothing here is approved; the package is engineering code for the M6 pilot.",
+ "hermes": {
+  "commit": "bf0203a794a07aac3ff764972ab9087baa4e4f4e",
+  "zip": ".cache/hermes-bf0203a7.zip",
+  "zip_sha256": "1577fbf33dead6912895e2bdb1b85ea72b11179647be77160de55f98d4678016"
+ },
+ "rq1_repo_relative": "../experiment/rq1-protocol-migration",
+ "rq1_imported_sha256": {
+  "src/rq1/bridge/episode_manager.py": "40923afe86e697ffb76b599720d2d1915e2e6b49f6883c85aa22b988e476a11a",
+  "src/rq1/bridge/environment.py": "c08a4e6104e762976e09d5565dfaa3b494a0b6b65abe5835e1d5a11f6ee437ba",
+  "src/rq1/bridge/models.py": "32976fe88c888a51d7a9a86942a1c1424fd41f3303d4a3432e42597b905418b3",
+  "src/rq1/bridge/adapters/alfworld_v042.py": "72e4989235709d51bf1d9fd0b12a51e4e93226d3b546726db062f341f4ace152",
+  "src/rq1/bridge/adapters/base.py": "3e077e62c63a87c8af83870953217aad9cd99cbb2e51b0804c8096d93eb16525",
+  "src/rq1/bridge/adapters/capabilities.py": "ac630f9a4e32e2c48cb093f0c9a4d58cf1ff293b4f1da38c81b425536ad3ca29",
+  "src/rq1/bridge/adapters/task_index.py": "de90d2c307a332e7babd4a53a4fdd9ce469533547f6c54099d8802d0265433e1",
+  "src/rq1/bridge/adapters/unseen_access.py": "62ba49fc547164fa0c678083593ecd733f0c239e2c2f90bb5d2b98aaa04a5d3b",
+  "src/rq1/hermes/plugin_runtime.py": "a7d862d31c7816334f3bc5e3682971b942354f1d3f3f0472b5cca6c3fffa40c6",
+  "src/rq1/recovery/models.py": "d26df0a7e15f60d83758cb2dfb8de2f5a26e1d0fbf976cb4a196aac226982109",
+  "src/rq1/recovery/state_digest.py": "7f8dc9550897440f811963092b04047e15df22528ec492e45142e6c73dccebb6"
+ },
+ "m4b_suite_head_ref_file": {
+  "path_relative": "experiment/runpod-preparation-clone/.git/worktrees/rq1-protocol-migration/HEAD",
+  "sha256": "78f0502a6c2e8acc7ddcbad9a9f154e73a5ae2a993c57a87aa5d8c4065fa9895"
+ },
+ "reused_unchanged_sha256": {
+  "src/m4b/env_bridge.py": "04a1c761cf3f45af0b20ab048e2caadec1c45e031745ac46e2d7632a4415d478",
+  "src/m4b/alfworld_plugin.py": "33a82a5b4aee746ed17a086efc0df6022d4e1d796fc8681ca9aee6f7f4b01402",
+  "src/m4b/conditions.py": "b8ca00d3443bdce8c92864edebf2236760cc61df9f80b3a57eb5b0a2c9b4cb64",
+  "src/m4b/eventlog.py": "71efd68a3fb8c1df62e5ca4a8a20da2b80215695d200bbadf9fe135f3c702ac3",
+  "src/m4b/episode_driver.py": "fedf840458ea4fdbe785556390e65c6ef126020de461582feac1d815b6d956d9",
+  "src/m4b/hermes_session.py": "6ba6151b956aa8ff47f601d9753884f54b9dd268d0756c50b8f7aa2a86865713",
+  "src/agentproof/fake_model.py": "d9e3c598e4185841f58c009914dfa4e4f44a4a4d0c1a08b0176af25473d74d05",
+  "src/workload/virtual_clock.py": "49100e1c4ddbdb9791a0850f74c0c17d7baf5f7dd3a784c1cbd7bdb9182420bd",
+  "src/pilot/toolcall_gate.py": "977ebb708b843db9cc677e3111fddab80dcf8742215ab4499c624e96a80271a1"
+ },
+ "files_sha256": {
+  "audits/M5P_PILOT_READINESS.md": "4a77241046bac2840dbcf29a0877b995ee29ac25506458e1d7bb75ffec157dde",
+  "docs/UNIVERSITY_GPU_PILOT_CHECKLIST_M5P.md": "75fbbeb48504e183afb8610453834d4463f43d55f061c18e83b29340c4b62164",
+  "manifests/M5P_OPEN_DECISIONS.json": "954211ed7c1a9ee2d004135bcc2f4b49079d001d56e73ded817aab82b29b7aeb",
+  "protocol/M5P_DESIGN_REVIEW.md": "e03ec4139915c41a224ec130fc305d437454f60d732c37a868f342e2a74ff666",
+  "scripts/m5p/build_package_manifest.py": "9dc98c4e4aad17515b1f907becb02c8859ff95574680cd2a4281fb2fae732cd8",
+  "scripts/m5p/build_test_summary.py": "6d512b918f7aeeda92b741bca83c7f291d70d860e6742c21b929449e020f8d55",
+  "scripts/m5p/design_review_numbers.py": "880be3e2518aadb710724510c055596aca40d449387d1b31a83d2b04e6155ec3",
+  "scripts/m5p/env_fault_check.py": "b9e454c6c32da155f90b3535d85b88c20158fd56aa43099cc9e42b9a9ef6266a",
+  "scripts/m5p/parity_m4b.py": "3a6e9ecd9bc5ee7317a39a897b9eed0a745f1fc5527c3a453bec4fc7ce6d60cc",
+  "scripts/m5p/probe_http_path.py": "c17cfa713af2ec9ab26dd531d065ceb66b18953e4f886ba047c5c88db3e5bbb5",
+  "scripts/m5p/run_unit_tests.py": "e2a7c20de283357afccd61759c7db91d03a10f6dd66132663b39ebbe8a5c9088",
+  "scripts/m5p/verify_locks.py": "05c924bcc68384b72eb68eb742635f4ddb732211c49dfc37d1c833930653d501",
+  "scripts/m5p/verify_transfer.py": "c7ba725e2926daf8bd18e30361f3f83da02848d1e595ba26308aba4d0d33510c",
+  "scripts/pilot/configs/offline-validation-g0-fail.json": "bafefd71416f94860ff1b746e4f2504f036896a7a13a17a66a8fdfb03b8db37c",
+  "scripts/pilot/configs/offline-validation.json": "32e4fd6d1d3e91b1eea0c2e5758b89247b1cc8df0e11ba2a25ff8ad433bd9be3",
+  "scripts/pilot/configs/university-pilot.TEMPLATE.json": "f04a33bab4a4458d8f997d906179224b6008ab6f896bb43ee0147949862e5bbe",
+  "scripts/pilot/run_gate.py": "2382bc0570899d345c78e2f9ee070b320600c6d4382db443b22761e75eed9f34",
+  "src/pilot/driver.py": "bbcc7eda2d8f77765cb26a0b65aa73799f0339068ab1c25c3f9504e2f5e93845",
+  "src/pilot/env_backends.py": "e1dd8127168597e4bc31e72681f993cbc9eb98cdfa9682998f89660cf8d8c047",
+  "src/pilot/gates.py": "5b0bc9a6c8777444c74175e73552882c24ca8dcfc42927cf06b51bbf65f7c81c",
+  "src/pilot/identity.py": "8b77a629dec415619ec19fe163d98f7e545c7c9b08138c9c21a8862a33d78d35",
+  "src/pilot/mock_endpoint.py": "c63bfbaeaf3b823422faaa86c4272708664b66c6cdbc8a133bb622766e24fee6",
+  "src/pilot/model_adapter.py": "b38fbcf395eb141f0eba039738f5547468e11c82b007b94de1878080137df487",
+  "src/pilot/probes.py": "159edf48e75e36d79a7e711b026b80d731372adde8c0570a28470aac4610e3ff",
+  "src/pilot/session.py": "6a298696a65a1eadeb776819a0b014855b18efe27002c4560438d74484b33748",
+  "src/pilot/toolcall_gate.py": "977ebb708b843db9cc677e3111fddab80dcf8742215ab4499c624e96a80271a1",
+  "tests/m5p/test_m5p_units.py": "4e4b60822d1adfa5d7cd487693b0a2e2ef53b5b7b738f6a869393c4c9b182007"
+ }
+}

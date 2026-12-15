@@ -1,0 +1,231 @@
+{
+ "manifests": [
+  "manifests/M1_ENVIRONMENT_LOCK.json",
+  "manifests/M2_SKILL_IMPORT_MANIFEST.json",
+  "manifests/M3_CLOCK_AND_POLICY_LOCK.json",
+  "manifests/M4B_DRIVER_CONFIGURATION.json",
+  "results/m4a/m4a-summary.json",
+  "results/m4b/m4b-summary.json"
+ ],
+ "locked_files": 36,
+ "matching": 36,
+ "mismatches": [],
+ "files": {
+  "results/m4a/determinism-compare.json": {
+   "ok": true,
+   "sources": [
+    "results/m4a/m4a-summary.json"
+   ]
+  },
+  "scripts/m1/build_test_summary.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M1_ENVIRONMENT_LOCK.json"
+   ]
+  },
+  "scripts/m1/env_snapshot.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M1_ENVIRONMENT_LOCK.json"
+   ]
+  },
+  "scripts/m1/isolation_check.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M1_ENVIRONMENT_LOCK.json"
+   ]
+  },
+  "scripts/m1/probe_imports.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M1_ENVIRONMENT_LOCK.json"
+   ]
+  },
+  "scripts/m1/verify_tree.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M1_ENVIRONMENT_LOCK.json"
+   ]
+  },
+  "scripts/m1/verify_zip.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M1_ENVIRONMENT_LOCK.json"
+   ]
+  },
+  "scripts/m1/zip_grep.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M1_ENVIRONMENT_LOCK.json"
+   ]
+  },
+  "scripts/m3/parity_report.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M3_CLOCK_AND_POLICY_LOCK.json"
+   ]
+  },
+  "scripts/m3/run_m3.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M3_CLOCK_AND_POLICY_LOCK.json"
+   ]
+  },
+  "scripts/m4a/compare_runs.py": {
+   "ok": true,
+   "sources": [
+    "results/m4a/m4a-summary.json"
+   ]
+  },
+  "scripts/m4a/diff_transcript.py": {
+   "ok": true,
+   "sources": [
+    "results/m4a/m4a-summary.json"
+   ]
+  },
+  "scripts/m4a/probe_imports_m4a.py": {
+   "ok": true,
+   "sources": [
+    "results/m4a/m4a-summary.json"
+   ]
+  },
+  "scripts/m4a/run_m4a.py": {
+   "ok": true,
+   "sources": [
+    "results/m4a/m4a-summary.json"
+   ]
+  },
+  "scripts/m4a/zip_grep_utf8.py": {
+   "ok": true,
+   "sources": [
+    "results/m4a/m4a-summary.json"
+   ]
+  },
+  "scripts/m4b/run_m4b.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M4B_DRIVER_CONFIGURATION.json"
+   ]
+  },
+  "src/agentproof/fake_model.py": {
+   "ok": true,
+   "sources": [
+    "results/m4a/m4a-summary.json"
+   ]
+  },
+  "src/corpus/importer.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M2_SKILL_IMPORT_MANIFEST.json"
+   ]
+  },
+  "src/m4b/__init__.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M4B_DRIVER_CONFIGURATION.json"
+   ]
+  },
+  "src/m4b/alfworld_plugin.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M4B_DRIVER_CONFIGURATION.json"
+   ]
+  },
+  "src/m4b/conditions.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M4B_DRIVER_CONFIGURATION.json"
+   ]
+  },
+  "src/m4b/env_bridge.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M4B_DRIVER_CONFIGURATION.json"
+   ]
+  },
+  "src/m4b/episode_driver.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M4B_DRIVER_CONFIGURATION.json"
+   ]
+  },
+  "src/m4b/eventlog.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M4B_DRIVER_CONFIGURATION.json"
+   ]
+  },
+  "src/m4b/hermes_session.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M4B_DRIVER_CONFIGURATION.json"
+   ]
+  },
+  "tests/m3/m3_common.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M3_CLOCK_AND_POLICY_LOCK.json"
+   ]
+  },
+  "tests/m3/test_parity.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M3_CLOCK_AND_POLICY_LOCK.json"
+   ]
+  },
+  "tests/m3/test_stage1_first_seen.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M3_CLOCK_AND_POLICY_LOCK.json"
+   ]
+  },
+  "tests/m3/test_stage3_boundaries.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M3_CLOCK_AND_POLICY_LOCK.json"
+   ]
+  },
+  "tests/m3/test_stage6_m2_library.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M3_CLOCK_AND_POLICY_LOCK.json"
+   ]
+  },
+  "tests/m4a/agent_harness.py": {
+   "ok": true,
+   "sources": [
+    "results/m4a/m4a-summary.json"
+   ]
+  },
+  "tests/m4a/test_native_agent.py": {
+   "ok": true,
+   "sources": [
+    "results/m4a/m4a-summary.json"
+   ]
+  },
+  "tests/m4a/test_smoke.py": {
+   "ok": true,
+   "sources": [
+    "results/m4a/m4a-summary.json"
+   ]
+  },
+  "tests/m4b/m4b_setup.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M4B_DRIVER_CONFIGURATION.json"
+   ]
+  },
+  "tests/m4b/test_m4b_episodes.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M4B_DRIVER_CONFIGURATION.json"
+   ]
+  },
+  "tests/m4b/test_m4b_smoke.py": {
+   "ok": true,
+   "sources": [
+    "manifests/M4B_DRIVER_CONFIGURATION.json"
+   ]
+  }
+ }
+}

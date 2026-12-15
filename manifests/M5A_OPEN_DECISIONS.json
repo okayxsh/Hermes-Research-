@@ -1,0 +1,26 @@
+{
+  "schema": "rq2-m5a-open-decisions-v1",
+  "created": "2026-11-14",
+  "note": "Nothing here is approved. Status values: PROPOSED (recommendation awaiting approval), UNVERIFIED (depends on university-machine facts), REQUIRES APPROVAL (researcher choice needed; no recommendation is binding).",
+  "decisions": [
+    {"id": "D1", "topic": "Hermes version/commit", "proposal": "0.22.5 @ bf0203a794a07aac3ff764972ab9087baa4e4f4e", "status": "UNVERIFIED", "blocking": "university install must match the commit (G0); re-run M1/M3/M4A/M4B suites there (G1)"},
+    {"id": "D2", "topic": "Model and exact digest", "proposal": "gemma4:12b Q4_K_M, temperature 0, num_ctx 32768, num_predict 2048", "status": "REQUIRES APPROVAL", "detail": "historical RQ1 digest 4eb23ef1... vs prospective 6114515d...; tool-calling capability UNVERIFIED (G2)"},
+    {"id": "D3", "topic": "Mechanism framing", "proposal": "inactivity/recency-based archival (not frequency pruning); 'use' = native load event", "status": "PROPOSED", "evidence": "M3 B03/B04; researcher RQ wording (M5A) already uses inactivity"},
+    {"id": "D4", "topic": "High-value definition", "proposal": "CI lower bound > 0 and point estimate >= delta_hv = 0.10; negligible if CI within +/-0.05; else uncertain", "status": "REQUIRES APPROVAL"},
+    {"id": "D7a", "topic": "Virtual horizon", "proposal": "90 virtual days", "status": "PROPOSED"},
+    {"id": "D7b", "topic": "Arrival rate lambda (tasks/virtual day)", "proposal": "set from pilot throughput", "status": "REQUIRES APPROVAL", "blocking": "G6 runtime"},
+    {"id": "D7c", "topic": "Curator cadence", "proposal": "explicit native pass every 7 virtual days (native 168 h interval); daily as optional sensitivity", "status": "PROPOSED"},
+    {"id": "D7d", "topic": "Thresholds", "proposal": "native defaults 14 d stale / 30 d archive", "status": "PROPOSED"},
+    {"id": "D8", "topic": "Stream family mix", "proposal": "proportional to pool S empirical family distribution; uniform as optional sensitivity", "status": "PROPOSED"},
+    {"id": "D8b", "topic": "Rare-task operational definition", "proposal": "family with expected inter-arrival 1/(lambda*p_f) > 30 virtual days", "status": "PROPOSED"},
+    {"id": "D9", "topic": "Unit of causal value", "proposal": "near-duplicate clusters (same family and identical title or difflib body ratio >= 0.90, single linkage); per-skill secondary", "status": "REQUIRES APPROVAL"},
+    {"id": "D9b", "topic": "Applicability restriction for value tasks", "proposal": "same-family V tasks + seeded cross-family check", "status": "REQUIRES APPROVAL"},
+    {"id": "D10", "topic": "Task pools", "proposal": "P=6 valid_seen engineering; V=134 valid_seen; S=3,313 train (minus RQ1 acquisition 240); H=94 valid_unseen (minus RQ1 30 eval + 10 replaced)", "status": "UNVERIFIED", "blocking": "university data-root identity and task availability (split plan section 5)"},
+    {"id": "D10b", "topic": "Held-out pick-two scarcity (n=2)", "proposal": "report pick-two as non-estimable in H", "status": "REQUIRES APPROVAL"},
+    {"id": "D11", "topic": "Background activity controls", "proposal": "curator.enabled false + explicit passes; creation_nudge_interval 0; consolidation off; skip_background_review; tool_search off", "status": "PROPOSED", "evidence": "M1, M4A, M4B"},
+    {"id": "D12", "topic": "Primary analyses and multiplicity", "proposal": "Q2a, Q2b, Q1a, Q1b with Holm; task-cluster bootstrap; TOST for nulls", "status": "PROPOSED"},
+    {"id": "D13", "topic": "Stream replicates R, RANDOM-k draws, seeds, V/H sample sizes", "proposal": "R >= 3 minimum; others from pilot power simulation", "status": "REQUIRES APPROVAL", "blocking": "G6"},
+    {"id": "D14", "topic": "Optional components", "proposal": "value-aware oracle; description-salience; daily-cadence and uniform-mix sensitivities: all OPTIONAL, deferred unless budget allows", "status": "REQUIRES APPROVAL"},
+    {"id": "D15", "topic": "Prompting/instructions for skill use", "proposal": "use Hermes native system prompt (skill index + its own 'load relevant skills' instruction); no extra skill nudging", "status": "REQUIRES APPROVAL", "note": "if G5 shows no skill use, activity streams produce no signal"}
+  ]
+}

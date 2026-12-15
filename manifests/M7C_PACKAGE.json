@@ -1,0 +1,30 @@
+{
+ "schema": "rq2-m7c-package-v1",
+ "generated_utc": "2026-11-28T13:11:11Z",
+ "note": "Identity of the M7C evaluation engine. SYNTHETIC \u2014 ENGINEERING VALIDATION ONLY \u2014 NOT SCIENTIFIC EVIDENCE. Configuration values are PROPOSED. Regenerate only by script.",
+ "files": {
+  "src/evaluation/__init__.py": "13666441a936afd8c9672306cb0e75baa90adcef38c1895af32d797a514d4a6e",
+  "src/evaluation/plan.py": "271c45cc4554ecf19b7464fd9c3ee6d2d64bfc902922679caa5065287a2238dd",
+  "src/evaluation/provenance.py": "0e0ed66d35cb9bc98d6d76418e81c3bbc89ea6ba19ff87f0abf016b0787dd7e3",
+  "src/evaluation/runner.py": "1249447a44f5ca5a3fdadab6f9e7eb783647028e6ca5b5ed2ea254ac7bb454a0",
+  "src/evaluation/mock_policy.py": "a63a43ec0d223e6d53490b8fe3334b898663150017d31bfa13cf3c3f263744a4",
+  "src/evaluation/export.py": "5d167886742a91b196090112a1f5ab22c4088496e22966f10a51cbf9f953c221",
+  "scripts/m7c/run_eval.py": "b2237298120069dbf2bb26e900e1d99503bf274674932459c08604e2669df0cf",
+  "scripts/m7c/run_tests.py": "4fc3d2041feacffdfdc7db6c4764f990a722b54900d54617b7803736df2e77b7",
+  "scripts/m7c/build_rq1_bundle.py": "d145d02e99f4e2a7fde860b0e3a53fbb48c48b6056617425d6a62a5e607247e4",
+  "scripts/m7c/build_pilot_package.py": "1c1ba0b646fe385bd9d1a912d11097f3d9996c15317c354a0ce7005af5c80eed",
+  "scripts/m7c/build_package_manifest.py": "67f87f72b14554e475a942b4f3291463de163bdec8c452dff0fb7bddfec8a728",
+  "scripts/m7c/configs/valuation.PROPOSED.json": "281609f539eba5d215a1f6d5ce8b9a8061575addc3b7ee545962685e62a47e5e",
+  "scripts/m7c/configs/heldout.PROPOSED.json": "fa8d52fa4b98db0043997a902e08cdf1dca1550d1486f98f568261b57c179899",
+  "tests/m7c/test_m7c_bundle.py": "20412374cef04bbe7b39a0d45785da875d407ccbd63c99123062cfe91e0c3dfe",
+  "tests/m7c/test_m7c_pure.py": "29234f684382d62020b45aff1f83149701aacbc66557ef64f4dfd858a18f01e0",
+  "tests/m7c/test_m7c_native.py": "38f2c06aaf880f6d64df0c71ae8cb1ac81dc9c21479547782d5416511c2d8081",
+  "tests/m7c/test_m7c_amendments.py": "18ac04f656091ae6898e8a08045c572a57327162bd6c4cd673de79484c1209a9",
+  "pilot:manifests/M7C_PILOT_PACKAGE.json": "f78f5bddb7cd462682981c0a7ca844f837bfcb3a41b64c9971e960b2427d5557",
+  "bundle:manifests/RQ1_BRIDGE_BUNDLE.json": "25e79d2a9b7d8d4cd5fdeb4a5fc99800066b917911defb1ea6bd95f67e0f85f4",
+  "m7a:manifests/M7A_PACKAGE.json": "417b5205bb8edd38183e0778f734de78a734d6e1759204a348c129db82629d2f",
+  "m7b:manifests/M7B_PACKAGE.json": "7175f9bd7fc3f962ac2bebb862807a0837c17c7a1cebdf9ea71af1b72326899c"
+ },
+ "identity_sha256": "4da19a06ef458892a2fcf4daf5dfa12ed35ca313627c101447d4691548a819bc",
+ "baseline_commit": "394a4850174707f735fb191c973dbecff6896247"
+}

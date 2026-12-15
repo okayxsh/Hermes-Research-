@@ -1,0 +1,22 @@
+{
+ "schema": "rq2-stream-config-v1",
+ "status": "PROPOSED",
+ "designation": "synthetic-validation",
+ "epoch": "2026-01-01T00:00:00+00:00",
+ "horizon_days": 90,
+ "arrival_rate_per_day": 1.0,
+ "family_weights": {"look_at_object": 268, "pick_and_place": 750, "clean_and_place": 610, "cool_and_place": 493,
+                    "heat_and_place": 419, "pick_two_and_place": 773},
+ "curator_pass_interval_days": 7,
+ "replicates": 3,
+ "base_seed": 20261128,
+ "task_pool": {"kind": "synthetic", "per_family": 400},
+ "episode": {"mode": "native-tools", "selection_policy": "family-oracle-first-n", "n": 2},
+ "approvals": [],
+ "_notes": [
+  "SYNTHETIC — ENGINEERING VALIDATION ONLY — NOT SCIENTIFIC EVIDENCE. Every value is PROPOSED (D7a horizon 90 d, D7b lambda, D7c weekly passes, D8 proportional family mix = pool S counts, D13-REPL replicates); none is approved.",
+  "task_pool synthetic: generated ids 'synthetic-s:<family>/t<nnnn>'. A real S pool ('kind': 'file', 'path': <workspace-relative JSON with task_ids>) is refused under synthetic-validation and must reproduce the recorded S id-list hash (results/m5a/task-pool-analysis.json).",
+  "episode.selection_policy family-oracle-*: a SCRIPTED stand-in for a model that uses the skill's provenance family (a real model cannot); refused for experimental streams. mode agent-scripted runs a genuine Hermes AIAgent with the scripted fake model and the FakeALFWorld fixture.",
+  "Model seed, budgets, digest, thinking mode, GPU allocation and the statistical hierarchy are not stream parameters and are not set here."
+ ]
+}

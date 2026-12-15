@@ -1,0 +1,60 @@
+{
+ "schema": "rq2-m5r-decision-crosswalk-v1",
+ "created": "2026-11-15",
+ "approved_items": [],
+ "note": "Nothing here is approved. Historical IDs are preserved where they were written (protocol/DECISIONS.md, manifests/M5A_OPEN_DECISIONS.json, manifests/M5P_OPEN_DECISIONS.json are NOT edited). This crosswalk assigns unambiguous canonical IDs and classifies every open item. Approvals exist only as entries in manifests/RQ2_APPROVALS.json (currently empty).",
+ "id_collisions": [
+  {"historical_id": "D13", "where": "protocol/DECISIONS.md (Phase 1 table)", "meaning": "GPU scheduling / interaction with the RQ1 engineering-500 continuation", "canonical_id": "D13-GPU"},
+  {"historical_id": "D13", "where": "manifests/M5A_OPEN_DECISIONS.json", "meaning": "stream replicates R, RANDOM-k draws, seeds, V/H sample sizes", "canonical_id": "D13-REPL"},
+  {"rule": "Any later document citing bare 'D13' must say which one; M5P_OPEN_DECISIONS.json 'D1/D2/...' references keep their meaning (no other collision found: D7 was split into D7a-d by M5A, D8b/D9b/D10b are new sub-items)."}
+ ],
+ "directed_but_not_recorded": [
+  {"id": "D5", "status": "directed in the M2 brief (import the RQ1 50, adopt natively), implemented in M2; no approver/date entry exists"},
+  {"id": "D6", "status": "directed in the M2 brief (title as description, <=60 chars), implemented in M2; no approver/date entry exists"}
+ ],
+ "approval_areas_required_before_m6": [
+  {"area": "model-identity-and-context", "covers": ["D2", "A8a", "A8b"], "approver": "researcher / coauthor", "measured_first": "full 64-hex digest from the RQ2 server (/api/tags); served context (/api/ps) and VRAM fit at G2", "status": "OPEN"},
+  {"area": "hermes-source-and-packaging", "covers": ["D1"], "approver": "researcher / coauthor", "measured_first": "transfer verification + code identity (manifests/M5R_PILOT_PACKAGE.json)", "status": "OPEN"},
+  {"area": "thinking-mode", "covers": ["A8c"], "approver": "researcher / coauthor", "measured_first": "reasoning presence and finish_reason=length are recorded at G2 under the chosen policy", "status": "OPEN"},
+  {"area": "rq1-safe-isolation", "covers": ["D13-GPU", "M5Q F1b"], "approver": "researcher (+ whoever runs RQ1 jobs / the GPU scheduler)", "measured_first": "isolation evidence checked against /proc + nvidia-smi before every live gate", "status": "OPEN"}
+ ],
+ "classification": {
+  "REQUIRED_BEFORE_M6": [
+   {"id": "D2/A8a", "kind": "approval after measurement", "what": "model tag + full digest; num_ctx >= 64,000 (65,536 proposed)"},
+   {"id": "D1", "kind": "approval", "what": "Hermes 0.22.5 bf0203a7 from the verified zip, M5R package identity"},
+   {"id": "A8c", "kind": "approval", "what": "thinking policy: native-default-record or approved-override"},
+   {"id": "D13-GPU (+M5Q F1b)", "kind": "approval + measured evidence", "what": "dedicated RQ2 GPU reservation, RQ2-only Ollama process/port, separate model-store copy, RQ1 endpoints listed as prohibited"},
+   {"id": "D11", "kind": "confirmation (already implemented)", "what": "curator off + explicit passes; creation nudges 0; consolidation off; background review skipped; tool_search off"},
+   {"id": "A13 (pilot)", "kind": "confirmation (implemented in M5R)", "what": "skill_manage vetoed + integrity check + protocol_violation_skill_mutation; attempts recorded"},
+   {"id": "E1-E9", "kind": "acknowledgement of engineering defaults", "what": "streaming off, retries 3 / recovery 0, models.dev stub, allow-list, G2 fixture env, budgets, attempt ids, layout, run binding (now also code identity)"}
+  ],
+  "MEASURED_DURING_M6": [
+   {"id": "A8b", "kind": "measured", "what": "served context, CPU offload, loaded digest, GPU memory (G2 preflight); sentinel truncation check"},
+   {"id": "A10", "kind": "measured", "what": "seed agreement at temperature 0 (G6)"},
+   {"id": "A12", "kind": "measured", "what": "auxiliary/compression calls (G4)"},
+   {"id": "A13-rate", "kind": "measured", "what": "skill_manage attempt rate under the veto (G4)"},
+   {"id": "throughput", "kind": "measured", "what": "episode/call seconds and tokens (G6) -> inputs to D7b, D13-REPL"},
+   {"id": "tool-call reliability", "kind": "measured", "what": "valid-call rate with CI, malformed calls that end episodes (G4)"},
+   {"id": "D10", "kind": "measured fact", "what": "university data identity 41e62268... and P/V availability (G0)"}
+  ],
+  "REQUIRED_BEFORE_CONFIRMATORY_FREEZE": [
+   {"id": "D3", "kind": "approval"}, {"id": "D4", "kind": "approval"}, {"id": "D7a-D7d", "kind": "approval (D7b after G6)"},
+   {"id": "D8/D8b/A6", "kind": "approval", "what": "demand-based rarity primary; load frequency and recency descriptive only"},
+   {"id": "D9/D9b/A3/A4", "kind": "approval", "what": "unit of value, cluster rule sensitivity, applicability restriction"},
+   {"id": "D10b/A1/A2", "kind": "approval", "what": "4-scene and pick-two handling"},
+   {"id": "D12/A5/A11", "kind": "approval", "what": "analyses; no equivalence claim without EMPTY-anchored assay sensitivity"},
+   {"id": "D13-REPL/A10", "kind": "approval after G6", "what": "replicates, draws, seeds, sample sizes"},
+   {"id": "D15", "kind": "approval", "what": "prompting / skill-use instructions"},
+   {"id": "A9", "kind": "approval", "what": "written RQ2 authorisation before any valid_unseen access"},
+   {"id": "A13-final", "kind": "approval", "what": "confirmatory library-immutability policy"},
+   {"id": "A7", "kind": "optional approval", "what": "G2 escalation band (thresholds unchanged unless approved)"}
+  ],
+  "OPTIONAL": [
+   {"id": "D14", "what": "value-aware oracle, description salience, daily cadence, uniform mix"},
+   {"id": "A3-sequencing", "what": "value only archived units + sampled retained units"},
+   {"id": "A4-subgoal", "what": "sub-goal applicability for pick-and-place units"},
+   {"id": "bodies-blanked check", "what": "content-sensitivity check on V (M5Q F3)"},
+   {"id": "0.21.2 comparison"}
+  ]
+ }
+}

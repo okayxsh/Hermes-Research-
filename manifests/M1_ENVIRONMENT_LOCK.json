@@ -1,0 +1,103 @@
+{
+  "schema": "rq2-m1-environment-lock-v1",
+  "created": "2026-11-14",
+  "status": "M1 verification environment. NOT a frozen RQ2 experimental environment; the Hermes version for RQ2 is not selected (protocol/DECISIONS.md D1).",
+  "host": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "12th Gen Intel Core i5-12500H (16 logical CPUs)",
+    "ram_gb": 15.6,
+    "execution_policy": "native Windows only (no WSL); every process launched at Idle priority with ProcessorAffinity 0x3 (2 of 16 logical CPUs); one process at a time; no source-tree extraction; no bulk installs. Reason: three 0x133 DPC_WATCHDOG_VIOLATION crashes on 2026-11-14 during bulk small-file writes (see audits/M1_NATIVE_CURATOR_AUDIT.md section 1)."
+  },
+  "python": {
+    "version": "3.14.4",
+    "build": "tags/v3.14.4:23116f9, Apr 7 2026, MSC v.1944 64 bit (AMD64)",
+    "executable": "C:\\Users\\yashs\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "flags": "-E (PYTHON* env vars ignored); sys.dont_write_bytecode = True (no .pyc written into vendor sources)",
+    "note": "3.14 is inside 0.22.5's declared range (>=3.11,<3.15) but OUTSIDE 0.21.2's declared range (>=3.11,<3.14). Chosen because it already had the needed libraries (zero installs for 0.21.2). All 35 tests pass on both revisions; this deviation is disclosed, not hidden."
+  },
+  "git": "git version 2.55.0.windows.2",
+  "hermes": {
+    "repository": "https://github.com/NousResearch/hermes-agent.git",
+    "clone": "vendor/hermes-agent.git-src (partial clone, filter blob:none; promisor remote)",
+    "revisions": {
+      "0.21.2": {
+        "commit": "939e45c91d751fadd94dcd1b873ac3cb44846213",
+        "tree": "87733a9376625ca99972ef5d9b238024633aaea0",
+        "tag": "v2026.9.11",
+        "commit_date": "2026-09-11T12:10:31-07:00",
+        "subject": "chore: release v0.21.2 (2026.9.11)",
+        "pyproject_version": "0.21.2",
+        "requires_python": ">=3.11,<3.14",
+        "source_used": "vendor/hermes-0.21.2 (directory checkout)",
+        "source_verification": {
+          "report": "results/m1/phase1/verify-0.21.2.json",
+          "files": 12679, "byte_exact": 12661, "eol_only": 18, "missing": 0, "mismatch": 0, "extra": 0,
+          "eol_note": "all 18 are *.ps1, checked out as CRLF per the repo's own .gitattributes rule '*.ps1 text eol=crlf'",
+          "verdict": "PASS (faithful checkout of the commit)"
+        },
+        "rq1_link": "RQ1 run manifests record hermes_version 0.21.2 / hermes_commit 939e45c9"
+      },
+      "0.22.5": {
+        "commit": "bf0203a794a07aac3ff764972ab9087baa4e4f4e",
+        "tree": "79cfdac56f6c46036c319172fd39678fb8f0c472",
+        "tags": ["v0.22.5", "rc.3-v0.22.5"],
+        "commit_date": "2026-10-22T18:43:45-07:00",
+        "subject": "fix(launchers): a Python repin republishes hermes.exe, not a .cmd",
+        "pyproject_version": "0.0.0 (version comes from a build stamp)",
+        "requires_python": ">=3.11,<3.15",
+        "source_used": "imported directly from .cache/hermes-bf0203a7.zip via zipimport (nothing extracted)",
+        "zip": {
+          "url": "https://codeload.github.com/NousResearch/hermes-agent/zip/bf0203a794a07aac3ff764972ab9087baa4e4f4e",
+          "sha256": "1577fbf33dead6912895e2bdb1b85ea72b11179647be77160de55f98d4678016",
+          "zip_internal_prefix": "hermes-agent-bf0203a794a07aac3ff764972ab9087baa4e4f4e/"
+        },
+        "source_verification": {
+          "report": "results/m1/phase1/verify-0.22.5-zip.json",
+          "files": 20799, "byte_exact": 20761, "eol_only": 38, "missing": 0, "mismatch_or_extra": 0,
+          "eol_note": "all 38 are *.ps1 (eol=crlf attribute applied by git archive)",
+          "verdict": "PASS (zip content equals the commit tree)"
+        },
+        "prospective_link": "experiment/rq1-protocol-migration/university-gpu/prospective/environment-6114515d.proposed.json reports hermes_version 0.22.5"
+      }
+    }
+  },
+  "third_party_packages": {
+    "0.21.2": {
+      "loaded_by_tested_modules": {"PyYAML": "6.0.1", "setuptools": "81.0.0"},
+      "source": "pre-existing global Python 3.14 site-packages (nothing installed for M1)",
+      "lock_deviation": "0.21.2 uv.lock pins pyyaml==6.0.3 (patch-level difference to 6.0.1); its ruamel-yaml==0.18.17 pin is not loaded by the tested modules",
+      "evidence": "results/m1/env-0.21.2.json"
+    },
+    "0.22.5": {
+      "loaded_by_tested_modules": {"ruamel.yaml": "0.18.16", "setuptools": "81.0.0"},
+      "source": "ruamel.yaml==0.18.16 installed privately into .deps/py314-h0225 (pip --target --no-deps --no-cache-dir --no-compile --only-binary=:all:; 39 files; wheel ruamel.yaml-0.18.16-py3-none-any.whl, 119 kB)",
+      "ruamel_dist_info_RECORD_sha256": "cf0b8dc97f32994f0fecdeb7beb6b20b86ae87be87a22f180d8c0919b8377bec",
+      "lock_match": "matches 0.22.5's pin for python>=3.14 (ruamel.yaml==0.18.16); optional C ext ruamel.yaml.clib not installed (pure-Python fallback)",
+      "evidence": "results/m1/env-0.22.5.json"
+    },
+    "optional_absent_in_both": ["jiter (optional preload, try/except in agent/jiter_preload.py)", "_ruamel_yaml / ruamel.yaml.clib (optional C speedup)"]
+  },
+  "test_harness": {
+    "tests": "tests/m1/test_native_curator.py",
+    "tests_sha256": "5e5d41dc9323c4d26087af6ec297ad35f63279f7f7c78e669c5eb9f968fa277b",
+    "runner": "scripts/m1/run_native_tests.py",
+    "runner_sha256": "1614eda2387ea8db4918b57506fc29844b4e0f66e4f421b62809cceee9eb717b",
+    "framework": "Python stdlib unittest (no pytest installed)",
+    "isolation": "fresh run dir per run under results/m1/; HERMES_HOME=<run>/home; HOME=USERPROFILE=<run>/user; *_API_KEY/*_TOKEN env vars removed; no model, no network; real ~/.hermes never created (checked each run)",
+    "final_runs": {"0.21.2": "results/m1/run-0.21.2-c", "0.22.5": "results/m1/run-0.22.5-b"},
+    "summary": "results/m1/test-summary.json"
+  },
+  "helper_scripts_sha256": {
+    "scripts/m1/probe_imports.py": "6c186315eabe9bc21bc26119f8bd292ece927a74e02e05fe7ec8bff2336a5f77",
+    "scripts/m1/verify_tree.py": "a28204071e55ed82402063964763eeb2cc0118d608264600864b3876c32c8f34",
+    "scripts/m1/verify_zip.py": "fd8879d5240803b1749abeaba26942c01aa8f3b3d24aff17ef75fbfe328e2a03",
+    "scripts/m1/env_snapshot.py": "9ffd730b5f5cffdb4bfd68ed1f318260f9c940c3b641e822e76210044d716664",
+    "scripts/m1/isolation_check.py": "369e11658995ae29c8f4bceee1f3f6a1a45241622722dec0b48def10abb74a57",
+    "scripts/m1/build_test_summary.py": "48a1f728288fdfbb2774dcda32d8e5967f045f9b8893927aed998906ef69bdc9",
+    "scripts/m1/zip_grep.py": "0ca551a8505114bcfa30efd04c3be8249876c997bdd1b00df89019e1e8466139"
+  },
+  "unused_artifacts_left_in_place": {
+    "reason": "created by the abandoned WSL attempt; deleting thousands of files is itself a bulk I/O burst, so they were left untouched and are NOT used by any M1 result",
+    "paths": [".tools/uv (Linux binary)", ".cache/uv (Linux uv cache)", ".cache/uv-x86_64-unknown-linux-gnu*", ".venvs/h0212 (partial Linux venv)", "vendor/hermes-0.22.5 (partial, crash-interrupted extraction; unverified)", ".cache/requirements-0.21.2.txt (exported 0.21.2 lock, used only as a version reference)"]
+  }
+}

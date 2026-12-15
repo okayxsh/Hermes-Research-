@@ -1,0 +1,15 @@
+{
+ "schema": "rq2-deploy-config-v1",
+ "model": {"name": "<approved Ollama model tag>", "approved_digest": "<full 64-hex digest from the D2 approval>",
+           "num_ctx": 65536, "max_tokens": 2048, "seed": null, "request_overrides": {}},
+ "alfworld": {"data_dir": "<absolute ALFWorld 0.4.2 data directory>",
+              "expected_data_identity": "41e622681998cab7aa417b710bf2d711d63f7b5d6201702bc62bc3cda5e740e4",
+              "allowed_splits": ["valid_seen", "train"]},
+ "approvals": {"model-identity-and-context": "<approval id>", "hermes-source-and-packaging": "<approval id>",
+               "thinking-mode": "<approval id>", "rq1-safe-isolation": "<approval id>"},
+ "_notes": [
+  "Shared by every worker; per-worker endpoints and GPUs live in the workers config. expected_data_identity is RQ1's acquisition freeze identity (pilot.env_backends); confirm it at G0.",
+  "allowed_splits: valid_seen (pool V) and train (stream pool S) only. valid_unseen (pool H) is refused until the A9 authorisation exists AND a gated held-out adapter is added (M7E requirement).",
+  "request_overrides: only an APPROVED thinking-mode control (A8c); leave empty otherwise."
+ ]
+}

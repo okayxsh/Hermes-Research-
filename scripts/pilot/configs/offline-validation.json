@@ -1,0 +1,64 @@
+{
+ "schema": "rq2-pilot-config-v1",
+ "_notes": "LAPTOP OFFLINE VALIDATION ONLY: mock endpoint (no model) + FakeALFWorldAdapter. Every result is engineering-offline-mock with no evidential value. Faults are injected on purpose to exercise error classification.",
+ "mode": "offline-validation",
+ "run_id": "offline-validation-2",
+ "hermes_zip": ".cache/hermes-bf0203a7.zip",
+ "deps_path": ".deps/py314-h0225",
+ "rq1_repo": "../experiment/rq1-protocol-migration",
+ "endpoint": {
+  "kind": "mock",
+  "base_url": "http://127.0.0.1:9/v1",
+  "model": "rq2-scripted-fake",
+  "approved_digest": null,
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "num_ctx": 65536,
+  "seed": null,
+  "extra_request_overrides": {},
+  "api_max_retries": 1,
+  "auto_recovery_cycles": 0
+ },
+ "alfworld": {
+  "kind": "fake",
+  "data_dir": null,
+  "expected_data_identity": "41e622681998cab7aa417b710bf2d711d63f7b5d6201702bc62bc3cda5e740e4"
+ },
+ "pilot_tasks": [
+  "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704",
+  "valid_seen:pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334",
+  "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776",
+  "valid_seen:pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997",
+  "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350",
+  "valid_seen:pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875"
+ ],
+ "budgets": {
+  "g2_max_iterations": 1,
+  "g3_action_limit": 4,
+  "g3_max_iterations": 10,
+  "g4_action_limit": 50,
+  "g4_max_iterations": 60,
+  "g6_seed_tasks": 2,
+  "g6_seeds": [101, 202],
+  "g7_kill_after_main_calls": 3
+ },
+ "thresholds": {
+  "g2_pass": 18,
+  "g2_partial": 15,
+  "g4_min_clean_episodes": 5,
+  "g4_min_valid_tool_call_rate": 0.9
+ },
+ "rq1_protection": {
+  "protected_paths": ["../experiment/rq1-protocol-migration/src"],
+  "live_paths": []
+ },
+ "offline_mock": {
+  "g2_faults": {"V3": "malformed_json", "S5": "text_only"},
+  "g4_faults": {
+   "2": {"3": "malformed_json"},
+   "3": {"2": "unknown_tool"},
+   "4": {"3": "transport_error"},
+   "5": {"4": "stop"}
+  }
+ }
+}

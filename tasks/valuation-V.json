@@ -1,0 +1,814 @@
+{
+ "n": 134,
+ "pool": "skill_value",
+ "schema": "rq2-task-file-v1",
+ "source": "results/m5a/task-pool-analysis.json",
+ "split": "valid_seen",
+ "task_ids_sha256": "87f5da58c655998a10b6ff8a1749be250f3c0f2195799cdcc54d9f120a5761c9",
+ "tasks": [
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan323",
+   "task_id": "valid_seen:look_at_obj_in_light-AlarmClock-None-DeskLamp-323/trial_T20190909_044715_250790",
+   "template": "look_at_obj_in_light-AlarmClock-None-DeskLamp"
+  },
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan301",
+   "task_id": "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274",
+   "template": "look_at_obj_in_light-Bowl-None-DeskLamp"
+  },
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan205",
+   "task_id": "valid_seen:look_at_obj_in_light-Box-None-DeskLamp-205/trial_T20190907_074425_330493",
+   "template": "look_at_obj_in_light-Box-None-DeskLamp"
+  },
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan302",
+   "task_id": "valid_seen:look_at_obj_in_light-CD-None-DeskLamp-302/trial_T20190907_154618_526741",
+   "template": "look_at_obj_in_light-CD-None-DeskLamp"
+  },
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan314",
+   "task_id": "valid_seen:look_at_obj_in_light-CD-None-DeskLamp-314/trial_T20190907_114323_767231",
+   "template": "look_at_obj_in_light-CD-None-DeskLamp"
+  },
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan320",
+   "task_id": "valid_seen:look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673",
+   "template": "look_at_obj_in_light-CD-None-DeskLamp"
+  },
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan327",
+   "task_id": "valid_seen:look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273",
+   "template": "look_at_obj_in_light-KeyChain-None-DeskLamp"
+  },
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan328",
+   "task_id": "valid_seen:look_at_obj_in_light-Laptop-None-DeskLamp-328/trial_T20190908_201550_622420",
+   "template": "look_at_obj_in_light-Laptop-None-DeskLamp"
+  },
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan302",
+   "task_id": "valid_seen:look_at_obj_in_light-Pillow-None-DeskLamp-302/trial_T20190909_150916_682139",
+   "template": "look_at_obj_in_light-Pillow-None-DeskLamp"
+  },
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan323",
+   "task_id": "valid_seen:look_at_obj_in_light-Pillow-None-DeskLamp-323/trial_T20190908_053153_077977",
+   "template": "look_at_obj_in_light-Pillow-None-DeskLamp"
+  },
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan216",
+   "task_id": "valid_seen:look_at_obj_in_light-Statue-None-DeskLamp-216/trial_T20190909_193045_208933",
+   "template": "look_at_obj_in_light-Statue-None-DeskLamp"
+  },
+  {
+   "family": "look_at_object",
+   "floorplan": "FloorPlan303",
+   "task_id": "valid_seen:look_at_obj_in_light-Vase-None-DeskLamp-303/trial_T20190907_150418_457594",
+   "template": "look_at_obj_in_light-Vase-None-DeskLamp"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan329",
+   "task_id": "valid_seen:pick_and_place_simple-Book-None-SideTable-329/trial_T20190908_050633_745514",
+   "template": "pick_and_place_simple-Book-None-SideTable"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan229",
+   "task_id": "valid_seen:pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139",
+   "template": "pick_and_place_simple-Book-None-Sofa"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan201",
+   "task_id": "valid_seen:pick_and_place_simple-Bowl-None-CoffeeTable-201/trial_T20190907_171639_045329",
+   "template": "pick_and_place_simple-Bowl-None-CoffeeTable"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan224",
+   "task_id": "valid_seen:pick_and_place_simple-Box-None-Dresser-224/trial_T20190907_164104_229696",
+   "template": "pick_and_place_simple-Box-None-Dresser"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan401",
+   "task_id": "valid_seen:pick_and_place_simple-Candle-None-Cart-401/trial_T20190909_081908_677973",
+   "template": "pick_and_place_simple-Candle-None-Cart"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan407",
+   "task_id": "valid_seen:pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513",
+   "template": "pick_and_place_simple-Candle-None-Toilet"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan429",
+   "task_id": "valid_seen:pick_and_place_simple-Candle-None-Toilet-429/trial_T20190908_052232_887934",
+   "template": "pick_and_place_simple-Candle-None-Toilet"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan318",
+   "task_id": "valid_seen:pick_and_place_simple-CellPhone-None-ArmChair-318/trial_T20190909_120047_968274",
+   "template": "pick_and_place_simple-CellPhone-None-ArmChair"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan324",
+   "task_id": "valid_seen:pick_and_place_simple-CellPhone-None-Bed-324/trial_T20190907_233817_198528",
+   "template": "pick_and_place_simple-CellPhone-None-Bed"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan201",
+   "task_id": "valid_seen:pick_and_place_simple-CreditCard-None-ArmChair-201/trial_T20190908_124340_258012",
+   "template": "pick_and_place_simple-CreditCard-None-ArmChair"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan227",
+   "task_id": "valid_seen:pick_and_place_simple-CreditCard-None-Drawer-227/trial_T20190909_010644_297017",
+   "template": "pick_and_place_simple-CreditCard-None-Drawer"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan4",
+   "task_id": "valid_seen:pick_and_place_simple-Egg-None-Microwave-4/trial_T20190906_234406_356490",
+   "template": "pick_and_place_simple-Egg-None-Microwave"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan3",
+   "task_id": "valid_seen:pick_and_place_simple-Knife-None-SideTable-3/trial_T20190918_184236_557252",
+   "template": "pick_and_place_simple-Knife-None-SideTable"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan311",
+   "task_id": "valid_seen:pick_and_place_simple-Mug-None-Dresser-311/trial_T20190909_152837_739016",
+   "template": "pick_and_place_simple-Mug-None-Dresser"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan329",
+   "task_id": "valid_seen:pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032318_169393",
+   "template": "pick_and_place_simple-Mug-None-SideTable"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan329",
+   "task_id": "valid_seen:pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032340_274147",
+   "template": "pick_and_place_simple-Mug-None-SideTable"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan224",
+   "task_id": "valid_seen:pick_and_place_simple-Newspaper-None-Sofa-224/trial_T20190909_111324_949106",
+   "template": "pick_and_place_simple-Newspaper-None-Sofa"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan330",
+   "task_id": "valid_seen:pick_and_place_simple-Pencil-None-Dresser-330/trial_T20190909_071128_012892",
+   "template": "pick_and_place_simple-Pencil-None-Dresser"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan230",
+   "task_id": "valid_seen:pick_and_place_simple-RemoteControl-None-ArmChair-230/trial_T20190909_021000_274398",
+   "template": "pick_and_place_simple-RemoteControl-None-ArmChair"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan207",
+   "task_id": "valid_seen:pick_and_place_simple-RemoteControl-None-Sofa-207/trial_T20190909_153609_373481",
+   "template": "pick_and_place_simple-RemoteControl-None-Sofa"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan401",
+   "task_id": "valid_seen:pick_and_place_simple-SoapBar-None-Cart-401/trial_T20190907_054906_608944",
+   "template": "pick_and_place_simple-SoapBar-None-Cart"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan414",
+   "task_id": "valid_seen:pick_and_place_simple-SoapBottle-None-Cabinet-414/trial_T20190908_110131_524518",
+   "template": "pick_and_place_simple-SoapBottle-None-Cabinet"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan417",
+   "task_id": "valid_seen:pick_and_place_simple-SoapBottle-None-CounterTop-417/trial_T20190910_112922_368384",
+   "template": "pick_and_place_simple-SoapBottle-None-CounterTop"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan413",
+   "task_id": "valid_seen:pick_and_place_simple-SprayBottle-None-Cabinet-413/trial_T20190907_114931_692464",
+   "template": "pick_and_place_simple-SprayBottle-None-Cabinet"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan409",
+   "task_id": "valid_seen:pick_and_place_simple-SprayBottle-None-GarbageCan-409/trial_T20190908_054742_818364",
+   "template": "pick_and_place_simple-SprayBottle-None-GarbageCan"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan415",
+   "task_id": "valid_seen:pick_and_place_simple-SprayBottle-None-Toilet-415/trial_T20190909_075955_678702",
+   "template": "pick_and_place_simple-SprayBottle-None-Toilet"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan418",
+   "task_id": "valid_seen:pick_and_place_simple-SprayBottle-None-Toilet-418/trial_T20190906_190942_706186",
+   "template": "pick_and_place_simple-SprayBottle-None-Toilet"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan426",
+   "task_id": "valid_seen:pick_and_place_simple-TissueBox-None-Toilet-426/trial_T20190910_155319_795672",
+   "template": "pick_and_place_simple-TissueBox-None-Toilet"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan406",
+   "task_id": "valid_seen:pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-406/trial_T20190908_122858_883968",
+   "template": "pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan415",
+   "task_id": "valid_seen:pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415/trial_T20190908_050518_595510",
+   "template": "pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan13",
+   "task_id": "valid_seen:pick_and_place_simple-Tomato-None-Microwave-13/trial_T20190908_124829_632660",
+   "template": "pick_and_place_simple-Tomato-None-Microwave"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan207",
+   "task_id": "valid_seen:pick_and_place_simple-Vase-None-CoffeeTable-207/trial_T20190909_091246_807206",
+   "template": "pick_and_place_simple-Vase-None-CoffeeTable"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan222",
+   "task_id": "valid_seen:pick_and_place_simple-Watch-None-SideTable-222/trial_T20190909_051813_197569",
+   "template": "pick_and_place_simple-Watch-None-SideTable"
+  },
+  {
+   "family": "pick_and_place",
+   "floorplan": "FloorPlan7",
+   "task_id": "valid_seen:pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982",
+   "template": "pick_and_place_simple-WineBottle-None-Shelf"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan8",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-CounterTop-8/trial_T20190909_105559_983897",
+   "template": "pick_clean_then_place_in_recep-ButterKnife-None-CounterTop"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan16",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-DiningTable-16/trial_T20190909_114508_617301",
+   "template": "pick_clean_then_place_in_recep-ButterKnife-None-DiningTable"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan2",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-2/trial_T20190908_121728_511866",
+   "template": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan8",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-8/trial_T20190909_124425_112757",
+   "template": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan405",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Cloth-None-Cabinet-405/trial_T20190907_080903_889497",
+   "template": "pick_clean_then_place_in_recep-Cloth-None-Cabinet"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan423",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Cloth-None-Drawer-423/trial_T20190908_140701_251653",
+   "template": "pick_clean_then_place_in_recep-Cloth-None-Drawer"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan401",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453",
+   "template": "pick_clean_then_place_in_recep-DishSponge-None-Cart"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan403",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144357_621068",
+   "template": "pick_clean_then_place_in_recep-DishSponge-None-CounterTop"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan23",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Fork-None-CounterTop-23/trial_T20190908_233922_171295",
+   "template": "pick_clean_then_place_in_recep-Fork-None-CounterTop"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan8",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Fork-None-Drawer-8/trial_T20190908_132152_999725",
+   "template": "pick_clean_then_place_in_recep-Fork-None-Drawer"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan14",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747",
+   "template": "pick_clean_then_place_in_recep-Ladle-None-CounterTop"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan8",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Ladle-None-CounterTop-8/trial_T20190909_121908_219603",
+   "template": "pick_clean_then_place_in_recep-Ladle-None-CounterTop"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan16",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399",
+   "template": "pick_clean_then_place_in_recep-Ladle-None-DiningTable"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan27",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Ladle-None-DiningTable-27/trial_T20190911_131350_027076",
+   "template": "pick_clean_then_place_in_recep-Ladle-None-DiningTable"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan4",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Ladle-None-DiningTable-4/trial_T20190909_164840_568811",
+   "template": "pick_clean_then_place_in_recep-Ladle-None-DiningTable"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan16",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Lettuce-None-CounterTop-16/trial_T20190909_051630_092360",
+   "template": "pick_clean_then_place_in_recep-Lettuce-None-CounterTop"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan19",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Lettuce-None-Fridge-19/trial_T20190908_100138_446072",
+   "template": "pick_clean_then_place_in_recep-Lettuce-None-Fridge"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan26",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-26/trial_T20190907_233056_022802",
+   "template": "pick_clean_then_place_in_recep-Mug-None-CoffeeMachine"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan19",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Plate-None-CounterTop-19/trial_T20190908_212725_836398",
+   "template": "pick_clean_then_place_in_recep-Plate-None-CounterTop"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan5",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Plate-None-Fridge-5/trial_T20190909_112854_740612",
+   "template": "pick_clean_then_place_in_recep-Plate-None-Fridge"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan402",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-SoapBar-None-Cabinet-402/trial_T20190908_055221_984342",
+   "template": "pick_clean_then_place_in_recep-SoapBar-None-Cabinet"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan423",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-SoapBar-None-Drawer-423/trial_T20190906_202340_749336",
+   "template": "pick_clean_then_place_in_recep-SoapBar-None-Drawer"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan410",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-SoapBar-None-Toilet-410/trial_T20190906_201106_979461",
+   "template": "pick_clean_then_place_in_recep-SoapBar-None-Toilet"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan428",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-SoapBar-None-Toilet-428/trial_T20190907_041436_588106",
+   "template": "pick_clean_then_place_in_recep-SoapBar-None-Toilet"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan4",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168",
+   "template": "pick_clean_then_place_in_recep-Spatula-None-DiningTable"
+  },
+  {
+   "family": "clean_and_place",
+   "floorplan": "FloorPlan25",
+   "task_id": "valid_seen:pick_clean_then_place_in_recep-Tomato-None-CounterTop-25/trial_T20190909_012550_586494",
+   "template": "pick_clean_then_place_in_recep-Tomato-None-CounterTop"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan14",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Apple-None-CounterTop-14/trial_T20190909_044933_815840",
+   "template": "pick_cool_then_place_in_recep-Apple-None-CounterTop"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan2",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Apple-None-GarbageCan-2/trial_T20190906_195943_081289",
+   "template": "pick_cool_then_place_in_recep-Apple-None-GarbageCan"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan19",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Apple-None-Microwave-19/trial_T20190906_210937_878489",
+   "template": "pick_cool_then_place_in_recep-Apple-None-Microwave"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan5",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817",
+   "template": "pick_cool_then_place_in_recep-Apple-None-Microwave"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan20",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Bowl-None-Cabinet-20/trial_T20190909_112912_154874",
+   "template": "pick_cool_then_place_in_recep-Bowl-None-Cabinet"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan7",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949",
+   "template": "pick_cool_then_place_in_recep-Bread-None-CounterTop"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan17",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Cup-None-Microwave-17/trial_T20190906_192817_654400",
+   "template": "pick_cool_then_place_in_recep-Cup-None-Microwave"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan24",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Egg-None-Microwave-24/trial_T20190908_234112_645480",
+   "template": "pick_cool_then_place_in_recep-Egg-None-Microwave"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan1",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616",
+   "template": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan11",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605",
+   "template": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan16",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-16/trial_T20190908_184242_348366",
+   "template": "pick_cool_then_place_in_recep-Mug-None-CoffeeMachine"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan7",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Pan-None-DiningTable-7/trial_T20190908_232648_241836",
+   "template": "pick_cool_then_place_in_recep-Pan-None-DiningTable"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan18",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181023_216915",
+   "template": "pick_cool_then_place_in_recep-Pan-None-StoveBurner"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan23",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Pan-None-StoveBurner-23/trial_T20190906_215856_374127",
+   "template": "pick_cool_then_place_in_recep-Pan-None-StoveBurner"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan27",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Plate-None-Cabinet-27/trial_T20190906_173120_350651",
+   "template": "pick_cool_then_place_in_recep-Plate-None-Cabinet"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan7",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Plate-None-Cabinet-7/trial_T20190907_231206_512424",
+   "template": "pick_cool_then_place_in_recep-Plate-None-Cabinet"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan1",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Plate-None-CounterTop-1/trial_T20190906_205324_559361",
+   "template": "pick_cool_then_place_in_recep-Plate-None-CounterTop"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan21",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Pot-None-DiningTable-21/trial_T20190909_004531_429065",
+   "template": "pick_cool_then_place_in_recep-Pot-None-DiningTable"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan12",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063754_216554",
+   "template": "pick_cool_then_place_in_recep-Tomato-None-CounterTop"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan12",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063844_274181",
+   "template": "pick_cool_then_place_in_recep-Tomato-None-CounterTop"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan6",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899",
+   "template": "pick_cool_then_place_in_recep-Tomato-None-GarbageCan"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan13",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Tomato-None-Microwave-13/trial_T20190910_173916_331859",
+   "template": "pick_cool_then_place_in_recep-Tomato-None-Microwave"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan18",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012524_159092",
+   "template": "pick_cool_then_place_in_recep-Tomato-None-Microwave"
+  },
+  {
+   "family": "cool_and_place",
+   "floorplan": "FloorPlan17",
+   "task_id": "valid_seen:pick_cool_then_place_in_recep-WineBottle-None-DiningTable-17/trial_T20190908_024426_412044",
+   "template": "pick_cool_then_place_in_recep-WineBottle-None-DiningTable"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan26",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Apple-None-DiningTable-26/trial_T20190907_060234_011675",
+   "template": "pick_heat_then_place_in_recep-Apple-None-DiningTable"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan22",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Cup-None-Cabinet-22/trial_T20190907_173251_960848",
+   "template": "pick_heat_then_place_in_recep-Cup-None-Cabinet"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan2",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Egg-None-CounterTop-2/trial_T20190908_122951_021026",
+   "template": "pick_heat_then_place_in_recep-Egg-None-CounterTop"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan14",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733",
+   "template": "pick_heat_then_place_in_recep-Egg-None-Fridge"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan26",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Mug-None-Cabinet-26/trial_T20190909_062333_424779",
+   "template": "pick_heat_then_place_in_recep-Mug-None-Cabinet"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan3",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717",
+   "template": "pick_heat_then_place_in_recep-Mug-None-Cabinet"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan1",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_222640_487432",
+   "template": "pick_heat_then_place_in_recep-Mug-None-CoffeeMachine"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan21",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Mug-None-SideTable-21/trial_T20190909_090729_088825",
+   "template": "pick_heat_then_place_in_recep-Mug-None-SideTable"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan1",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Plate-None-Cabinet-1/trial_T20190908_070946_578973",
+   "template": "pick_heat_then_place_in_recep-Plate-None-Cabinet"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan28",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Plate-None-DiningTable-28/trial_T20190908_001247_096796",
+   "template": "pick_heat_then_place_in_recep-Plate-None-DiningTable"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan11",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523",
+   "template": "pick_heat_then_place_in_recep-Potato-None-Fridge"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan12",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Potato-None-Fridge-12/trial_T20190908_014451_271080",
+   "template": "pick_heat_then_place_in_recep-Potato-None-Fridge"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan16",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Tomato-None-DiningTable-16/trial_T20190907_201243_698086",
+   "template": "pick_heat_then_place_in_recep-Tomato-None-DiningTable"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan15",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-15/trial_T20190909_020200_054379",
+   "template": "pick_heat_then_place_in_recep-Tomato-None-Fridge"
+  },
+  {
+   "family": "heat_and_place",
+   "floorplan": "FloorPlan24",
+   "task_id": "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-24/trial_T20190908_033721_967359",
+   "template": "pick_heat_then_place_in_recep-Tomato-None-Fridge"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan305",
+   "task_id": "valid_seen:pick_two_obj_and_place-AlarmClock-None-Dresser-305/trial_T20190907_165826_194855",
+   "template": "pick_two_obj_and_place-AlarmClock-None-Dresser"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan313",
+   "task_id": "valid_seen:pick_two_obj_and_place-Book-None-Desk-313/trial_T20190908_125930_920681",
+   "template": "pick_two_obj_and_place-Book-None-Desk"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan213",
+   "task_id": "valid_seen:pick_two_obj_and_place-Box-None-CoffeeTable-213/trial_T20190906_200927_069627",
+   "template": "pick_two_obj_and_place-Box-None-CoffeeTable"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan304",
+   "task_id": "valid_seen:pick_two_obj_and_place-CD-None-Drawer-304/trial_T20190907_230232_832893",
+   "template": "pick_two_obj_and_place-CD-None-Drawer"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan311",
+   "task_id": "valid_seen:pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715",
+   "template": "pick_two_obj_and_place-CreditCard-None-Dresser"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan323",
+   "task_id": "valid_seen:pick_two_obj_and_place-CreditCard-None-Safe-323/trial_T20190907_001129_214240",
+   "template": "pick_two_obj_and_place-CreditCard-None-Safe"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan1",
+   "task_id": "valid_seen:pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737",
+   "template": "pick_two_obj_and_place-Glassbottle-None-Shelf"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan18",
+   "task_id": "valid_seen:pick_two_obj_and_place-Knife-None-Drawer-18/trial_T20190907_065232_689984",
+   "template": "pick_two_obj_and_place-Knife-None-Drawer"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan224",
+   "task_id": "valid_seen:pick_two_obj_and_place-Newspaper-None-Drawer-224/trial_T20190911_101248_326533",
+   "template": "pick_two_obj_and_place-Newspaper-None-Drawer"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan14",
+   "task_id": "valid_seen:pick_two_obj_and_place-Pan-None-CounterTop-14/trial_T20190907_012519_974044",
+   "template": "pick_two_obj_and_place-Pan-None-CounterTop"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan203",
+   "task_id": "valid_seen:pick_two_obj_and_place-RemoteControl-None-Ottoman-203/trial_T20190906_182952_858723",
+   "template": "pick_two_obj_and_place-RemoteControl-None-Ottoman"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan418",
+   "task_id": "valid_seen:pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055538_380023",
+   "template": "pick_two_obj_and_place-SoapBar-None-GarbageCan"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan418",
+   "task_id": "valid_seen:pick_two_obj_and_place-SoapBar-None-GarbageCan-418/trial_T20190909_055649_717880",
+   "template": "pick_two_obj_and_place-SoapBar-None-GarbageCan"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan13",
+   "task_id": "valid_seen:pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888",
+   "template": "pick_two_obj_and_place-Spatula-None-Drawer"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan407",
+   "task_id": "valid_seen:pick_two_obj_and_place-SprayBottle-None-Cabinet-407/trial_T20190907_144556_144188",
+   "template": "pick_two_obj_and_place-SprayBottle-None-Cabinet"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan419",
+   "task_id": "valid_seen:pick_two_obj_and_place-SprayBottle-None-GarbageCan-419/trial_T20190908_164236_518264",
+   "template": "pick_two_obj_and_place-SprayBottle-None-GarbageCan"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan402",
+   "task_id": "valid_seen:pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642",
+   "template": "pick_two_obj_and_place-SprayBottle-None-Toilet"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan429",
+   "task_id": "valid_seen:pick_two_obj_and_place-SprayBottle-None-Toilet-429/trial_T20190907_033843_707544",
+   "template": "pick_two_obj_and_place-SprayBottle-None-Toilet"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan426",
+   "task_id": "valid_seen:pick_two_obj_and_place-TissueBox-None-Toilet-426/trial_T20190909_044602_338962",
+   "template": "pick_two_obj_and_place-TissueBox-None-Toilet"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan423",
+   "task_id": "valid_seen:pick_two_obj_and_place-ToiletPaper-None-Drawer-423/trial_T20190907_111251_461099",
+   "template": "pick_two_obj_and_place-ToiletPaper-None-Drawer"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan408",
+   "task_id": "valid_seen:pick_two_obj_and_place-ToiletPaper-None-Toilet-408/trial_T20190909_080302_174780",
+   "template": "pick_two_obj_and_place-ToiletPaper-None-Toilet"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan204",
+   "task_id": "valid_seen:pick_two_obj_and_place-Vase-None-Desk-204/trial_T20190906_181531_703961",
+   "template": "pick_two_obj_and_place-Vase-None-Desk"
+  },
+  {
+   "family": "pick_two_and_place",
+   "floorplan": "FloorPlan205",
+   "task_id": "valid_seen:pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010",
+   "template": "pick_two_obj_and_place-Watch-None-Dresser"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "schema": "rq2-experiment-config-v1",
+ "status": "PROPOSED",
+ "designation": "synthetic-validation",
+ "experiment_id": "rq2-synthetic-1",
+ "program": {"name": "minimum", "replicates": 3, "random_draws": 1},
+ "configs": {"state": "scripts/m7a/configs/library-state.PROPOSED.json",
+             "stream": "scripts/m7b/configs/stream.PROPOSED.json",
+             "valuation": "scripts/m7c/configs/valuation.PROPOSED.json",
+             "heldout": "scripts/m7c/configs/heldout.PROPOSED.json",
+             "analysis": "scripts/m7d/configs/analysis.PROPOSED.json",
+             "workers": null},
+ "tasks": {"valuation": {"kind": "synthetic", "per_family": 1}, "heldout": {"kind": "synthetic", "per_family": 1}},
+ "schedule": {"valuation_concurrent_with_streams": false},
+ "approvals": [],
+ "_notes": [
+  "SYNTHETIC — ENGINEERING VALIDATION ONLY — NOT SCIENTIFIC EVIDENCE. Program M structure (V: FULL/EMPTY/BLANKED/own FAMILY_REMOVED; R streams; NATIVE x R; RANDOM-k x R*D; H: FULL/EMPTY/NATIVE/RANDOM). R=3, D=1 are PROPOSED (D13-REPL).",
+  "An experimental experiment needs designation experimental, status APPROVED, real task files (tasks.<kind>.kind = 'pool', 'file': workspace JSON with 'tasks'), experimental stage configs, a workers config, and a recorded approval (area experiment-config) naming this configuration hash.",
+  "valuation_concurrent_with_streams: true only if a recorded approval (area schedule-concurrency) of the scientific plan permits it; the default runs V before the streams."
+ ]
+}

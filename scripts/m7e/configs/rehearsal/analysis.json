@@ -1,0 +1,39 @@
+{
+ "schema": "rq2-analysis-config-v1",
+ "status": "PROPOSED",
+ "designation": "synthetic-validation",
+ "alpha": 0.05,
+ "weighting": "task",
+ "replicate_completeness": "all",
+ "hierarchy": {
+  "option": "A"
+ },
+ "sign_flip": {
+  "n_mc": 2000,
+  "seed": 1,
+  "exact_max_clusters": 16
+ },
+ "bootstrap": {
+  "B": 300,
+  "seed": 1
+ },
+ "missing": {
+  "differential_threshold": 0.02
+ },
+ "sensitivities": {
+  "exclude_families": [
+   "pick_two_and_place"
+  ],
+  "equal_family_exclude": [
+   "pick_two_and_place"
+  ],
+  "exclude_floorplans": []
+ },
+ "equivalence": {
+  "enabled": false
+ },
+ "approvals": [],
+ "_notes": [
+  "SYNTHETIC \u2014 ENGINEERING VALIDATION ONLY \u2014 NOT SCIENTIFIC EVIDENCE. M7E end-to-end rehearsal (small laptop workload)."
+ ]
+}

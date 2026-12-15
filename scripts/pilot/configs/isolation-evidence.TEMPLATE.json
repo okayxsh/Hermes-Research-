@@ -1,0 +1,17 @@
+{
+ "schema": "rq2-isolation-evidence-v1",
+ "_notes": [
+  "Filled by the operator on the university machine BEFORE G0, from real observations (nvidia-smi, scheduler reservation, ps/ss output). Every <...> must be replaced.",
+  "The runner checks this declaration against MEASUREMENTS of the running RQ2 server before G0 and before every live gate: the process listening on the RQ2 port must be an Ollama server whose OLLAMA_MODELS equals rq2_ollama.models_dir, OLLAMA_NUM_PARALLEL=1 and OLLAMA_CONTEXT_LENGTH >= num_ctx; its process family may only use the reserved GPU; no RQ1 process may use that GPU.",
+  "rq2_ollama.models_dir must be a SEPARATE copy of the approved model (never RQ1's store, never nested in it).",
+  "M5S: rq2_gpu.uuid must be the FULL UUID (GPU-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx); the RQ2 server must be started with CUDA_VISIBLE_DEVICES set to exactly that UUID (not an index); the rq1-safe-isolation approval decision text must contain the UUID verbatim.",
+  "M5S: placement_mode 'process' (default) needs nvidia-smi to show the RQ2 server's runner PID on the approved GPU. Use 'binding-and-delta' ONLY if PIDs are not visible (e.g. a container PID namespace) and only if the rq1-safe-isolation approval decision names 'binding-and-delta'. See docs/RQ2_M6_SAFE_EXECUTION.md."
+ ],
+ "placement_mode": "process",
+ "rq2_gpu": {"uuid": "<GPU-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx from nvidia-smi --query-gpu=uuid>", "index": "<n (informational only)>", "reservation_reference": "<scheduler job id / written agreement>"},
+ "rq1_gpus": [{"uuid": "<RQ1 GPU uuid(s) or [] if RQ1 uses none on this machine>"}],
+ "rq2_ollama": {"port": 0, "models_dir": "<absolute path of the RQ2-only model store>", "num_parallel": 1},
+ "rq1_ollama": [{"port": 0, "models_dir": "<absolute path of RQ1's model store>"}],
+ "recorded_by": "<name>",
+ "recorded_utc": "<YYYY-MM-DDTHH:MM:SSZ>"
+}

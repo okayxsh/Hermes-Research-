@@ -1,0 +1,35 @@
+{
+ "schema": "rq2-eval-config-v1",
+ "status": "PROPOSED",
+ "designation": "synthetic-validation",
+ "task_source": {
+  "kind": "synthetic",
+  "per_family": 1
+ },
+ "seeds": [
+  0
+ ],
+ "budgets": {
+  "action_limit": 6,
+  "max_iterations": 12
+ },
+ "retry": {
+  "infrastructure_max_retries": 2
+ },
+ "order_seed": 20261128,
+ "model": {
+  "kind": "offline-mock",
+  "label": "pilot.mock_endpoint (NOT a model)"
+ },
+ "environment": {
+  "kind": "fake-alfworld-fixture"
+ },
+ "approvals": [],
+ "_notes": [
+  "SYNTHETIC \u2014 ENGINEERING VALIDATION ONLY \u2014 NOT SCIENTIFIC EVIDENCE. M7E end-to-end rehearsal (small laptop workload)."
+ ],
+ "kind": "valuation",
+ "conditions": {
+  "include_archived_set": false
+ }
+}
