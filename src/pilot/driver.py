@@ -75,7 +75,7 @@ def skill_tree(root: Path | None) -> dict | None:
 def user_message_for(start: dict) -> str:
     return (f"ALFWorld episode {start['episode_id']}.\nTask: {start['instruction']}\nObservation: {start['observation']}\n"
             f"Admissible actions: {', '.join(start['admissible_actions'])}\n"
-            f"Use alfworld_step with episode_id={start['episode_id']}. You may consult the skill library.")
+            f"Use alfworld_step with episode_id={start['episode_id']}. You may consult the skill library.\nBefore acting, use skills_list to find the best-matching skill for this task, then call skill_view on that skill by its exact name.")
 
 
 def run_pilot_episode(spec: PilotEpisodeSpec, *, bridge, conditions, skill_usage, clock_cls, out_dir: Path,

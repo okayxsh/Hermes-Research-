@@ -69,7 +69,7 @@ def run_episode(spec: EpisodeSpec, *, bridge, conditions, skill_usage, clock_cls
     log("env_start", {"response": start})
     user_message = (f"ALFWorld episode {env_eid}.\nTask: {start['instruction']}\nObservation: {start['observation']}\n"
                     f"Admissible actions: {', '.join(start['admissible_actions'])}\n"
-                    f"Use alfworld_step with episode_id={env_eid}. You may consult the skill library.")
+                    f"Use alfworld_step with episode_id={env_eid}. You may consult the skill library.\nBefore acting, use skills_list to find the best-matching skill for this task, then call skill_view on that skill by its exact name.")
     try:
         tr = HS.run(script=spec.script_fn(env_eid), user_message=user_message, task_id=spec.task_id, clock=clock,
                     skill_usage=skill_usage, cwd=cwd, max_iterations=spec.max_iterations)

@@ -1,3 +1,20 @@
+# Code for "When Should an Agent Forget? Evaluating Inactivity-Based Skill Archival in Persistent LLM Agents"
+
+This branch holds the experiment code that ran the study's confirmatory stages.
+
+- `src/pilot/driver.py` and `src/m4b/episode_driver.py` include the prompt amendment of 17 December 2026: one sentence added to the task message.
+- The manifests in `manifests/` describe the version before that amendment. The amended package identities are: pilot
+  `0185b650aa59b3b122dd4265bcec819681a43db678f7614f3f2b8e9a957dbd9a`, M7B `66d32a75403b5e91105aa98d8a5b871c706a19cdfceb834c253198d7ce2cfff7`,
+  M7C `e42cf7c83a6786d44b1484ceb4687b4a1387895d09818efa35d0d21e4238576f`, M7D `c699ed4b3f4f0d44205f52bca4011a426a1b561b8f953cc97f6ff78046ade9a8`,
+  M7E `a17276f63d5111dd30d81f324781cd5fb8a60c5245713b66d61e2dce03f17021`.
+- The analysis driver, model files, ALFWorld data, Hermes Agent source and results are not included.
+- Licence: MIT (see `LICENSE`).
+
+**Everything below is the project status of 29 November 2026, kept as history.** It predates the experiment and uses an earlier wording of the
+research question.
+
+---
+
 # RQ2 workspace — skill curation value (JAAMAS paper)
 
 **Research question (RQ2):** How accurately do autonomous skill curation systems reflect actual skill value, and what is the measurable impact on task performance when low-frequency but high-importance skills are incorrectly archived?
