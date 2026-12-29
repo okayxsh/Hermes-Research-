@@ -1,3 +1,25 @@
+# Hermes-Research: code for two studies of LLM agent skills
+
+| Study | Branch to use | Code that ran |
+|---|---|---|
+| **RQ1.** "One-Time Retrieval from a Frozen Procedural Skill Library After a Controlled Navigation Perturbation: An Inconclusive Evaluation in an LLM Agent" | [`sci/rq1-phase2-five-arm-runner`](https://github.com/okayxsh/Hermes-Research-/tree/sci/rq1-phase2-five-arm-runner) | commit `68d18771` |
+| **RQ2.** "When Should an Agent Forget? Evaluating Inactivity-Based Skill Archival in Persistent LLM Agents" | [`rq2/main`](https://github.com/okayxsh/Hermes-Research-/tree/rq2/main) | commit `82b97b26` |
+
+Licence: MIT (see `LICENSE`).
+
+**Other branches** are the development history of RQ1, kept as they were:
+
+| Branches | Stage |
+|---|---|
+| `main` (this one) | Early shared foundation |
+| `runpod-preparation`, `rq1-protocol-migration` | September 2026: first deployment and the earlier evaluation |
+| `rq1-feasibility-progress-20261102`, `feat/rq1-university-*`, `feat/rq1-self-authorized-engineering`, `feat/rq1-engineering-500*` | November 2026: university machine and engineering tests |
+| `sci/rq1-phase1-task-oracle-prep` | November 2026: task preparation for RQ1 |
+
+Everything below is the original README of this foundation, kept as history.
+
+---
+
 # Reproducible agent-environment experiment
 
 This repository provides a reproducible foundation for a controlled-recovery experiment: whether a persistent agent's naturally accumulated skill library helps it recover from plan-invalidating ALFWorld failures or creates post-failure retrieval noise. The public documentation intentionally describes implementation boundaries without claiming untested integrations.
