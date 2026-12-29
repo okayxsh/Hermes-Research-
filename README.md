@@ -1,3 +1,19 @@
+# Code for "One-Time Retrieval from a Frozen Procedural Skill Library After a Controlled Navigation Perturbation"
+
+This branch holds the experiment code for RQ1. The study ran commit `68d18771`; later commits only add the licence and this note.
+
+| Path | What it holds |
+|---|---|
+| `src/rq1/five_arm/` | The experiment. The folder keeps its early name; the final design has seven conditions |
+| `docs/PHASE2_*` | Draft protocol, analysis plan, decision register and rater instructions |
+| `tests/test_five_arm_*` | Tests for that code |
+
+The episode records are not included. Licence: MIT (see `LICENSE`). RQ2's code is on the branch `rq2/main`.
+
+Everything below is the earlier project README, kept as history.
+
+---
+
 # Reproducible agent-environment experiment
 
 This repository provides a reproducible foundation for a controlled-recovery experiment: whether a persistent agent's naturally accumulated skill library helps it recover from plan-invalidating ALFWorld failures or creates post-failure retrieval noise. The public documentation intentionally describes implementation boundaries without claiming untested integrations.
